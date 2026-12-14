@@ -2,6 +2,7 @@
 [English](Presets) · **Deutsch** · [Übersicht](Startseite)
 
 <a name="deine-wahl"></a>
+
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-choice.de.jpg" alt="Deine Wahl" width="100%">
 
 Beim ersten Start fragt der Mod, wie du spielen willst, und bietet vier Voreinstellungen an. Bei einer neuen

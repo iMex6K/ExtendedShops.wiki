@@ -2,6 +2,7 @@
 [English](Features) · **Deutsch** · [Übersicht](Startseite)
 
 <a name="funktionen"></a>
+
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-features.de.jpg" alt="Funktionen" width="100%">
 
 ### In den Shops

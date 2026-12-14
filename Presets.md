@@ -2,6 +2,7 @@
 **English** · [Deutsch](Voreinstellungen) · [Overview](Home)
 
 <a name="your-choice"></a>
+
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-choice.jpg" alt="Your choice" width="100%">
 
 On the first start the mod asks how you want to play and offers four presets. **Immersive** is preselected on a new

@@ -2,6 +2,7 @@
 **English** · [Deutsch](Für-Modder) · [Overview](Home)
 
 <a name="for-modders"></a>
+
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-modders.jpg" alt="For modders" width="100%">
 
 How the mod works inside, what we found out about the game and how to build it.

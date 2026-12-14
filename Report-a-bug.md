@@ -2,6 +2,7 @@
 **English** · [Deutsch](Fehler-melden) · [Overview](Home)
 
 <a name="found-a-bug"></a>
+
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-bug.jpg" alt="Found a bug?" width="100%">
 
 > [!TIP]

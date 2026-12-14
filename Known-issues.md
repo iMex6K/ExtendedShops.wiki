@@ -2,6 +2,7 @@
 **English** · [Deutsch](Bekannte-Probleme) · [Overview](Home)
 
 <a name="known-issues"></a>
+
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-known-issues.jpg" alt="Known issues" width="100%">
 
 - **A few styles still look wrong.** The converter fits the NPC styles and the other character's styles to Jason and

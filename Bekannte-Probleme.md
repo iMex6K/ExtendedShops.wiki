@@ -2,6 +2,7 @@
 [English](Known-issues) · **Deutsch** · [Übersicht](Startseite)
 
 <a name="bekannte-probleme"></a>
+
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-known-issues.de.jpg" alt="Bekannte Probleme" width="100%">
 
 - **Ein paar Styles sehen noch falsch aus.** Der Konverter passt die NPC-Styles und die Styles der anderen Figur an

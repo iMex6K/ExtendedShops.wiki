@@ -2,6 +2,7 @@
 **English** · [Deutsch](Andere-Mods) · [Overview](Home)
 
 <a name="other-mods"></a>
+
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-other-mods.jpg" alt="Other mods" width="100%">
 
 - **Character editors and trainers** (for example the Modmee Character Editor): work side by side. As soon as another

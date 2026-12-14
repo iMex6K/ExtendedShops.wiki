@@ -2,6 +2,7 @@
 **English** · [Deutsch](Einstellungen) · [Overview](Home)
 
 <a name="settings"></a>
+
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-settings.jpg" alt="Settings" width="100%">
 
 ### The mod's menu

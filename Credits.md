@@ -2,6 +2,7 @@
 **English** · [Deutsch](Credits-und-Lizenz) · [Overview](Home)
 
 <a name="credits-and-license"></a>
+
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-credits.jpg" alt="Credits and license" width="100%">
 
 Made by iMex6K, built with the help of Claude. Thanks to the authors of VISE, MinHook, the Z-ROX trainer data and

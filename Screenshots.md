@@ -2,6 +2,7 @@
 **English** · [Deutsch](Bilder) · [Overview](Home)
 
 <a name="screenshots"></a>
+
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-screenshots.jpg" alt="Screenshots" width="100%">
 
 <table>

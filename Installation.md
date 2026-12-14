@@ -2,6 +2,7 @@
 **English** · [Deutsch](Installieren) · [Overview](Home)
 
 <a name="installation"></a>
+
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-installation.jpg" alt="Installation" width="100%">
 
 ### Requirements
