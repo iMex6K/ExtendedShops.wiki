@@ -6,7 +6,7 @@
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-credits.de.jpg" alt="Credits und Lizenz" width="100%">
 
 Gemacht von iMex6K, gebaut mit Hilfe von Claude. Danke an die Autoren von VISE, MinHook, den Z-ROX-Trainer-Daten und
-gta6-runtime-hashes. Siehe [`THIRD_PARTY_NOTICES.md`](https://github.com/iMex6K/ExtendedShops/blob/main/THIRD_PARTY_NOTICES.md).
+gta6-runtime-hashes. Siehe [`THIRD_PARTY_NOTICES.md`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/THIRD_PARTY_NOTICES.md).
 
 Lizenziert unter der [GNU General Public License v3.0](https://github.com/iMex6K/ExtendedShops/blob/main/LICENSE) (die Style-Tabellen stammen aus GPL-3.0-Daten).
 

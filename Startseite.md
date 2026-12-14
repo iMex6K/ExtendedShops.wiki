@@ -17,4 +17,4 @@ Hier steht alles, was nicht ins kurze README passt. Such dir aus, was du brauchs
 | **[Für Modder](Für-Modder)** | Wie es funktioniert, Style-Listen, selbst bauen |
 | **[Credits und Lizenz](Credits-und-Lizenz)** | Credits, Lizenz, Urheberrecht |
 
-[Herunterladen](https://github.com/iMex6K/ExtendedShops/releases) · [Kurzes README](https://github.com/iMex6K/ExtendedShops/blob/main/README.de.md) · [Fehler melden](https://github.com/iMex6K/ExtendedShops/issues/new)
+[Herunterladen](https://github.com/iMex6K/ExtendedShops/releases) · [Kurzes README](https://github.com/iMex6K/ExtendedShops/blob/main/docs/README.de.md) · [Fehler melden](https://github.com/iMex6K/ExtendedShops/issues/new)
