@@ -1,0 +1,178 @@
+<!-- Written by tools/sync_wiki.py from docs/guide.de.md. Edit that file in the repository, not this page. -->
+[English](Settings) · **Deutsch** · [Übersicht](Startseite)
+
+<a name="einstellungen"></a>
+<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-settings.de.jpg" alt="Einstellungen" width="100%">
+
+### Das Menü des Mods
+
+Pause-Menü öffnen und **ExtendedShops** wählen (braucht VISE 0.5.0 oder neuer), oder <kbd>F4</kbd> (vise-menu)
+drücken und dort **ExtendedShops** wählen. Jede Zeile zeigt eine Erklärung und ihren empfohlenen Wert.
+
+<table>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/pause-menu.jpg" alt="Die ExtendedShops-Zeile im Pause-Menü des Spiels"><br><sub>Die ExtendedShops-Zeile im Pause-Menü des Spiels</sub></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-conversion.jpg?v=2" alt="Die Seite NPC style conversion"><br><sub>Die Seite NPC style conversion</sub></td>
+  </tr>
+</table>
+
+| Seite | Was dort steht |
+|---|---|
+| **Start** | Die vier Voreinstellungen: Immersive, Complete, Lite, Custom |
+| **Settings** | Was Friseure, Tattoostudios und Nagelstudios verkaufen: gesperrte Styles, NPC-Styles, Styles der anderen Figur, Preise, jeder Shop alles oder eigenes Sortiment |
+| **Controls** | Die Tasten und Controller-Knöpfe des Mods: die Kombination, die den Zufalls-Look öffnet, die Tasten in seinem Panel, falschen Style im Shop melden |
+| **NPC style conversion** | Welche Arten an deinen Körper angepasst werden, Start und Fortschritt, falschen Style melden |
+| **Messages** | Wie viele Meldungen der Mod zeigt und wo (in einem eigenen kleinen Fenster), Tastensymbole, Prüfung auf neue Releases beim Spielstart |
+| **Help** | Alle Styles des Mods oder eine Art abnehmen, ohne Shop |
+| **About** | Version, **Report a problem** (Berichtsdatei für Fehlerberichte), Panel mit getragenen Styles, Einrichtung erneut zeigen, alles auf die empfohlenen Werte zurücksetzen |
+
+Die unterste Zeile zeigt die Tasten für das Gerät, das du benutzt:
+
+| | Controller | Tastatur |
+|---|---|---|
+| Bewegen | Steuerkreuz hoch / runter | <kbd>↑</kbd> <kbd>↓</kbd> |
+| Wert ändern | Steuerkreuz links / rechts | <kbd>←</kbd> <kbd>→</kbd> |
+| Bestätigen | <kbd>A</kbd> / <kbd>✕</kbd> | <kbd>Enter</kbd> |
+| Tab wechseln | <kbd>LB</kbd> <kbd>RB</kbd> / <kbd>L1</kbd> <kbd>R1</kbd> | <kbd>Q</kbd> <kbd>E</kbd> |
+| Zurück | <kbd>B</kbd> / <kbd>○</kbd> | <kbd>Esc</kbd> |
+
+### Schalter
+
+Alles andere steht in `bin\plugins\ExtendedShops\ExtendedShops.ini`, Abschnitt `[ExtendedShops]`. `1` = an,
+`0` = aus. Änderungen in der ini gelten ab dem nächsten Spielstart.
+
+> [!NOTE]
+> "Standard" ist, was der Mod in eine neue ini schreibt. Bei einer neuen Installation wendet die Einrichtung danach
+> die Voreinstellung **Immersive** an, die `cross_character=0` und `all_styles_everywhere=0` setzt.
+
+<details>
+<summary><b>Alle Schalter</b></summary>
+
+| Schlüssel | Standard | Bedeutung |
+|---|:---:|---|
+| `enabled` | 1 | `0` schaltet den ganzen Mod ab |
+| `unlock_locked_styles` | 1 | Magazin-, Kapitel-, Editions- und Pack-Styles sind kaufbar |
+| `whole_shop_lists` | 1 | Jede Filiale bietet jeden Style ihrer Art |
+| `all_styles_everywhere` | 1 | 1: jeder Laden verkauft alle Styles, die der Mod hinzufügt. 0: wie im Spiel selbst hat jeder Laden sein eigenes Sortiment, einen festen Teil (rund 40 %), bestimmt durch den Ort des Ladens und in jeder Sitzung gleich. Die Styles des Spiels bleiben unverändert |
+| `cross_character` | 1 | Jasons Styles in Lucias Shops und umgekehrt. Manche Styles sind für einen Körper gemacht und können falsch aussehen |
+| `missing_tabs` | 1 | Mit `cross_character`: ein Shop bekommt auch die Tabs, die nur der Shop der anderen Figur hat |
+| `partner_tab` | 1 | Mit `missing_tabs`: die Styles der anderen Figur kommen in einen eigenen Tab pro Reihe (**Jason** / **Lucia**) statt dazwischen |
+| `npc_styles` | 1 | NPC-Styles als zusätzliche Shop-Artikel |
+| `npc_tab` | 1 | NPC-Frisuren (Friseur) und NPC-Nägel (Nagelstudio) bekommen einen eigenen Tab; `0` packt sie unter *Special* bzw. in die Tabs des Nagelstudios |
+| `hair_variant_tiles` | 1 | NPC-Frisuren mit demselben 3D-Modell sind eine Kachel; Steuerkreuz hoch / runter (Pfeiltasten) wechselt zwischen ihren Varianten. `0`: jede Frisur eine eigene Kachel. Braucht einen Neustart |
+| `hair_variant_native` | 1 | Mit `hair_variant_tiles`: die Varianten-Kacheln nutzen die Varianten-Gruppen des Spiels, wie im Tattoostudio |
+| `hair_variants_tab` | 1 | NPC-Frisuren, die das 3D-Modell einer Frisur des Spiels nutzen, kommen in einen Tab **Variants** hinter dem NPC-Tab. Braucht `npc_tab` und einen Neustart |
+| `npc_kind_tabs` | 1 | NPC-Haarfarben und -Make-up (Friseur), NPC-Tattoos jeder Körperzone und NPC-Piercings (Tattoostudio) bekommen eigene Tabs; `0` mischt sie in die Tabs des Spiels |
+| `npc_list_tabs` | 1 | Mit `npc_kind_tabs`: Facial Hair Color und Grillz bekommen zwei Tabs, die Artikel des Spiels und die NPC-Styles |
+| `npc_brows` | 0 | `1` listet beim Friseur auch die 158 NPC-Brauen (das Spiel selbst lässt niemanden Brauen wählen) |
+| `npc_body_tattoos` | 1 | Auch die NPC-Tattoos unterhalb des Kopfes; `0`: nur Kopf und Hals |
+| `other_studio_zones` | 1 | Ein NPC-Tattoo einer Art, die nur das Studio der anderen Figur verkauft, kommt trotzdem in den passenden Zonen-Tab |
+| `piercing_metal` | 1 | NPC-Piercings, die ohne Metall kommen (im Studio schwarz), werden silbern |
+| `compare_hair` | 0 | Zum Aussortieren von Doppelten: NPC-Frisuren-Tabs nach 3D-Modell sortiert, Kacheln mit ihrer Gruppe benannt. Braucht einen Neustart |
+| `prices` | 1 | Ein NPC-Style kostet so viel wie der Shop-Artikel, auf dem er aufsetzt. 0: NPC-Styles sind kostenlos. Die Styles des Spiels behalten ihre Preise |
+| `price_range` | 0 | Experimentell. Mit Preisen kostet ein NPC-Style so viel wie ein fest zugeordneter Originalartikel derselben Art, die Preise unterscheiden sich also |
+| `npc_outfits` | 1 | Lädt ein Outfit eines NPC-Modells, sobald einer seiner Styles im Shop gezeigt oder getragen wird, damit der Style da ist. `0`: nur die Outfits der Gesichtstattoos |
+| `face_tattoos` | 1 | Hält die Outfits von neun NPC-Modellen geladen, in denen die Gang-Gesichtstattoos stecken |
+| `list_outfits_body_tattoos` | 0 | Im Test: NPC-Körpertattoos in einer Studio-Liste laden auch ihre NPC-Outfits (rund 400 Modelle) |
+| `preload_npc_outfits` | 0 | `1` lädt alle NPC-Outfits (rund 500) direkt nach dem Spielstart statt bei Bedarf. Nicht empfohlen |
+| `npc_tiles_always` | 1 | Die Shop-Menüs listen jeden NPC-Style von Anfang an, auch solange sein NPC-Outfit noch nicht geladen ist; das Outfit wird geladen, wenn die Kachel gezeigt wird |
+| `book_npc_styles` | 1 | Ein gekaufter NPC-Style kommt wie ein echter ins Inventar |
+| `redress_after_load` | 1 | Der Mod merkt sich gekaufte NPC-Styles selbst und zieht sie nach dem Laden wieder an |
+| `remove_entry` | 1 | Menüpunkte, die die Styles des Mods von der aktuellen Figur wieder entfernen, einer beim Friseur (Haare, Bärte, Brauen, Make-up) und drei im Tattoostudio (Tattoos, Piercings, Grillz) |
+| `remove_all_tiles` | 1 | Mit `remove_entry`: **Remove Mod Tattoos** und **Remove Mod Piercings** bekommen eine zweite Kachel, die jedes Tattoo bzw. Piercing abnimmt, auch die des Spiels (sie bleiben im Inventar) |
+| `remove_nails_entry` | 1 | Mit `remove_entry` bekommt auch das Nagelstudio so einen Eintrag (ein Reiter mit einer Kachel) |
+| `remove_alert` | 0 | Im Test: die Meldung nach dem Entfernen ist der Hinweisbildschirm des Spiels mit Knopf statt einer Meldungskarte |
+| `other_look_mods` | 1 | Hält sich zurück, wenn ein anderer Mod die Figur umzieht (siehe [Andere Mods](Andere-Mods)) |
+| `logo` | 1 | Kacheln der NPC-Styles zeigen `logo.png` |
+| `mod_symbol` | 0 | Legt `symbol.png` über die rechte untere Ecke des Logos |
+| `random_beard` | 0 | Der Zufalls-Look gibt Jason auch einen zufälligen Bart mit zufälliger Farbe |
+| `start_message` | 1 | Eine Meldung ein paar Sekunden nach dem Laden, dass der Mod geladen ist |
+| `ready_message` | 1 | Mit `preload_npc_outfits=1`: eine zweite Meldung, sobald alle NPC-Styles geladen sind |
+| `developer` | 0 | Für die Entwicklung: zusätzliche Log-Zeilen und eine Menü-Aktion, die Daten für die Generatoren in `tools/` schreibt |
+| `groups` | alle | Arten von Styles, die geöffnet werden: `Hair,FacialHair,Brows,Makeup,Nails,Tattoos,Grills,Piercings` |
+
+</details>
+
+<details>
+<summary><b>Weitere Schlüssel</b> (die meisten setzt das Menü des Mods)</summary>
+
+| Schlüssel | Standard | Bedeutung |
+|---|:---:|---|
+| `notifications` | 2 | Wie viele Meldungen der Mod zeigt: 0 keine, 1 nur Probleme, 2 Probleme und Aktionen |
+| `shop_notices` | 1 | Meldungen erscheinen im eigenen kleinen Fenster des Mods; `0`: in der Hinweisbox des Spiels |
+| `notice_corner` | 0 | Ecke dieses Fensters: 0 oben rechts, 1 oben links, 2 unten rechts, 3 unten links |
+| `check_updates` | 1 | Fragt GitHub einmal pro Spielstart, ob es ein neueres Release gibt. Es wird nichts heruntergeladen |
+| `pause_icon` | 1 | Die ExtendedShops-Zeile im Pause-Menü zeigt das Logo des Mods |
+| `purchase_guard` | 1 | Ein Kauf im Shop ohne deinen Bestätigen-Druck wird abgelehnt |
+| `npc_guard` | 1 | Ein NPC mit dem anderen Körper zeigt nie eine für deine Figur angepasste Style-Datei: er bekommt einen passenden Style seines eigenen Körpers |
+| `body_fit` | 1 | Hat das Spiel denselben Style schon für deinen Körper, wird dieses Modell benutzt |
+| `tattoo_hair` | 1 | Die Vorschauen von Kopf & Hals können bei Tattoos und Piercings des Mods die Haare zurückbinden |
+| `logo_size` | 75 | Größe des Logos auf den Kacheln, in Prozent |
+| `npc_outfit_keep_seconds`, `npc_outfits_max` | 90, 60 | Wie lange ein NPC-Outfit geladen bleibt, nachdem seine Styles zuletzt gezeigt wurden, und wie viele höchstens |
+
+Der Abschnitt `[Random]` hält fest, was das Zufalls-Look-Panel setzt (Stil, Schleifenzeit, Lautstärke, Kategorien,
+die Controller-Tasten), und `[Convert] game_folder=` nennt den Spielordner für die Umwandlung, falls der Mod ihn nicht
+selbst findet.
+
+</details>
+
+### Texte
+
+Abschnitt `[Texts]`. Die Namen der Tabs, Menüpunkte und Kacheln des Mods und ein paar Meldungen lassen sich hier
+ändern, zum Beispiel zum Übersetzen oder um dem Mod einen anderen Namen zu geben. Das eigene Menü des Mods und das
+Zufalls-Look-Panel sind englisch.
+
+<details>
+<summary><b>Alle Texte und ihre Standardwerte</b></summary>
+
+| Schlüssel | Standard |
+|---|---|
+| `mod_name` | `ExtendedShops` (Badge und Herkunftszeile der NPC-Styles, Titel der Startmeldung) |
+| `npc_tab` | `NPCs` |
+| `variants_tab` | `Variants` (Tab der Frisuren-Varianten) |
+| `own_tab` | `Standard` (Tab der Artikel des Spiels in Facial Hair Color und Grillz) |
+| `jason_tab`, `lucia_tab` | `Jason`, `Lucia` |
+| `remove_entry`, `remove_tile` | `Remove Mod Styles` (Menüpunkt beim Friseur), `Remove all mod styles` (seine Kachel) |
+| `remove_tattoos`, `remove_piercings`, `remove_grillz` | `Remove Mod Tattoos`, `Remove Mod Piercings`, `Remove Mod Grillz` (Menüpunkte im Tattoostudio) |
+| `remove_nails` | `Remove Mod Nails` (Reiter im Nagelstudio) |
+| `remove_all_tattoos`, `remove_all_piercings` | `Remove All Tattoos`, `Remove All Piercings` (die zweiten Kacheln) |
+| `removed_message` | `The mod's styles were taken off this character.` |
+| `start_message` | `Version {version} loaded` (`{version}` = Version des Mods) |
+| `ready_message` | `All {count} NPC styles are ready` (nur mit `preload_npc_outfits=1`; `{count}` = Zahl der geladenen NPC-Styles) |
+| `hair_variant` | `Variant` (Name der Varianten einer Frisuren-Kachel: Variant 1, 2, 3 ...) |
+| `remove_beard_tile` | `Clean Shaven` |
+| `alert_button` | `OK` (Knopf des Hinweisbildschirms mit `remove_alert=1`) |
+| `other_mod_message` | `Another mod changes the character's look. Bought NPC styles are not put back on until the game is restarted.` |
+
+</details>
+
+### Logo und Symbol
+
+`logo.png` und `symbol.png` in `bin\plugins\ExtendedShops\` lassen sich durch eigene Bilder ersetzen (PNG, quadratisch,
+transparent, höchstens 512 × 512). Eine geänderte Datei gilt ab dem nächsten Spielstart. Quelle und Generator des Logos
+liegen in [`assets/logo`](https://github.com/iMex6K/ExtendedShops/blob/main/assets/logo).
+
+### Dateien
+
+Alle in `bin\plugins\ExtendedShops\`:
+
+<details>
+<summary><b>Alle Dateien</b></summary>
+
+| Datei | Zweck |
+|---|---|
+| `ExtendedShops.ini` | Einstellungen |
+| `ExtendedShops.log`, `ExtendedShops.previous.log` | Log dieser und der letzten Sitzung. **Bitte bei Fehlermeldungen anhängen.** |
+| `KeptStyles.txt` | Gekaufte NPC-Styles pro Figur (zum Wiederanziehen nach dem Laden) |
+| `TattooCameras.txt` | Die Kameras, die du für NPC-Tattoos gewählt hast |
+| `catalog.txt` | Shop-Listen und Artikel, die der Mod beim Spielen gelernt hat |
+| `RandomLookBackup.txt`, `UnderwearBackup.txt` | Dein eigener Look, solange Zufalls-Look oder Unterwäsche-Modus an sind, damit er auch nach einem Absturz zurückkommt |
+| `UnderwearLook.txt` | Die Unterwäsche-Sets für den Zufalls-Look |
+| `esconvert.exe`, `convert_models.txt` | Der Konverter und die Liste der Modelle, die er umwandelt |
+| `converted.txt`, `convert_*.txt`, Ordner `converted\` | Was der Konverter angepasst hat, sein Fortschritt und seine Fehler, und die angepassten Kopien |
+| `reported_styles.txt` | Styles, die du als falsch gemeldet hast |
+| `ExtendedShops_report.txt`, `ExtendedShops_worn_styles.txt` | Von der About-Seite geschrieben, für Fehlerberichte |
+| `logo.png`, `symbol.png` | Kachelbild und Symbol |
+| `installed.txt`, `Uninstall ExtendedShops.exe` | Vom Setup-Programm: die Liste der installierten Dateien und der Uninstaller |
+
+</details>

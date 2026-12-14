@@ -1,0 +1,17 @@
+<!-- Written by tools/sync_wiki.py from docs/guide.md. Edit that file in the repository, not this page. -->
+**English** · [Deutsch](Fehler-melden) · [Overview](Home)
+
+<a name="found-a-bug"></a>
+<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-bug.jpg" alt="Found a bug?" width="100%">
+
+> [!TIP]
+> Look at [Known issues](Known-issues) first; floating hair or misplaced grillz are known and depend on the style.
+
+[Open an issue](https://github.com/iMex6K/ExtendedShops/issues/new). The quickest way: in the mod's menu, **About** →
+**Report a problem** writes `ExtendedShops_report.txt` (version, runner, settings, worn styles, the end of the log;
+nothing is sent). Attach it, or add by hand:
+
+1. `ExtendedShops.log` from `bin\plugins\ExtendedShops\` (after a crash also `ExtendedShops.previous.log`, since the
+   next start begins a new log) and `bin\vise.log`.
+2. The mod's version (first line of the log) and the other mods and scripts you use.
+3. What you did, what you expected, and a screenshot if it is about something you see.

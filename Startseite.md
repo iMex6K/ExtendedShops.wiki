@@ -1,0 +1,20 @@
+<p align="center"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/banner.jpg?v=1" alt="ExtendedShops" width="100%"></p>
+
+**Deutsch** · [English](Home)
+
+Hier steht alles, was nicht ins kurze README passt. Such dir aus, was du brauchst:
+
+| Seite | Was dort steht |
+|---|---|
+| **[Installieren](Installieren)** | Voraussetzungen, installieren, aktualisieren, deinstallieren |
+| **[Voreinstellungen](Voreinstellungen)** | Immersive, Complete, Lite, Custom |
+| **[Bilder](Bilder)** | So sieht es in den Shops aus |
+| **[Funktionen](Funktionen)** | Shops, NPC-Styles, Umwandlung, Zufalls-Look, Styles entfernen |
+| **[Einstellungen](Einstellungen)** | Das Menü des Mods, jeder ini-Schalter, Texte, Dateien |
+| **[Andere Mods](Andere-Mods)** | Charakter-Editoren, Trainer, vise-menu |
+| **[Bekannte Probleme](Bekannte-Probleme)** | Was noch nicht klappt |
+| **[Fehler melden](Fehler-melden)** | Was du schicken kannst |
+| **[Für Modder](Für-Modder)** | Wie es funktioniert, Style-Listen, selbst bauen |
+| **[Credits und Lizenz](Credits-und-Lizenz)** | Credits, Lizenz, Urheberrecht |
+
+[Herunterladen](https://github.com/iMex6K/ExtendedShops/releases) · [Kurzes README](https://github.com/iMex6K/ExtendedShops/blob/main/README.de.md) · [Fehler melden](https://github.com/iMex6K/ExtendedShops/issues/new)

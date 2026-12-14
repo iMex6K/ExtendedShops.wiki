@@ -1,8 +1,20 @@
-<p align="center"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/banner.jpg" alt="ExtendedShops" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/banner.jpg?v=1" alt="ExtendedShops" width="100%"></p>
 
-# ExtendedShops wiki
+**English** · [Deutsch](Startseite)
 
-- **[Guide (English)](Guide)**: installing, every feature, every setting, other mods, known issues, how it works
-- **[Handbuch (Deutsch)](Handbuch)**: Installieren, jede Funktion, jede Einstellung, andere Mods, bekannte Probleme
+Everything that does not fit into the short README. Pick what you need:
 
-Download and the short overview: [README](https://github.com/iMex6K/ExtendedShops) · [Releases](https://github.com/iMex6K/ExtendedShops/releases)
+| Page | What it holds |
+|---|---|
+| **[Installation](Installation)** | Requirements, install, update, uninstall |
+| **[Presets](Presets)** | Immersive, Complete, Lite, Custom |
+| **[Screenshots](Screenshots)** | What it looks like in the shops |
+| **[Features](Features)** | Shops, NPC styles, conversion, random look, removing styles |
+| **[Settings](Settings)** | The mod's menu, every ini switch, texts, files |
+| **[Other mods](Other-mods)** | Character editors, trainers, vise-menu |
+| **[Known issues](Known-issues)** | What does not work yet |
+| **[Report a bug](Report-a-bug)** | What to send |
+| **[For modders](For-modders)** | How it works, notes, style lists, building |
+| **[Credits](Credits)** | Credits, license, copyright |
+
+[Download](https://github.com/iMex6K/ExtendedShops/releases) · [Short README](https://github.com/iMex6K/ExtendedShops) · [Report a bug](https://github.com/iMex6K/ExtendedShops/issues/new)

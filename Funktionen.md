@@ -1,0 +1,157 @@
+<!-- Written by tools/sync_wiki.py from docs/guide.de.md. Edit that file in the repository, not this page. -->
+[English](Features) · **Deutsch** · [Übersicht](Startseite)
+
+<a name="funktionen"></a>
+<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-features.de.jpg" alt="Funktionen" width="100%">
+
+### In den Shops
+
+In den Shop gehen, hinsetzen und stöbern. Alles, was du kaufst, steckt in den normalen Shop-Menüs, und neue Tabs und
+Kacheln sehen aus wie die des Spiels.
+
+| Shop | Was neu ist |
+|---|---|
+| **Friseur / Haarsalon** | Jede Frisur, jeder Bart, jede Farbe und jedes Make-up des Spiels, ein Tab **NPCs** mit den NPC-Frisuren und ein Tab **Variants**, NPC-Tabs für Haarfarben und Make-up, NPC-Bärte und -Bartfarben, ein Tab **Jason** bzw. **Lucia** für die Styles der anderen Figur, **Remove Mod Styles** in der Hauptliste |
+| **Tattoostudio** | Jedes Tattoo, Piercing und Grillz, ein NPC-Tab für jede Tattoo-Zone und für Piercings, die Gang-Gesichtstattoos unter Kopf & Hals, NPC-Grillz, die Tattoos der anderen Figur, **Remove Mod Tattoos / Piercings / Grillz** neben Grillz |
+| **Nagelstudio** | Jeder Nagel-Style, dazu ein Tab **NPCs** mit den NPC-Nägeln |
+
+- **Volle Shop-Listen:** jede Filiale bietet alles, was irgendein Shop dieser Art verkauft. Oder, wenn du willst,
+  Shops mit eigenem Sortiment wie im Originalspiel (`all_styles_everywhere=0`): jeder verkauft seinen eigenen, festen
+  Teil der neuen Styles, und eine andere Filiale desselben Shops hat andere
+- **Gesperrte Styles offen:** Styles, die ein Magazin, ein Story-Kapitel, eine Edition oder ein Pack brauchen, sind
+  sofort kaufbar
+- **Styles beider Figuren:** Jasons Styles in Lucias Shops und umgekehrt, mit den Tabs, die nur der Shop der anderen
+  Figur hat (Lucia bekommt Bart und Rasur, Jason Make-up), und einem eigenen Tab **Jason** / **Lucia** pro Reihe,
+  damit die Styles der anderen Figur nicht zwischen deinen eigenen landen
+- **Gekauft wie die Styles des Spiels:** ein Kauf braucht deinen Bestätigen-Druck, die Kachel bekommt den Haken des
+  Spiels, und der Style landet im Inventar und im Spielstand. NPC-Styles kosten so viel wie der spieleigene Style, auf
+  dem sie aufsetzen (oder nichts, wenn du willst)
+- **Dein Look bleibt:** der Mod zieht gekaufte NPC-Styles nach dem Laden eines Spielstands und nach dem Umziehen durch
+  das Spiel wieder an
+- **Passende Kamera und Optik:** NPC-Styles bekommen Kamera und Pose der Styles ihrer Art. Bei einem NPC-Tattoo kannst
+  du mit <kbd>Bild auf</kbd> / <kbd>Bild ab</kbd> (Steuerkreuz hoch / runter) eine andere Kamera wählen, und der Mod
+  merkt sich deine Wahl. In den Vorschauen von Kopf & Hals bindet <kbd>T</kbd> (<kbd>L3</kbd>) die Haare zurück, damit
+  Gesicht, Hals und Ohren zu sehen sind
+- **Frisuren-Varianten auf einer Kachel:** Frisuren mit demselben 3D-Modell liegen auf einer Kachel; Steuerkreuz
+  hoch / runter wechselt zwischen den Varianten
+
+### NPC-Styles
+
+- **5.171 NPC-Styles als Shop-Artikel:** Frisuren, Bärte und Schnurrbärte, Haar- und Bartfarben, Make-up, Tattoos,
+  Piercings, Nägel und Grillz, die das Spiel nur NPCs anzieht, jeweils neben den Artikeln derselben Art
+- **NPC-Tabs pro Art:** NPC-Frisuren, -Haarfarben, -Make-up und -Nägel, jede Tattoo-Zone und die Piercings haben einen
+  eigenen Tab **NPCs**. Facial Hair Color und Grillz, im Spiel Listen ohne Tabs, bekommen einen Tab für die Artikel des
+  Spiels und einen für die NPC-Styles
+- **Tab für Varianten:** NPC-Frisuren, die das 3D-Modell einer Frisur aus dem Shop nutzen, stehen in einem Tab
+  **Variants** hinter dem NPC-Tab, so zeigt der NPC-Tab die Frisuren, die nur der Mod bringt
+- **Gang-Gesichtstattoos:** die Gesichtstattoos der NPCs im Tattoostudio unter Kopf & Hals
+- **Namen, Logo und Badge:** NPC-Styles bekommen lesbare Namen ("NPC Hairstyle 12"), das ExtendedShops-Logo auf der
+  Kachel statt eines leeren Bildes und den Mod-Namen dort, wo das Spiel einen Pack-Namen zeigt, so erkennst du sie
+  immer. NPC-Piercings, die das Spiel ohne Metall lässt (das Studio zeigt sie schwarz), sind silbern wie die meisten
+  Piercings aus dem Studio
+- **Geladen, wenn gebraucht:** das Spiel hat einen NPC-Style nur, solange ein NPC-Outfit damit geladen ist. Sobald ein
+  Style im Shop gezeigt oder getragen wird, lädt der Mod ein Outfit eines NPC-Modells, das ihn mitbringt (dafür wird
+  kein NPC erzeugt)
+
+<details>
+<summary><b>In Zahlen</b></summary>
+
+| | |
+|---|---:|
+| **NPC-Styles als neue Shop-Artikel** | **5.171** |
+| &nbsp;&nbsp;Tattoos (einschließlich der Gang-Gesichtstattoos) | 1.759 |
+| &nbsp;&nbsp;Frisuren | 1.290 |
+| &nbsp;&nbsp;Bartfarben | 907 |
+| &nbsp;&nbsp;Haarfarben | 376 |
+| &nbsp;&nbsp;Piercings | 301 |
+| &nbsp;&nbsp;Make-up | 219 |
+| &nbsp;&nbsp;Nägel | 201 |
+| &nbsp;&nbsp;Bärte und Schnurrbärte | 100 |
+| &nbsp;&nbsp;Grillz | 18 |
+| **Styles des Spiels in Shops, die sie vorher nicht hatten** (Styles der anderen Figur, Styles ohne Shop) | **1.337** |
+| **Neu in den Shops, insgesamt** | **rund 6.500** |
+
+Dazu jeder Magazin-, Kapitel-, Editions- und Pack-Style freigeschaltet, und mit `npc_brows=1` noch 158 NPC-Brauen.
+Frisuren mit demselben 3D-Modell liegen im Shop auf einer Kachel, die Frisuren-Tabs zeigen also weniger Kacheln als
+Styles.
+
+**Wie neu sind die NPC-Styles?** Wir haben 4.768 davon mit den Styles des Spiels verglichen
+([Style-Prüfung](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/style_check.md); die seitdem ergänzten Frisuren fehlen dort noch): **849 sind
+einzigartig**, mit einem 3D-Modell oder Texturen, die kein Style des Spiels hat, und **383 sind Varianten**, die das
+Modell eines Styles aus dem Shop in anderer Farbe, Musterung oder anderem Material nutzen. Bei den übrigen 3.536, vor
+allem Tattoos, Make-up und Farben, verraten die Spieldateien es nicht, weil ihr Aussehen am Namen des Kits hängt. Die
+vollständigen Listen stehen in [`docs/styles`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles).
+
+</details>
+
+### Passend für deinen Körper
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/fit-before-after.jpg" alt="Vor und nach der Umwandlung" width="100%"><br>
+  <sub>Derselbe NPC-Style vor und nach der Umwandlung</sub>
+</p>
+
+- **NPC-Style-Umwandlung:** viele NPC-Styles sind nur für einen Körper gemacht und würden am anderen schweben oder
+  falsch sitzen. Der Mod formt sie aus deinen eigenen Spieldateien auf Jasons und Lucias Kopf um, im Hintergrund mit
+  niedriger Priorität, und macht nach einem Neustart dort weiter, wo er aufgehört hat
+- **Du wählst, was umgewandelt wird:** Frisuren, Piercings, Grillz sowie Make-up, Brauen, Nägel und Bärte
+- **Falschen Style melden:** ein Style, der noch falsch aussieht, lässt sich im Shop melden (<kbd>R3</kbd> +
+  Steuerkreuz runter oder <kbd>Strg</kbd> + <kbd>Umschalt</kbd> + <kbd>C</kbd>); er wird dann sorgfältiger neu angepasst
+
+### Zufalls-Look
+
+<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/random-panel.jpg" alt="Das Zufalls-Look-Panel" width="100%">
+
+- **Ein neuer Look auf Knopfdruck,** aus allen Styles des Spiels, kostenlos. Dein eigener Look wird vorher gesichert
+  und kommt zurück, wenn du den Modus verlässt
+- **Öffnen** mit <kbd>R3</kbd> + Steuerkreuz hoch, <kbd>Strg</kbd> + <kbd>Umschalt</kbd> + <kbd>R</kbd> oder aus dem
+  Menü des Mods. <kbd>B</kbd> / <kbd>Esc</kbd> beendet ihn
+- **Bewegen** mit Steuerkreuz oder Pfeiltasten, Wert ändern mit links / rechts, bestätigen mit <kbd>A</kbd> /
+  <kbd>Enter</kbd>. <kbd>R3</kbd> + Steuerkreuz runter oder <kbd>H</kbd> blendet das Panel für Screenshots aus
+
+<details>
+<summary><b>Alle Zeilen des Panels</b></summary>
+
+| Zeile | Was sie macht |
+|---|---|
+| **Randomize** | Ein neuer Look. Ist **Loop** gesetzt (alle 3 bis 30 Sekunden), startet und stoppt die Zeile stattdessen die Schleife |
+| **Previous look**, **Save this look** | Einen Look zurück, oder den Look behalten, der dir gefällt |
+| **Randomizes** | Was ein neuer Look ändert: Everything, Hair, Hair color, Beard, Beard color, Makeup, Tattoos, Piercings oder Grillz |
+| **Underwear** | Zeigt den Look in Unterwäsche: ein Set aus dem Studio oder ein eigenes |
+| **Camera** | Free (die Kamera des Spiels) oder eine feste Ansicht für Screenshots: Auto, Face, Upper body, Full body, Back, Left side, Right side |
+| **Only ES styles** | Nur die Styles, die ExtendedShops bringt, keine des Spiels |
+| **Style** | 15 Stile: Clean, Natural, Balanced, Glam, Bold, Inked, Punk, Wild, Gang, 80s, Hip-hop, Rockabilly, Raver, Biker, Max ink. Aufgeklappt zeigt die Zeile, was der Stil setzt, und jeder Wert lässt sich ändern: Tattoos, Face tattoos, Piercings, Makeup, Grillz, Hair length (Any, Short, Medium, Long) und Dreads (Allowed, None, Only dreads) |
+| **Categories** | Welche Arten "Everything" ändert: Haare, Bart, Make-up, jede Tattoo-Zone, Piercings, Grillz. <kbd>X</kbd> / <kbd>Entf</kbd> auf einer Kategorie nimmt sie sofort ab |
+| **More** | Better randomness (ein gerade getragener Style setzt die nächsten 10 bis 20 Looks aus) und den getragenen Bikini als eigenes Set speichern |
+
+</details>
+
+### Mod-Styles wieder entfernen
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-help.jpg?v=2" alt="Die Help-Seite im Menü des Mods nimmt die Styles des Mods ohne Shop ab" width="100%"><br>
+  <sub>Die Help-Seite im Menü des Mods nimmt die Styles des Mods ohne Shop ab</sub>
+</p>
+
+Am schnellsten geht es im Menü des Mods: **Help** nimmt alle Styles des Mods oder eine Art sofort ab, ohne Shop. Die
+Shops haben außerdem eigene Menüpunkte des Mods mit je einer Kachel (`remove_entry=0` schaltet sie ab dem nächsten
+Spielstart ab):
+
+| Shop | Menüpunkt | Nimmt ab |
+|---|---|---|
+| Friseur / Haarsalon | **Remove Mod Styles**, in der Hauptliste | Haare, Bärte, Brauen und Make-up |
+| Tattoostudio | **Remove Mod Tattoos**, **Remove Mod Piercings**, **Remove Mod Grillz**, neben Grillz | je eine Art; Tattoos und Piercings haben eine zweite Kachel, die **alle** abnimmt, auch die des Spiels |
+| Nagelstudio | **Remove Mod Nails**, ein Tab | Nägel |
+
+Markieren zeigt dich in der Vorschau ohne diese Styles, Kaufen (kostenlos) nimmt sie ab.
+
+<details>
+<summary><b>Was genau abgenommen wird</b></summary>
+
+NPC-Styles verschwinden aus der Liste des Mods für diese Figur; die Styles der anderen Figur bleiben in deinem
+Inventar, werden aber abgenommen (das Spiel löscht nie einen Style, den es dir verkauft hat). NPC-Styles, die deine
+Figur trägt, ohne dass der Mod sie kennt (etwa aus einem älteren Spielstand), gehen auch mit ab. Echte Shop-Artikel
+deiner eigenen Figur nimmt nur die zweite Kachel im Tattoostudio ab (**Remove All Tattoos**, **Remove All
+Piercings**); sie bleiben dein Besitz.
+
+</details>

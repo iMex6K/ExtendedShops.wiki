@@ -1,0 +1,133 @@
+<!-- Written by tools/sync_wiki.py from docs/guide.md. Edit that file in the repository, not this page. -->
+**English** · [Deutsch](Für-Modder) · [Overview](Home)
+
+<a name="for-modders"></a>
+<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-modders.jpg" alt="For modders" width="100%">
+
+How the mod works inside, what we found out about the game and how to build it.
+
+### How it works
+
+The shops ask the game a few questions through natives: which items does this list hold, is this item sold here, is
+it unlocked. ExtendedShops hooks those natives, lets the game answer first and then turns a "no" into a "yes" for
+style items, or hands back a longer list.
+
+**NPC styles** are styles (kits) no shop sells. In this game an item's key is its kit hash, so an item with an NPC
+kit's hash as key shows that NPC style, if the item database accepts it. The mod makes it accept it in two ways:
+
+1. Every ITEMDATABASE, INVENTORY and UNLOCK native that gets an NPC style's key is answered for a real item of the
+   same kind (the template) instead, and item info handed back names the NPC key again.
+2. At game start, before a saved game is loaded, the mod copies the template's entries in the game's item tables for
+   every NPC style, with the key changed. From then on the inventory books, saves and dresses an NPC style like a
+   real one.
+
+**NPC outfits:** many NPC styles only exist in the game's kit store while an NPC that wears them is around. Loading the
+first outfit of an NPC model brings all its kits along, so when a shop shows an NPC style or the player wears one, the
+mod asks the game to load one outfit of a model that holds it and keeps it for the session. Which kit belongs to which
+model and category is in generated tables, so lists and tabs need no loaded kit. No NPC is created.
+
+**The logo** is a texture of the mod's own with an asset entry of its own; the mod answers the tile picture's size,
+loaded and lookup questions for its key.
+
+**Own tabs and entries** (NPCs, Jason / Lucia, Remove Mod Styles) are extra nodes in the shop's menu tree, answered in
+the hooks of the menu natives; their titles and item names come from a hook on the game's text lookup.
+
+**Putting styles back on** after loading works like the game's own shops do it: copy the player's look into an outfit
+collection, put the kept styles into it, let the game load it and apply it to the player.
+
+<details>
+<summary><b>Source files</b></summary>
+
+| File | Purpose |
+|---|---|
+| `plugin_main.cpp` | Plugin entry, log, the pages of the mod's menu, pause menu row, tick |
+| `mod_gui.cpp`, `overlay_toast.cpp`, `notify.cpp`, `input_device.cpp` | The mod's own menu window, the small message window and side panels, input |
+| `config.cpp` | The ini |
+| `style_rules.cpp`, `catalog_file.cpp` | Which lists are style lists and which items they get (no game code) |
+| `native_hooks.cpp` | Hooks on the shop natives, the unlock checks and the item lookup |
+| `native_aliases.cpp` | NPC style keys in the item natives, purchase and preview watch, other look mods |
+| `item_tables.cpp` | Copies template entries into the item tables for every NPC style |
+| `item_texts.cpp`, `item_marks.cpp` | Names, badge and source line of the mod's items |
+| `shop_tabs.cpp`, `mod_actions.hpp` | Own tabs and the Remove Mod Styles entry |
+| `kept_styles.cpp` | Remembers bought NPC styles and puts them back on after loading; the random look |
+| `convert.cpp`, `body_fit.cpp`, `tools/esconvert` (Rust) | Fitting styles to the other body: starts the converter, uses its results |
+| `hair_variants.cpp` | Hairstyles of one 3D model on one tile |
+| `update_check.cpp`, `portrait_refresh.cpp` | Check for a newer release, the character wheel's portrait |
+| `npc_outfits.cpp` | Loads the NPC outfits that bring the NPC styles shown or worn, and the face tattoos |
+| `tattoo_camera.cpp` | Camera choice for NPC tattoos (Page Up / Page Down, `TattooCameras.txt`) |
+| `safe_lock.cpp` | Locks that log instead of hanging when a hook is entered twice |
+| `mod_picture.cpp`, `hud_card.cpp`, `start_message.cpp` | Logo on the tiles, the start message card |
+| `game_calls.cpp`, `game_image.cpp` | Finding the game image, calling native handlers directly |
+| `virtual_items.cpp` | Which NPC style borrows from which real item |
+| `style_dump.cpp`, `character_kit_scan.cpp`, `ui_research.cpp`, `hook_times.cpp` | Developer tools (only with `developer=1`) |
+| `*_items.hpp`, `virtual_*.hpp`, `catalog_seed.hpp`, `alias_sites.hpp`, `npc_kit_models.hpp`, `npc_kit_categories.hpp`, `hair_duplicates.hpp`, `tattoo_poses.hpp` | Generated tables (see `tools/`) |
+
+</details>
+
+### Notes for other modders
+
+Everything we learned on the way, with the exact hashes and offsets, is in
+[`docs/modding-notes.md`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/modding-notes.md), including how we did the visible parts:
+
+- [the logo on the item tiles and the message card](https://github.com/iMex6K/ExtendedShops/blob/main/docs/modding-notes.md#pictures-and-message-cards)
+- [own tabs and the Remove Mod Styles tile](https://github.com/iMex6K/ExtendedShops/blob/main/docs/modding-notes.md#own-menu-entries-and-action-tiles)
+- [item names, badges and texts](https://github.com/iMex6K/ExtendedShops/blob/main/docs/modding-notes.md#item-names-badges-and-texts)
+- [loading NPC styles without NPCs](https://github.com/iMex6K/ExtendedShops/blob/main/docs/modding-notes.md#loading-an-npcs-outfit-without-the-npc) and
+  [the character kit files](https://github.com/iMex6K/ExtendedShops/blob/main/docs/modding-notes.md#character-kit-files)
+
+**Style and item list:** [`docs/styles`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles) has every style item of the game
+([`shop_items.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/shop_items.csv): 1,466 items with name, kind and which shops sell them) and every NPC
+style ([`npc_styles.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/npc_styles.csv): kind, shop and the NPC models that wear them), generated from
+the game files by `tools/gen_style_list.py`, plus [`style_check.md`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/style_check.md) /
+[`style_check.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/style_check.csv) (every NPC style compared with the game's styles by model and textures,
+`tools/gen_style_check.py`).
+
+The short version:
+
+- **Shop lists** come from `_ITEMDATABASE_GET_ITEM_SOURCE_LIST` (a span of 8-byte entries) and the menu tree from
+  `_ITEMDATABASE_GET_ITEM_SET_ENTRIES` (24-byte entries, item key first). Handing back your own span works, as long as
+  the memory stays alive: scripts keep the view for a while.
+- **Tabs** come from `_ITEMDATABASE_GET_ITEM_SUBSETS`. A tab's title is the text whose label is the node key.
+- **Kit hash == item key.** A shop previews an item by putting `0x44E21C90 << 32 | key` into an outfit collection.
+- **The shop menu filters entries** whose item record does not belong to the list. A virtual item has to borrow the
+  record of an item from the same list, not just of the same kind.
+- **Purchases** are refused by a transaction unlock check (RVA `0x2EC3CA0`) with `B1362542` (item not unlocked) or
+  `1AE73071` (required pack missing). Forcing `_INVENTORY_VALIDATE_ITEM_LIST` alone books nothing.
+- **Item tables** are sorted arrays with a 16-bit count: object A (`0xABB9AA8`) +0x18 items, +0x30 item extras,
+  object B (`0xABB75A0`) +0x58 item definitions. A new item needs entries in all three. Extend them once at start;
+  inserting while the game runs froze it.
+- **NPC-only kits** (face tattoos and more) are only in the kit store while an outfit that holds them is loaded.
+  `REQUEST_MODEL` alone does not load character kits; requesting the model's first outfit does.
+- **Own texts** for any number of items: answer unknown labels in the game's text lookup (RVA `0x37580D0`).
+  `VISE::_SET_TEXT_LABEL` only overrides up to 64 existing labels.
+- **Badges and edition lines** are labels shared by all items; to change them per item, swap the label in the menu's
+  data binding step (RVA `0x100B0C0`), not in the text lookup.
+- **Saved games keep NPC items** that are in the item tables, but the game only equips at load what it can dress right
+  away.
+
+### All styles at a glance
+
+[`docs/styles`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles) lists everything the mod offers, generated from the game's files: the game's own style
+items (with the shops that sell them and the shops the mod adds them to), the NPC styles (kind, shop and which NPC
+models wear them), the [style check](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/style_check.md) of all NPC styles (unique, variant or not comparable)
+and the [hairstyle groups](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/hair_duplicates.md) by 3D model. GitHub shows the CSV files as searchable
+tables.
+
+### Building
+
+With MinGW-w64 (Linux, WSL or MSYS2):
+
+```bash
+sudo apt install g++-mingw-w64-x86-64-posix   # Debian/Ubuntu
+./build.sh                                     # -> build/ExtendedShops.asi
+```
+
+The converter is a Rust program (`tools/esconvert`, `cargo build --release --target x86_64-pc-windows-gnu`), and
+`tools/installer/build.sh` builds the setup program and the uninstaller.
+
+GitHub Actions builds every push and pull request and uploads a ready-to-copy `bin` folder (with logo and symbol) as
+an artifact.
+
+The tables in `src/*.hpp` are generated by the Python scripts in `tools/` from game data and from data the mod writes
+with `developer=1`. Neither is part of this repository; a normal build doesn't need them.
+
