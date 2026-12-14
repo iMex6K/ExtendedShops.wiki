@@ -44,7 +44,8 @@ Alles andere steht in `bin\plugins\ExtendedShops\ExtendedShops.ini`, Abschnitt `
 
 > [!NOTE]
 > "Standard" ist, was der Mod in eine neue ini schreibt. Bei einer neuen Installation wendet die Einrichtung danach
-> die Voreinstellung **Immersive** an, die `cross_character=0` und `all_styles_everywhere=0` setzt.
+> die Voreinstellung **Complete** an: die Styles der anderen Figur in den Shops, jeder Shop verkauft alles, NPC-Styles
+> haben Preise.
 
 <details>
 <summary><b>Alle Schalter</b></summary>

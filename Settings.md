@@ -43,8 +43,8 @@ Everything else is in `bin\plugins\ExtendedShops\ExtendedShops.ini`, section `[E
 Changes in the ini are read at the next game start.
 
 > [!NOTE]
-> "Default" is what the mod writes into a new ini. On a new install the setup then applies the **Immersive** preset,
-> which sets `cross_character=0` and `all_styles_everywhere=0`.
+> "Default" is what the mod writes into a new ini. On a new install the setup then applies the **Complete** preset:
+> the other character's styles in the shops, every shop sells everything, NPC styles have prices.
 
 <details>
 <summary><b>All switches</b></summary>
