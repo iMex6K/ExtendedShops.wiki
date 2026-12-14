@@ -170,7 +170,7 @@ All in `bin\plugins\ExtendedShops\`:
 | `esconvert.exe`, `convert_models.txt` | The converter and the list of models it converts |
 | `converted.txt`, `convert_*.txt`, folder `converted\` | What the converter fitted, its progress and its errors, and the fitted copies |
 | `reported_styles.txt` | Styles you reported as looking wrong |
-| `ExtendedShops_report.txt`, `ExtendedShops_worn_styles.txt` | Written from the About page, for bug reports |
+| `reports\ExtendedShops_report_<time>.txt`, `ExtendedShops_worn_styles.txt` | Written from the About page, for bug reports |
 | `logo.png`, `symbol.png` | Tile picture and symbol |
 | `installed.txt`, `Uninstall ExtendedShops.exe` | From the setup program: the list of installed files and the uninstaller |
 

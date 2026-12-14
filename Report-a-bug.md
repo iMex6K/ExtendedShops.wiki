@@ -8,8 +8,8 @@
 > [!TIP]
 > Look at [Known issues](Known-issues) first; floating hair or misplaced grillz are known and depend on the style.
 
-[Open an issue](https://github.com/iMex6K/ExtendedShops/issues/new). The quickest way: in the mod's menu, **About** →
-**Report a problem** writes `ExtendedShops_report.txt` (version, runner, settings, worn styles, the end of the log;
+[Open an issue](https://github.com/iMex6K/ExtendedShops/issues/new?template=bug_report.yml). The quickest way: in the mod's menu, **About** →
+**Report a problem** writes a report file into `plugins\ExtendedShops\reports\` (version, runner, settings, worn styles, the end of the log;
 nothing is sent). Attach it, or add by hand:
 
 1. `ExtendedShops.log` from `bin\plugins\ExtendedShops\` (after a crash also `ExtendedShops.previous.log`, since the

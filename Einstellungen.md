@@ -173,7 +173,7 @@ Alle in `bin\plugins\ExtendedShops\`:
 | `esconvert.exe`, `convert_models.txt` | Der Konverter und die Liste der Modelle, die er umwandelt |
 | `converted.txt`, `convert_*.txt`, Ordner `converted\` | Was der Konverter angepasst hat, sein Fortschritt und seine Fehler, und die angepassten Kopien |
 | `reported_styles.txt` | Styles, die du als falsch gemeldet hast |
-| `ExtendedShops_report.txt`, `ExtendedShops_worn_styles.txt` | Von der About-Seite geschrieben, für Fehlerberichte |
+| `reports\ExtendedShops_report_<time>.txt`, `ExtendedShops_worn_styles.txt` | Von der About-Seite geschrieben, für Fehlerberichte |
 | `logo.png`, `symbol.png` | Kachelbild und Symbol |
 | `installed.txt`, `Uninstall ExtendedShops.exe` | Vom Setup-Programm: die Liste der installierten Dateien und der Uninstaller |
 

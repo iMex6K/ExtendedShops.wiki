@@ -9,8 +9,8 @@
 > Schau vorher in die [Bekannten Probleme](Bekannte-Probleme); schwebende Haare oder falsch sitzende Grillz sind
 > bekannt und hängen vom Style ab.
 
-[Issue öffnen](https://github.com/iMex6K/ExtendedShops/issues/new). Am schnellsten: im Menü des Mods schreibt **About** →
-**Report a problem** die Datei `ExtendedShops_report.txt` (Version, Runner, Einstellungen, getragene Styles, das Ende
+[Issue öffnen](https://github.com/iMex6K/ExtendedShops/issues/new?template=bug_report.yml). Am schnellsten: im Menü des Mods schreibt **About** →
+**Report a problem** eine Berichtsdatei nach `plugins\ExtendedShops\reports\` (Version, Runner, Einstellungen, getragene Styles, das Ende
 des Logs; es wird nichts gesendet). Häng sie an, oder leg von Hand dazu:
 
 1. `ExtendedShops.log` aus `bin\plugins\ExtendedShops\` (nach einem Absturz auch `ExtendedShops.previous.log`, weil
