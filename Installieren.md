@@ -34,7 +34,7 @@
 > Du musst uns das nicht einfach glauben. Der Quellcode liegt in diesem Repository
 > ([tools/installer](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer)), die Release-Dateien werden daraus von
 > [GitHub Actions](https://github.com/iMex6K/ExtendedShops/blob/main/.github/workflows/release.yml) gebaut, und zu jedem Release gibt es `.sha256`-Dateien, mit denen
-> du deinen Download vergleichen kannst. Wenn du das Setup lieber nicht starten willst, nimm die Zip-Datei und
+> du deinen Download vergleichen kannst, dazu die VirusTotal-Ergebnisse mit Links in den Release-Notes. Wenn du das Setup lieber nicht starten willst, nimm die Zip-Datei und
 > installiere von Hand nach den Schritten unten: du bekommst dieselben Dateien.
 
 <details>

@@ -33,7 +33,7 @@
 > You don't have to take our word for it. The source is in this repository
 > ([tools/installer](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer)), the release files are built from it by
 > [GitHub Actions](https://github.com/iMex6K/ExtendedShops/blob/main/.github/workflows/release.yml), and every release comes with `.sha256` files to compare your
-> download against. If you would rather not run the setup, take the zip and install by hand with the steps below:
+> download against, plus its VirusTotal results with links in the release notes. If you would rather not run the setup, take the zip and install by hand with the steps below:
 > you get the same files.
 
 <details>
