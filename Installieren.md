@@ -5,6 +5,10 @@
 
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-installation.de.jpg" alt="Installation" width="100%">
 
+> [!IMPORTANT]
+> **Download:** [**neuestes Release**](https://github.com/iMex6K/ExtendedShops/releases/latest). Nimm `ExtendedShops-Setup-<version>.exe` (empfohlen, installiert
+> alles für dich). Die `ExtendedShops-<version>.zip` ist nur für die Installation von Hand.
+
 ### Voraussetzungen
 
 | | |
@@ -18,7 +22,7 @@
 ### Installieren
 
 > [!TIP]
-> **Am einfachsten:** `ExtendedShops-Setup-<version>.exe` aus dem Release starten. Es findet deine Runner-Ordner
+> **Am einfachsten:** `ExtendedShops-Setup-<version>.exe` aus dem [neuesten Release](https://github.com/iMex6K/ExtendedShops/releases/latest) starten. Es findet deine Runner-Ordner
 > selbst (oder du wählst einen aus), installiert auf Wunsch VISE, kopiert die Dateien und legt einen Uninstaller an.
 > Siehe [tools/installer](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer/README.md). Die Schritte unten sind dasselbe von Hand.
 
