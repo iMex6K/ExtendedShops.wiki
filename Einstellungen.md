@@ -25,6 +25,8 @@ drücken und dort **ExtendedShops** wählen. Jede Zeile zeigt eine Erklärung un
 | **NPC style conversion** | Welche Arten an deinen Körper angepasst werden, Start und Fortschritt, falschen Style melden |
 | **Messages** | Wie viele Meldungen der Mod zeigt und wo (in einem eigenen kleinen Fenster), Tastensymbole, Prüfung auf neue Releases beim Spielstart |
 | **Help** | Alle Styles des Mods oder eine Art abnehmen, ohne Shop |
+| **Status** | Was gerade läuft (Shops, NPC-Style-Lader, behaltene Styles, Zufalls-Look, Konvertierung ...), Probleme dieser Sitzung, die neuesten Log-Zeilen |
+| **Logs** | Die Log-Dateien mit ihrer Größe, Log-Ordner öffnen, alte Logs entfernen, alle Logs leeren |
 | **About** | Version, **Report a problem** (Berichtsdatei für Fehlerberichte), Panel mit getragenen Styles, Einrichtung erneut zeigen, alles auf die empfohlenen Werte zurücksetzen |
 
 Die unterste Zeile zeigt die Tasten für das Gerät, das du benutzt:
@@ -163,7 +165,8 @@ Alle in `bin\plugins\ExtendedShops\`:
 | Datei | Zweck |
 |---|---|
 | `ExtendedShops.ini` | Einstellungen |
-| `ExtendedShops.log`, `ExtendedShops.previous.log` | Log dieser und der letzten Sitzung. **Bitte bei Fehlermeldungen anhängen.** |
+| `ExtendedShops.log`, `ExtendedShops.previous.log` | Log dieser und der letzten Sitzung: Kopf, Kern des Mods und jede Warnung und jeder Fehler. **Bitte bei Fehlermeldungen anhängen.** |
+| Ordner `logs\` | Ein Log pro Teil des Mods (`shop`, `styles`, `random`, `convert`, `fit`, `ui`, `update`, `dev`), `summary.txt` (Zählung und Codes der Sitzung), `archive\` (ältere Logs, nach 14 Tagen gelöscht). Codes: [logging.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/logging.md) |
 | `KeptStyles.txt` | Gekaufte NPC-Styles pro Figur (zum Wiederanziehen nach dem Laden) |
 | `TattooCameras.txt` | Die Kameras, die du für NPC-Tattoos gewählt hast |
 | `catalog.txt` | Shop-Listen und Artikel, die der Mod beim Spielen gelernt hat |

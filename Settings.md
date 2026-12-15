@@ -25,6 +25,8 @@ pick **ExtendedShops** there. Every row shows an explanation and its recommended
 | **NPC style conversion** | Which kinds are fitted to your body, start and progress, how to report a wrong style |
 | **Messages** | How many messages the mod shows and where (in a small window of the mod's own), button symbols, a check for new releases at game start |
 | **Help** | Take off all styles of the mod, or one kind, without a shop |
+| **Status** | What runs right now (shops, NPC style loader, kept styles, random look, conversion ...), problems of this session, the newest log lines |
+| **Logs** | The log files with their sizes, open the log folder, remove old logs, clear all logs |
 | **About** | Version, **Report a problem** (a report file for bug reports), worn styles panel, the first-start setup again, reset to the recommended settings |
 
 The bottom row shows the keys for the device you use:
@@ -160,7 +162,8 @@ All in `bin\plugins\ExtendedShops\`:
 | File | Purpose |
 |---|---|
 | `ExtendedShops.ini` | Settings |
-| `ExtendedShops.log`, `ExtendedShops.previous.log` | Log of this and the last session. **Please attach it to bug reports.** |
+| `ExtendedShops.log`, `ExtendedShops.previous.log` | Log of this and the last session: its header, the mod's core and every warning and error. **Please attach it to bug reports.** |
+| folder `logs\` | One log per part of the mod (`shop`, `styles`, `random`, `convert`, `fit`, `ui`, `update`, `dev`), `summary.txt` (counts and codes of the session), `archive\` (older logs, deleted after 14 days). See [Logs](#logs) |
 | `KeptStyles.txt` | NPC styles you bought, per character (for putting them back on after loading) |
 | `TattooCameras.txt` | The cameras you picked for NPC tattoos |
 | `catalog.txt` | Shop lists and items the mod learned while you played |
@@ -174,3 +177,15 @@ All in `bin\plugins\ExtendedShops\`:
 | `installed.txt`, `Uninstall ExtendedShops.exe` | From the setup program: the list of installed files and the uninstaller |
 
 </details>
+
+<a name="logs"></a>
+
+### Logs
+
+Every line has the same columns: `time | level | area | code | text | key=value`. Levels are `ERROR`, `WARN`,
+`INFO` (always written) and `DEBUG`, `TRACE` (only with `developer=1`). Every warning and error has a fixed code such as
+`CONV-E01`; [logging.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/logging.md) lists them with their meaning and likely cause. The same line many times in a row
+is written once, followed by `same as above xN`. Logs rotate by themselves: a full file goes to `logs\archive\`, the last
+session's files are kept as `.previous.log`, and archived files are deleted after 14 days. The mod's menu shows them on
+the **Logs** page. Section `[Log]` of the ini: `level` (`info`, `warn`, `error`), `debug_areas` / `trace_areas` (with
+`developer=1`: `all` or a list such as `styles,convert`), `archive_days`, `archive_mb`.

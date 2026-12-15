@@ -12,7 +12,7 @@
 **Report a problem** writes a report file into `plugins\ExtendedShops\reports\` (version, runner, settings, worn styles, the end of the log;
 nothing is sent). Attach it, or add by hand:
 
-1. `ExtendedShops.log` from `bin\plugins\ExtendedShops\` (after a crash also `ExtendedShops.previous.log`, since the
-   next start begins a new log) and `bin\vise.log`.
+1. `ExtendedShops.log` and the folder `logs` from `bin\plugins\ExtendedShops\` (after a crash also the
+   `.previous.log` files, since the next start begins new logs) and `bin\vise.log`.
 2. The mod's version (first line of the log) and the other mods and scripts you use.
 3. What you did, what you expected, and a screenshot if it is about something you see.
