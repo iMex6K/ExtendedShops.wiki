@@ -29,6 +29,8 @@ drücken und dort **ExtendedShops** wählen. Jede Zeile zeigt eine Erklärung un
 | **Logs** | Die Log-Dateien mit ihrer Größe, Log-Ordner öffnen, alte Logs entfernen, alle Logs leeren |
 | **About** | Version, **Report a problem** (Berichtsdatei für Fehlerberichte), Panel mit getragenen Styles, Einrichtung erneut zeigen, alles auf die empfohlenen Werte zurücksetzen |
 
+**Status** und **Logs** kommt mit dem nächsten Release nach 1.0.31.
+
 Die unterste Zeile zeigt die Tasten für das Gerät, das du benutzt:
 
 | | Controller | Tastatur |
@@ -167,7 +169,7 @@ Alle in `bin\plugins\ExtendedShops\`:
 |---|---|
 | `ExtendedShops.ini` | Einstellungen |
 | `ExtendedShops.log`, `ExtendedShops.previous.log` | Log dieser und der letzten Sitzung: Kopf, Kern des Mods und jede Warnung und jeder Fehler. **Bitte bei Fehlermeldungen anhängen.** |
-| Ordner `logs\` | Ein Log pro Teil des Mods (`shop`, `styles`, `random`, `convert`, `fit`, `ui`, `update`, `dev`), `summary.txt` (Zählung und Codes der Sitzung), `archive\` (ältere Logs, nach 14 Tagen gelöscht). Codes: [logging.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/logging.md) |
+| Ordner `logs\` | Ein Log pro Teil des Mods (`shop`, `styles`, `random`, `convert`, `fit`, `ui`, `update`, `dev`, `reload`), `summary.txt` (Zählung und Codes der Sitzung), `archive\` (ältere Logs, nach 14 Tagen gelöscht). Siehe [Logs](#logs) |
 | `KeptStyles.txt` | Gekaufte NPC-Styles pro Figur (zum Wiederanziehen nach dem Laden) |
 | `TattooCameras.txt` | Die Kameras, die du für NPC-Tattoos gewählt hast |
 | `catalog.txt` | Shop-Listen und Artikel, die der Mod beim Spielen gelernt hat |
@@ -181,3 +183,25 @@ Alle in `bin\plugins\ExtendedShops\`:
 | `installed.txt`, `Uninstall ExtendedShops.exe` | Vom Setup-Programm: die Liste der installierten Dateien und der Uninstaller |
 
 </details>
+
+<a name="logs"></a>
+
+### Logs
+
+Diese Art zu loggen kommt mit dem nächsten Release nach 1.0.31; 1.0.31 schreibt alles in `ExtendedShops.log`.
+
+`ExtendedShops.log` enthält den Kopf (Version, Runner, Spiel, Figur, Einstellungen), den Kern und jede Warnung und
+jeden Fehler aller Teile. Jeder Teil schreibt seine eigene Datei in `logs\`: `shop`, `styles`, `random`, `convert`,
+`fit`, `ui`, `update`, `dev` und `reload` (Hot Reloads). `logs\summary.txt` zählt die Zeilen und Codes jeder Sitzung und
+sagt, wie sie endete; sie wird beim Schließen des Spiels geschrieben, eine Sekunde nach jeder Warnung oder jedem Fehler
+und bei einem Absturz, mit der Stelle, an der er passierte. Einen Absturz, den sie nicht sehen konnte, nennt sie beim
+nächsten Start.
+
+Jede Zeile hat dieselben Spalten: `Zeit | Stufe | Bereich | Code | Text | Schlüssel=Wert`. Stufen sind `ERROR`, `WARN`,
+`INFO` (immer geschrieben) und `DEBUG`, `TRACE` (nur mit `developer=1`). Jede Warnung und jeder Fehler hat einen festen
+Code wie `CONV-E01`; [logging.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/logging.md) listet sie mit Bedeutung und wahrscheinlicher Ursache. Dieselbe Zeile
+viele Male hintereinander wird einmal geschrieben, gefolgt von `same as above xN`. Die Logs räumen sich selbst auf: eine
+volle Datei kommt nach `logs\archive\`, die Dateien der letzten Sitzung bleiben als `.previous.log`, und archivierte
+Dateien werden nach 14 Tagen gelöscht. Das Menü des Mods zeigt sie auf der Seite **Logs**. Abschnitt `[Log]` der ini:
+`level` (`info`, `warn`, `error`), `debug_areas` / `trace_areas` (mit `developer=1`: `all` oder eine Liste wie
+`styles,convert`), `archive_days`, `archive_mb`.

@@ -14,15 +14,16 @@
 > alles für dich). Die `ExtendedShops-<version>.zip` ist nur für die Installation von Hand.
 
 > [!WARNING]
-> **Sichere zuerst deine Speicherstände.** Ich empfehle, deine Spielstände vor der Installation an einen sicheren Ort
-> zu kopieren. Der Mod sollte ihnen nicht schaden, aber man weiß ja nie.
+> **Sichere zuerst deine Speicherstände.** Der Mod sollte ihnen nicht schaden, aber man weiß ja nie. Das Setup des
+> nächsten Releases (nach 1.0.31) macht das vor der Installation für dich, siehe [Installieren](#installieren). Mit
+> einem älteren Setup oder der Zip-Datei kopier deine Spielstände selbst an einen sicheren Ort.
 
 ### Voraussetzungen
 
 | | |
 |---|---|
 | **Spiel** | GTA VI, Xbox-Series-Build **1.0.2.1**. Nur dieser Build: der Mod prüft jede Adresse, die er anfasst, und schaltet die betroffene Funktion ab, wenn der Code nicht passt, auf anderen Builds tut er also nichts Sinnvolles |
-| **Runner** | Ein larp-basierter Runner: LarpCity (getestet mit CNF / LarpCity v1.2.6) oder [Vodka](https://github.com/Viztay/vodka-Copia) (getestet mit 0.4.14) |
+| **Runner** | Ein larp-basierter Runner: LarpCity (getestet mit CNF / LarpCity v1.2.6) oder [Vodka](https://github.com/Viztay/vodka-Copia) (getestet mit 0.4.14). Das Setup findet auch andere larp-Forks und zeigt sie als ungetestet |
 | **[VISE](https://github.com/letilav0/VISE)** | Empfohlen **0.5.0** oder neuer: damit gibt es die ExtendedShops-Zeile im Pause-Menü des Spiels. Mit 0.4.0 lädt der Mod auch noch, das Menü öffnet sich dann nur über vise-menu. Das Setup-Programm kann VISE für dich installieren |
 | **Optional** | `vise-menu.asi` (gehört zu VISE): dessen <kbd>F4</kbd>-Menü hat ebenfalls einen Eintrag, der das Menü des Mods öffnet |
 | **Speicherplatz** | Für die Umwandlung: Platz für die angepassten Kopien (das Menü zeigt die Größe pro Art vor dem Start) |
@@ -34,6 +35,13 @@
 > selbst (oder du wählst einen aus), sichert zuerst deine Spielstände, installiert auf Wunsch VISE, kopiert die
 > Dateien, legt einen Uninstaller an und prüft danach den Ordner (VISE, die Dateien der Mod, bekannte störende Mods).
 > Siehe [tools/installer](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer/README.md). Die Schritte unten sind dasselbe von Hand.
+>
+> Die Sicherung der Spielstände, die Prüfung danach und die breitere Runner-Suche kommt mit dem nächsten Release nach 1.0.31. Die
+> Spielstände landen in `%LOCALAPPDATA%\ExtendedShops\Save backups` (pro Spielstand-Ordner bleiben die neuesten drei;
+> **Save backups** auf der letzten Seite öffnet den Ordner). Findet das Setup keine Spielstände, sagt es das und
+> installiert trotzdem. Runner fehlt oder Spielstände liegen woanders? **Runner settings (runners.ini)** auf der Seite
+> Runner folders öffnet deine eigene Runner-Liste im Editor: Runner, Suchordner oder Spielstand-Ordner eintragen,
+> speichern, dann **Search again**. [So liest sich runners.ini](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer/README.md#finding-runners-runnersini)
 
 > [!NOTE]
 > **Virenscanner-Warnungen beim Setup-Programm.** Einzelne Scanner schlagen bei `ExtendedShops-Setup-<version>.exe`
@@ -91,6 +99,10 @@ zeigt, ein neuer Tab kann also ein paar Sekunden zum Füllen brauchen; wirkt ein
 Das neue Setup-Programm starten; es behält deine Einstellungen und fragt nach, bevor es eine ältere Version über eine
 neuere installieren würde. Von Hand: Spiel schließen und den `bin`-Ordner des Releases über die alten Dateien kopieren.
 Mit `enable_plugin_watch = true` in der `vise.ini` geht das auch bei laufendem Spiel; VISE tauscht die Version dann aus.
+Ab dem nächsten Release nach 1.0.31 übernimmt die neue Kopie den Shop-Besuch der alten: gerade gekauftes Make-up behält
+sein Häkchen und **Remove Makeup**, nicht gekaufte Vorschauen gehen trotzdem wieder ab, und die Styles der anderen Figur
+behalten Namen und Abzeichen. Ein Shop-Menü, das beim Austausch offen ist, zeichnet sich nicht selbst neu; verlass den
+Shop und geh wieder hinein.
 
 > [!IMPORTANT]
 > Die Item-Tabellen des Spiels werden nur einmal pro Sitzung erweitert, neue Styles und neue Menüpunkte aus einem

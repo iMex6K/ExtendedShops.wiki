@@ -109,6 +109,9 @@ vollständigen Listen stehen in [`docs/styles`](https://github.com/iMex6K/Extend
   Menü des Mods. <kbd>B</kbd> / <kbd>Esc</kbd> beendet ihn
 - **Bewegen** mit Steuerkreuz oder Pfeiltasten, Wert ändern mit links / rechts, bestätigen mit <kbd>A</kbd> /
   <kbd>Enter</kbd>. <kbd>R3</kbd> + Steuerkreuz runter oder <kbd>H</kbd> blendet das Panel für Screenshots aus
+- **Die Halte-Taste bleibt beim Spiel:** <kbd>R3</kbd> (oder die Halte-Taste, die du eingestellt hast) gehört dem Mod
+  nur zusammen mit einer Steuerkreuz-Taste einer Kombination, der Fokus-Modus (<kbd>L3</kbd> + <kbd>R3</kbd>) geht also
+  wie gewohnt (behoben nach 1.0.31)
 
 <details>
 <summary><b>Alle Zeilen des Panels</b></summary>

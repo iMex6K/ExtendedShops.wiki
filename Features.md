@@ -105,6 +105,9 @@ can't tell, because their look goes by the kit's name. The full lists are in [`d
   menu. <kbd>B</kbd> / <kbd>Esc</kbd> ends it
 - **Move** with the D-pad or the arrow keys, change a value with left / right, confirm with <kbd>A</kbd> /
   <kbd>Enter</kbd>. <kbd>R3</kbd> + D-pad down or <kbd>H</kbd> hides the panel for screenshots
+- **The hold button stays the game's:** <kbd>R3</kbd> (or whichever hold button you set) only belongs to the mod
+  together with a D-pad button of a combo, so Focus mode (<kbd>L3</kbd> + <kbd>R3</kbd>) works as usual (fixed after
+  1.0.31)
 
 <details>
 <summary><b>Every row of the panel</b></summary>

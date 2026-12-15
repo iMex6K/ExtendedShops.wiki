@@ -11,7 +11,7 @@
 
 [Issue öffnen](https://github.com/iMex6K/ExtendedShops/issues/new?template=bug_report.yml). Am schnellsten: im Menü des Mods schreibt **About** →
 **Report a problem** eine Berichtsdatei nach `plugins\ExtendedShops\reports\` (Version, Runner, Einstellungen, getragene Styles, das Ende
-des Logs; es wird nichts gesendet). Häng sie an, oder leg von Hand dazu:
+der `vise.log`, `summary.txt`, das Ende von `ExtendedShops.log` und von jedem Teil-Log; es wird nichts gesendet). Häng sie an, oder leg von Hand dazu:
 
 1. `ExtendedShops.log` und den Ordner `logs` aus `bin\plugins\ExtendedShops\` (nach einem Absturz auch die
    `.previous.log`-Dateien, weil der nächste Start neue Logs beginnt) und `bin\vise.log`.

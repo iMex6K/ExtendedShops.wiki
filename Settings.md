@@ -29,6 +29,8 @@ pick **ExtendedShops** there. Every row shows an explanation and its recommended
 | **Logs** | The log files with their sizes, open the log folder, remove old logs, clear all logs |
 | **About** | Version, **Report a problem** (a report file for bug reports), worn styles panel, the first-start setup again, reset to the recommended settings |
 
+**Status** and **Logs** comes with the next release after 1.0.31.
+
 The bottom row shows the keys for the device you use:
 
 | | Controller | Keyboard |
@@ -164,7 +166,7 @@ All in `bin\plugins\ExtendedShops\`:
 |---|---|
 | `ExtendedShops.ini` | Settings |
 | `ExtendedShops.log`, `ExtendedShops.previous.log` | Log of this and the last session: its header, the mod's core and every warning and error. **Please attach it to bug reports.** |
-| folder `logs\` | One log per part of the mod (`shop`, `styles`, `random`, `convert`, `fit`, `ui`, `update`, `dev`), `summary.txt` (counts and codes of the session), `archive\` (older logs, deleted after 14 days). See [Logs](#logs) |
+| folder `logs\` | One log per part of the mod (`shop`, `styles`, `random`, `convert`, `fit`, `ui`, `update`, `dev`, `reload`), `summary.txt` (counts and codes of the session), `archive\` (older logs, deleted after 14 days). See [Logs](#logs) |
 | `KeptStyles.txt` | NPC styles you bought, per character (for putting them back on after loading) |
 | `TattooCameras.txt` | The cameras you picked for NPC tattoos |
 | `catalog.txt` | Shop lists and items the mod learned while you played |
@@ -182,6 +184,14 @@ All in `bin\plugins\ExtendedShops\`:
 <a name="logs"></a>
 
 ### Logs
+
+This way of logging comes with the next release after 1.0.31; 1.0.31 writes everything into `ExtendedShops.log`.
+
+`ExtendedShops.log` holds the header (version, runner, game, character, settings), the core and every warning and
+error of all parts. Each part writes its own file in `logs\`: `shop`, `styles`, `random`, `convert`, `fit`, `ui`,
+`update`, `dev` and `reload` (hot reloads). `logs\summary.txt` counts the lines and codes of each session and says how
+it ended; it is written when the game closes, a second after any warning or error, and at a crash, with the place
+where it crashed. A crash it could not see is named at the next start.
 
 Every line has the same columns: `time | level | area | code | text | key=value`. Levels are `ERROR`, `WARN`,
 `INFO` (always written) and `DEBUG`, `TRACE` (only with `developer=1`). Every warning and error has a fixed code such as

@@ -14,15 +14,16 @@
 > everything for you). The `ExtendedShops-<version>.zip` is only for installing by hand.
 
 > [!WARNING]
-> **Back up your saves first.** I recommend copying your save games somewhere safe before you install the mod. It
-> should not harm them, but you never know.
+> **Back up your saves first.** The mod should not harm them, but you never know. The setup of the next release
+> (after 1.0.31) does it for you before it installs, see [Install](#install). With an older setup or the zip, copy
+> your save games somewhere safe yourself.
 
 ### Requirements
 
 | | |
 |---|---|
 | **Game** | GTA VI, Xbox Series build **1.0.2.1**. Only this build: the mod checks every address it touches and switches the affected feature off when the code does not match, so on other builds it does nothing useful |
-| **Runner** | A larp-based runner: LarpCity (tested with CNF / LarpCity v1.2.6) or [Vodka](https://github.com/Viztay/vodka-Copia) (tested with 0.4.14) |
+| **Runner** | A larp-based runner: LarpCity (tested with CNF / LarpCity v1.2.6) or [Vodka](https://github.com/Viztay/vodka-Copia) (tested with 0.4.14). The setup also finds other larp forks and marks them as untested |
 | **[VISE](https://github.com/letilav0/VISE)** | **0.5.0** or newer recommended: it brings the ExtendedShops row in the game's pause menu. 0.4.0 still loads the mod, the menu then opens through vise-menu only. The setup program can install VISE for you |
 | **Optional** | `vise-menu.asi` (comes with VISE): its <kbd>F4</kbd> menu has an entry that opens the mod's menu too |
 | **Disk space** | For the conversion: room for the fitted copies (the menu shows the size per kind before you start) |
@@ -34,6 +35,12 @@
 > itself (or lets you pick one), backs up your saves first, installs VISE if you want, copies the files, adds an
 > uninstaller and then checks the folder (VISE, the mod's files, other mods known to get in the way). See
 > [tools/installer](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer/README.md). The steps below are the same thing by hand.
+>
+> The save backup, the check afterwards and the wider runner search comes with the next release after 1.0.31. Saves go to
+> `%LOCALAPPDATA%\ExtendedShops\Save backups` (the newest three per save folder stay; **Save backups** on the last page
+> opens the folder). If the setup finds no saves, it says so and installs anyway. Runner missing, or saves somewhere
+> else? **Runner settings (runners.ini)** on the Runner folders page opens your own runner list in Notepad: add a
+> runner, a folder to search or its save folder, save, then **Search again**. [How runners.ini reads](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer/README.md#finding-runners-runnersini)
 
 > [!NOTE]
 > **Virus scanner warnings on the setup program.** A few scanners flag `ExtendedShops-Setup-<version>.exe` and the
@@ -87,7 +94,10 @@ can take a few seconds to fill; if a list looks short, leave the menu and open i
 
 Run the new setup program; it keeps your settings and asks before it would install an older version over a newer
 one. By hand: close the game and copy the release's `bin` folder over the old files. With `enable_plugin_watch = true`
-in `vise.ini` you can also replace `ExtendedShops.asi` while the game runs; VISE swaps the new version in.
+in `vise.ini` you can also replace `ExtendedShops.asi` while the game runs; VISE swaps the new version in. From the
+next release after 1.0.31 on, the new copy takes over the shop visit of the old one: make-up you just bought keeps its
+tick and **Remove Makeup**, unbought previews still come off, and the other character's styles keep their names and
+badges. A shop menu that is open during the swap does not redraw by itself; leave the shop and enter it again.
 
 > [!IMPORTANT]
 > The game's item tables are only extended once per session, so new styles and new menu entries from an update need a
