@@ -13,6 +13,7 @@ Hier steht alles, was nicht ins kurze README passt. Such dir aus, was du brauchs
 | **[Einstellungen](Einstellungen)** | Das Menü des Mods, jeder ini-Schalter, Texte, Dateien |
 | **[Andere Mods](Andere-Mods)** | Charakter-Editoren, Trainer, vise-menu |
 | **[Bekannte Probleme](Bekannte-Probleme)** | Was noch nicht klappt |
+| **[Styles sortieren helfen](Styles-sortieren-helfen)** | Styles in die richtigen Tabs sortieren, Kopien finden, Sortierung einschicken |
 | **[Fehler melden](Fehler-melden)** | Was du schicken kannst |
 | **[Für Modder](Für-Modder)** | Wie es funktioniert, Style-Listen, selbst bauen |
 | **[Credits und Lizenz](Credits-und-Lizenz)** | Credits, Lizenz, Urheberrecht |

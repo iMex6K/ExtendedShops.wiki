@@ -13,6 +13,7 @@ Everything that does not fit into the short README. Pick what you need:
 | **[Settings](Settings)** | The mod's menu, every ini switch, texts, files |
 | **[Other mods](Other-mods)** | Character editors, trainers, vise-menu |
 | **[Known issues](Known-issues)** | What does not work yet |
+| **[Help sort styles](Help-sort-styles)** | Sort styles into the right tabs, find copies, send in your sorting |
 | **[Report a bug](Report-a-bug)** | What to send |
 | **[For modders](For-modders)** | How it works, notes, style lists, building |
 | **[Credits](Credits)** | Credits, license, copyright |

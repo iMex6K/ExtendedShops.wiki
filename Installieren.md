@@ -104,6 +104,14 @@ sein Häkchen und **Remove Makeup**, nicht gekaufte Vorschauen gehen trotzdem wi
 behalten Namen und Abzeichen. Ein Shop-Menü, das beim Austausch offen ist, zeichnet sich nicht selbst neu; verlass den
 Shop und geh wieder hinein.
 
+**Updates im Spiel** (ab Release 1.1.0): ist ein neueres Release da, fragt ein Fenster des Mods beim Spielstart:
+**Start update**, **Later** (fragt beim nächsten Start wieder) oder **Open changelog** (im Vollbild wie auf GitHub; X / Viereck oder Tab öffnet die Release-Seite). **Start update** lädt das
+Setup aus dem GitHub-Release, prüft es gegen die SHA-256, die GitHub dafür angibt, sichert deine Dateien nach
+`plugins\ExtendedShops\update\backup-<Version>\` und installiert es: sofort per Hot Reload, oder wenn du das Spiel
+schließt, falls das Release einen Neustart braucht oder VISEs Plugin-Watch aus ist. Klappt die Installation nicht,
+kommen deine alten Dateien zurück. **About** hat dieselben Knöpfe unter Updates; die Schalter sind `check_updates`,
+`update_check_minutes` und `auto_update` (siehe [Schalter](Einstellungen#schalter)). Ohne deine Wahl wird nichts installiert.
+
 **Versionsnummern** folgen [Semantic Versioning](https://semver.org): ein Release heißt `MAJOR.MINOR.PATCH` (1.1.0);
 die mittlere Zahl steigt bei neuen Funktionen, die letzte nur bei Fehlerbehebungen, die erste, wenn etwas Altes nicht
 mehr geht. Ein Testbuild zwischen zwei Releases trägt die Nummer des kommenden Releases und eine Build-Nummer, etwa
@@ -115,7 +123,7 @@ mehr geht. Ein Testbuild zwischen zwei Releases trägt die Nummer des kommenden 
 
 ### Deinstallieren
 
-1. **Zuerst empfohlen:** im Spiel das Menü des Mods öffnen, auf **Help** gehen, für Jason und für Lucia
+1. **Zuerst empfohlen:** im Spiel das Menü des Mods öffnen, auf **Remove styles** gehen, für Jason und für Lucia
    **Remove all styles of the mod** benutzen und speichern, damit deine Spielstände keine NPC-Styles behalten, die das
    Spiel ohne den Mod nicht zeigen kann.
 2. Spiel schließen und **Uninstall ExtendedShops** starten (in Windows unter *Installierte Apps* oder

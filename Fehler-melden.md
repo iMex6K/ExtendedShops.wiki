@@ -9,9 +9,16 @@
 > Schau vorher in die [Bekannten Probleme](Bekannte-Probleme); schwebende Haare oder falsch sitzende Grillz sind
 > bekannt und hängen vom Style ab.
 
-[Issue öffnen](https://github.com/iMex6K/ExtendedShops/issues/new?template=bug_report.yml). Am schnellsten: im Menü des Mods schreibt **About** →
-**Report a problem** eine Berichtsdatei nach `plugins\ExtendedShops\reports\` (Version, Runner, Einstellungen, getragene Styles, das Ende
-der `vise.log`, `summary.txt`, das Ende von `ExtendedShops.log` und von jedem Teil-Log; es wird nichts gesendet). Häng sie an, oder leg von Hand dazu:
+[Issue öffnen](https://github.com/iMex6K/ExtendedShops/issues/new?template=bug_report.yml). Am schnellsten: im Menü des Mods packt **About** →
+**Report a problem on GitHub** `reports\ExtendedShops_report_<Zeit>.zip` in `plugins\ExtendedShops\`: `report.txt` (Version, Runner,
+Einstellungen, getragene Styles, das Ende der `vise.log`) und alle Logs dieser und der letzten Sitzung (`ExtendedShops.log`,
+`logs\*.log`, `summary.txt`, die `.previous`-Dateien, die Teile dieser Sitzung, die die Rotation nach `logs\archive\`
+verschoben hat, `install_check.txt`; ältere archivierte Sitzungen bleiben daheim). Dein Windows-Benutzername in Pfaden und
+der Computername werden durch `<user>` und `<pc>` ersetzt. Dann öffnet sich das Fehlerformular im Browser (Version,
+Runner und Start schon ausgefüllt), der Ordner mit der markierten Zip, und die Zip liegt in der Zwischenablage. Der Mod
+sendet nichts: zieh die Zip ins Formular (oder füg sie mit Strg+V ein), schreib, was passiert ist, und sende ab. Eine
+Webadresse kann keine Datei mitnehmen, und GitHub nimmt Anhänge nur aus deinem angemeldeten Browser. Ohne das Menü leg
+von Hand dazu:
 
 1. `ExtendedShops.log` und den Ordner `logs` aus `bin\plugins\ExtendedShops\` (nach einem Absturz auch die
    `.previous.log`-Dateien, weil der nächste Start neue Logs beginnt) und `bin\vise.log`.

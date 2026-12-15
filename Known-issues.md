@@ -7,13 +7,13 @@
 
 - **A few styles still look wrong.** The converter fits the NPC styles and the other character's styles to Jason and
   Lucia, and most look right. A few still don't: hair can float or clip, or grillz sit in the wrong place.
-- **Same hairstyle on Jason and Lucia:** if both wear the same hairstyle at the same time (an NPC one or one of the
-  game's), it looks wrong on one of them, since the game keeps only one fitted version of a hairstyle.
-- **Beards next to NPCs:** now and then a beard can still sit wrong (upper lip, chin) when an NPC a bit further away
-  wears the same beard. A fix is planned for a later update.
-- **Make-up tick after buying:** when you buy a make-up of another kind, the tick can stay on your old make-up until
-  the menu is drawn again (for example when you move on), because the game knows only one worn make-up at a time.
+- **Beards on Lucia in the barber:** while an NPC farther away wears the same beard, parts of it (moustache, chin)
+  can sit too high on Lucia or show as a thin bar in front of her lip. The game keeps one version of each beard for
+  everyone. A fix is planned for a coming update, together with the same-style fix below.
 - **Lucia after a male NPC beard:** once you take the beard off again, a black shadow can stay along her jaw.
+- **Jason and Lucia in the same style:** the game loads each style model once for everyone. When both characters
+  wear the same hairstyle (or beard) and stand side by side, it fits only one of them; on the other it floats or sinks.
+  NPCs that wear it get a different style for that moment. A copy per character is planned.
 - **Random look:** the hair length setting is not always followed, and a roll can lag. A fix is on the way.
 - **Hair missing for a moment after loading:** a few seconds after the game has loaded, the mod takes your bought NPC
   styles off and puts them on again so the game holds them properly. For a moment your character can be without them.

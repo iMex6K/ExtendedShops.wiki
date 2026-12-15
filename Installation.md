@@ -99,6 +99,14 @@ release 1.1.0 on, the new copy takes over the shop visit of the old one: make-up
 tick and **Remove Makeup**, unbought previews still come off, and the other character's styles keep their names and
 badges. A shop menu that is open during the swap does not redraw by itself; leave the shop and enter it again.
 
+**Updates in game** (from release 1.1.0 on): when a newer release is out, a window of the mod asks at game start:
+**Start update**, **Later** (asks again at the next start) or **Open changelog** (full screen as on GitHub; X / square or Tab opens the release page). **Start update** downloads the
+setup from the GitHub release, checks it against the SHA-256 GitHub lists for it, backs up your files into
+`plugins\ExtendedShops\update\backup-<version>\` and installs it: right away by hot reload, or when you close the
+game if the release needs a restart or VISE's plugin watch is off. If the install fails, your old files are put back.
+**About** has the same buttons under Updates; the switches are `check_updates`, `update_check_minutes` and
+`auto_update` (see [Switches](Settings#switches)). Nothing is installed without your pick.
+
 **Version numbers** follow [Semantic Versioning](https://semver.org): a release is `MAJOR.MINOR.PATCH` (1.1.0); the
 middle number goes up for new features, the last one for fixes only, the first one when something old stops working.
 A test build between two releases carries the coming release's number and a build number, such as `1.1.0-dev.51`, and
@@ -110,7 +118,7 @@ counts as older than that release. The update check and the setup only ever offe
 
 ### Uninstalling
 
-1. **Recommended first:** in game, open the mod's menu, go to **Help** and use **Remove all styles of the mod** for
+1. **Recommended first:** in game, open the mod's menu, go to **Remove styles** and use **Remove all styles of the mod** for
    Jason and for Lucia, then save, so your saves don't keep NPC styles that the game can't show without the mod.
 2. Close the game and run **Uninstall ExtendedShops** (in Windows under *Installed apps*, or
    `bin\plugins\ExtendedShops\Uninstall ExtendedShops.exe`). It keeps your settings unless you tell it otherwise.

@@ -5,11 +5,12 @@
 
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-other-mods.de.jpg" alt="Andere Mods" width="100%">
 
-- **Charakter-Editoren und Trainer** (zum Beispiel der Modmee Character Editor): laufen nebeneinander. Sobald ein
-  anderer Mod die Figur umzieht, merkt ExtendedShops das, zieht seine Styles für den Rest der Sitzung nicht mehr
-  selbst an, statt dagegen zu arbeiten, und zeigt einen kurzen Hinweis. Das erkennt der Mod auf zwei Wegen: Der andere
-  Mod benutzt die Umzieh-Natives des Spiels, oder ein gekaufter NPC-Style wird dreimal innerhalb einer Minute wieder
-  abgenommen, nachdem ExtendedShops ihn angezogen hat. Mit `other_look_mods=0` zieht ExtendedShops trotzdem weiter an.
+- **Charakter-Editoren und Trainer** (zum Beispiel der Modmee Character Editor): laufen nebeneinander. ExtendedShops
+  zieht seine Styles nur zu festen Zeitpunkten an (Spielstand laden, Figur wechseln, einen Style kaufen) und prüft nie
+  in Abständen, ob sie noch an sind. Ändert danach ein anderer Mod oder das Spiel dein Aussehen, bleibt es so: Die
+  NPC-Styles, die dabei abgenommen werden, bleiben einfach weg. Zieht der andere Mod dich über die Umzieh-Natives des Spiels um, zieht ExtendedShops seine
+  Styles für den Rest der Sitzung auch zu diesen Zeitpunkten nicht mehr an und zeigt einen kurzen Hinweis. Mit
+  `other_look_mods=0` zieht ExtendedShops zu diesen Zeitpunkten trotzdem an.
 - **Andere Look-Mods,** die nur etwas hinzufügen und nie einen deiner NPC-Styles abnehmen, werden nicht erkannt, und
   sie kommen sich auch nicht in die Quere.
 - **Andere Mods, die die Textsuche des Spiels hooken** (und andere Hooks anderer Mods), werden verkettet, nicht

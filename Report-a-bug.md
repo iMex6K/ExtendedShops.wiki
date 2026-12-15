@@ -9,8 +9,14 @@
 > Look at [Known issues](Known-issues) first; floating hair or misplaced grillz are known and depend on the style.
 
 [Open an issue](https://github.com/iMex6K/ExtendedShops/issues/new?template=bug_report.yml). The quickest way: in the mod's menu, **About** →
-**Report a problem** writes a report file into `plugins\ExtendedShops\reports\` (version, runner, settings, worn styles, the end of
-`vise.log`, `summary.txt`, the end of `ExtendedShops.log` and of every part's log; nothing is sent). Attach it, or add by hand:
+**Report a problem on GitHub** packs `reports\ExtendedShops_report_<time>.zip` in `plugins\ExtendedShops\`: `report.txt` (version,
+runner, settings, worn styles, the end of `vise.log`) and every log of this and the last session (`ExtendedShops.log`,
+`logs\*.log`, `summary.txt`, the `.previous` files, the parts of this session that rotation moved to `logs\archive\`,
+`install_check.txt`; older archived sessions stay home). Your Windows user name in paths and the
+computer name are replaced by `<user>` and `<pc>`. Then the bug report form opens in your browser (version, runner and
+start already filled in), the folder opens with the zip marked, and the zip is on the clipboard. The mod sends nothing:
+drag the zip into the form (or paste it with Ctrl+V), write what happened and submit. A web address cannot carry a file,
+and GitHub takes attachments only from your signed-in browser. Without the menu, add by hand:
 
 1. `ExtendedShops.log` and the folder `logs` from `bin\plugins\ExtendedShops\` (after a crash also the
    `.previous.log` files, since the next start begins new logs) and `bin\vise.log`.
