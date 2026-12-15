@@ -30,7 +30,7 @@ pick **ExtendedShops** there. Every row shows an explanation and its recommended
 | **Install** | Whether the mod is installed so that it runs (VISE, the mod's files, the fitted styles), mods known to clash with it, the other mods VISE and the runner loaded, check again |
 | **About** | Version, **Report a problem** (a report file for bug reports), worn styles panel, the first-start setup again, reset to the recommended settings |
 
-**Status** and **Logs** come with the next release after 1.0.31, **Install** with the one after 1.0.48.
+**Status**, **Logs** and **Install** come with release 1.1.0.
 
 The bottom row shows the keys for the device you use:
 
@@ -189,7 +189,7 @@ All in `bin\plugins\ExtendedShops\`:
 
 ### Logs
 
-This way of logging comes with the next release after 1.0.31; 1.0.31 writes everything into `ExtendedShops.log`.
+This way of logging comes with release 1.1.0; 1.0.31 writes everything into `ExtendedShops.log`.
 
 `ExtendedShops.log` holds the header (version, runner, game, character, settings), the core and every warning and
 error of all parts. Each part writes its own file in `logs\`: `shop`, `styles`, `random`, `convert`, `fit`, `ui`,

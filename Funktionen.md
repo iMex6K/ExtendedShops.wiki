@@ -111,7 +111,7 @@ vollständigen Listen stehen in [`docs/styles`](https://github.com/iMex6K/Extend
   <kbd>Enter</kbd>. <kbd>R3</kbd> + Steuerkreuz runter oder <kbd>H</kbd> blendet das Panel für Screenshots aus
 - **Die Halte-Taste bleibt beim Spiel:** <kbd>R3</kbd> (oder die Halte-Taste, die du eingestellt hast) gehört dem Mod
   nur zusammen mit einer Steuerkreuz-Taste einer Kombination, der Fokus-Modus (<kbd>L3</kbd> + <kbd>R3</kbd>) geht also
-  wie gewohnt (behoben nach 1.0.31)
+  wie gewohnt (behoben in 1.1.0)
 
 <details>
 <summary><b>Alle Zeilen des Panels</b></summary>

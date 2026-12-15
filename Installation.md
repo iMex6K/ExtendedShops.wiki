@@ -14,8 +14,8 @@
 > everything for you). The `ExtendedShops-<version>.zip` is only for installing by hand.
 
 > [!WARNING]
-> **Back up your saves first.** The mod should not harm them, but you never know. The setup of the next release
-> (after 1.0.31) does it for you before it installs, see [Install](#install). With an older setup or the zip, copy
+> **Back up your saves first.** The mod should not harm them, but you never know. The setup of release 1.1.0
+> does it for you before it installs, see [Install](#install). With an older setup or the zip, copy
 > your save games somewhere safe yourself.
 
 ### Requirements
@@ -36,7 +36,7 @@
 > uninstaller and then checks the folder (VISE, the mod's files, other mods known to get in the way). See
 > [tools/installer](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer/README.md). The steps below are the same thing by hand.
 >
-> The save backup, the check afterwards and the wider runner search comes with the next release after 1.0.31. Saves go to
+> The save backup, the check afterwards and the wider runner search comes with release 1.1.0. Saves go to
 > `%LOCALAPPDATA%\ExtendedShops\Save backups` (the newest three per save folder stay; **Save backups** on the last page
 > opens the folder). If the setup finds no saves, it says so and installs anyway. Runner missing, or saves somewhere
 > else? **Runner settings (runners.ini)** on the Runner folders page opens your own runner list in Notepad: add a
@@ -94,10 +94,15 @@ can take a few seconds to fill; if a list looks short, leave the menu and open i
 
 Run the new setup program; it keeps your settings and asks before it would install an older version over a newer
 one. By hand: close the game and copy the release's `bin` folder over the old files. With `enable_plugin_watch = true`
-in `vise.ini` you can also replace `ExtendedShops.asi` while the game runs; VISE swaps the new version in. From the
-next release after 1.0.31 on, the new copy takes over the shop visit of the old one: make-up you just bought keeps its
+in `vise.ini` you can also replace `ExtendedShops.asi` while the game runs; VISE swaps the new version in. From
+release 1.1.0 on, the new copy takes over the shop visit of the old one: make-up you just bought keeps its
 tick and **Remove Makeup**, unbought previews still come off, and the other character's styles keep their names and
 badges. A shop menu that is open during the swap does not redraw by itself; leave the shop and enter it again.
+
+**Version numbers** follow [Semantic Versioning](https://semver.org): a release is `MAJOR.MINOR.PATCH` (1.1.0); the
+middle number goes up for new features, the last one for fixes only, the first one when something old stops working.
+A test build between two releases carries the coming release's number and a build number, such as `1.1.0-dev.51`, and
+counts as older than that release. The update check and the setup only ever offer releases, never test builds.
 
 > [!IMPORTANT]
 > The game's item tables are only extended once per session, so new styles and new menu entries from an update need a

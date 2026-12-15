@@ -30,7 +30,7 @@ drücken und dort **ExtendedShops** wählen. Jede Zeile zeigt eine Erklärung un
 | **Install** | Ob der Mod so installiert ist, dass er läuft (VISE, die Dateien des Mods, die angepassten Styles), Mods, die bekanntlich stören, die anderen Mods, die VISE und der Runner geladen haben, erneut prüfen |
 | **About** | Version, **Report a problem** (Berichtsdatei für Fehlerberichte), Panel mit getragenen Styles, Einrichtung erneut zeigen, alles auf die empfohlenen Werte zurücksetzen |
 
-**Status** und **Logs** kommen mit dem nächsten Release nach 1.0.31, **Install** mit dem nach 1.0.48.
+**Status**, **Logs** und **Install** kommen mit Release 1.1.0.
 
 Die unterste Zeile zeigt die Tasten für das Gerät, das du benutzt:
 
@@ -192,7 +192,7 @@ Alle in `bin\plugins\ExtendedShops\`:
 
 ### Logs
 
-Diese Art zu loggen kommt mit dem nächsten Release nach 1.0.31; 1.0.31 schreibt alles in `ExtendedShops.log`.
+Diese Art zu loggen kommt mit Release 1.1.0; 1.0.31 schreibt alles in `ExtendedShops.log`.
 
 `ExtendedShops.log` enthält den Kopf (Version, Runner, Spiel, Figur, Einstellungen), den Kern und jede Warnung und
 jeden Fehler aller Teile. Jeder Teil schreibt seine eigene Datei in `logs\`: `shop`, `styles`, `random`, `convert`,

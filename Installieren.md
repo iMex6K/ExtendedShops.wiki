@@ -15,7 +15,7 @@
 
 > [!WARNING]
 > **Sichere zuerst deine Speicherstände.** Der Mod sollte ihnen nicht schaden, aber man weiß ja nie. Das Setup des
-> nächsten Releases (nach 1.0.31) macht das vor der Installation für dich, siehe [Installieren](#installieren). Mit
+> Releases 1.1.0 macht das vor der Installation für dich, siehe [Installieren](#installieren). Mit
 > einem älteren Setup oder der Zip-Datei kopier deine Spielstände selbst an einen sicheren Ort.
 
 ### Voraussetzungen
@@ -36,7 +36,7 @@
 > Dateien, legt einen Uninstaller an und prüft danach den Ordner (VISE, die Dateien der Mod, bekannte störende Mods).
 > Siehe [tools/installer](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer/README.md). Die Schritte unten sind dasselbe von Hand.
 >
-> Die Sicherung der Spielstände, die Prüfung danach und die breitere Runner-Suche kommt mit dem nächsten Release nach 1.0.31. Die
+> Die Sicherung der Spielstände, die Prüfung danach und die breitere Runner-Suche kommt mit Release 1.1.0. Die
 > Spielstände landen in `%LOCALAPPDATA%\ExtendedShops\Save backups` (pro Spielstand-Ordner bleiben die neuesten drei;
 > **Save backups** auf der letzten Seite öffnet den Ordner). Findet das Setup keine Spielstände, sagt es das und
 > installiert trotzdem. Runner fehlt oder Spielstände liegen woanders? **Runner settings (runners.ini)** auf der Seite
@@ -99,10 +99,15 @@ zeigt, ein neuer Tab kann also ein paar Sekunden zum Füllen brauchen; wirkt ein
 Das neue Setup-Programm starten; es behält deine Einstellungen und fragt nach, bevor es eine ältere Version über eine
 neuere installieren würde. Von Hand: Spiel schließen und den `bin`-Ordner des Releases über die alten Dateien kopieren.
 Mit `enable_plugin_watch = true` in der `vise.ini` geht das auch bei laufendem Spiel; VISE tauscht die Version dann aus.
-Ab dem nächsten Release nach 1.0.31 übernimmt die neue Kopie den Shop-Besuch der alten: gerade gekauftes Make-up behält
+Ab Release 1.1.0 übernimmt die neue Kopie den Shop-Besuch der alten: gerade gekauftes Make-up behält
 sein Häkchen und **Remove Makeup**, nicht gekaufte Vorschauen gehen trotzdem wieder ab, und die Styles der anderen Figur
 behalten Namen und Abzeichen. Ein Shop-Menü, das beim Austausch offen ist, zeichnet sich nicht selbst neu; verlass den
 Shop und geh wieder hinein.
+
+**Versionsnummern** folgen [Semantic Versioning](https://semver.org): ein Release heißt `MAJOR.MINOR.PATCH` (1.1.0);
+die mittlere Zahl steigt bei neuen Funktionen, die letzte nur bei Fehlerbehebungen, die erste, wenn etwas Altes nicht
+mehr geht. Ein Testbuild zwischen zwei Releases trägt die Nummer des kommenden Releases und eine Build-Nummer, etwa
+`1.1.0-dev.51`, und gilt als älter als dieses Release. Update-Prüfung und Setup bieten nur Releases an, nie Testbuilds.
 
 > [!IMPORTANT]
 > Die Item-Tabellen des Spiels werden nur einmal pro Sitzung erweitert, neue Styles und neue Menüpunkte aus einem
