@@ -61,7 +61,7 @@ So entscheidest du:
   ein langer Pferdeschwanz unter **Ponytails**.
 - Unsicher? <kbd>A</kbd> im Tab drücken, in dem er schon ist, und weiter. Falsch verschoben schadet mehr als gar nicht.
 
-Was du verschiebst, wird sofort in `category_fixes.txt` neben der ini gespeichert. Die Shops zeigen es **nach einem
+Was du verschiebst, wird sofort in `data\category_fixes.txt` gespeichert. Die Shops zeigen es **nach einem
 Neustart des Spiels**.
 
 ### Gleich aussehende Styles finden
@@ -88,14 +88,14 @@ In **U1** und **U2** ist jede Zeile eine Farbe: jede Farbe, die anders aussieht 
 <kbd>Enter</kbd> (**All others same**). <kbd>LB</kbd> <kbd>RB</kbd> / <kbd>L1</kbd> <kbd>R1</kbd> / <kbd>Bild↑</kbd>
 <kbd>Bild↓</kbd> schiebt den gezeigten Style einen Platz nach oben oder unten, damit ähnliche nebeneinander stehen.
 
-Deine Antworten werden in `copy_check.txt` neben der ini gespeichert. Von einer Gruppe, die du gleich genannt hast,
+Deine Antworten werden in `data\copy_check.txt` gespeichert. Von einer Gruppe, die du gleich genannt hast,
 zeigen die Shops **ab dem nächsten Spielstart** nur noch den ersten Style, in allen Tabs (ein Style des Spiels bleibt
 immer). Die Seite Sort & check zeigt, wie weit du bist ("12 of 485 groups checked").
 
 ### Deine Sortierung einschicken
 
 1. Auf der Seite Sort & check **Export my sorting** drücken. Das schreibt beide Listen in eine Datei,
-   `plugins\ExtendedShops\exports\ExtendedShops_sorting_<Datum>_<Uhrzeit>.txt`, und öffnet den Ordner mit der Datei
+   `plugins\ExtendedShops\reports\exports\ExtendedShops_sorting_<Datum>_<Uhrzeit>.txt`, und öffnet den Ordner mit der Datei
    markiert. In der Datei stehen nur die Schlüssel und Namen der Styles, deine Antworten und die Version des Mods,
    nichts über dich oder deinen PC.
 2. [Ein neues Issue auf GitHub öffnen](https://github.com/iMex6K/ExtendedShops/issues/new) (ein kostenloses

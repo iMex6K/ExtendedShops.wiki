@@ -27,7 +27,7 @@ pick **ExtendedShops** there. Every row shows an explanation and its recommended
 | **Sort & check** | Put NPC styles into the right tabs, find styles that look the same, export your sorting (see [Help sort the styles](Help-sort-styles)) |
 | **Status** | What runs right now (shops, NPC style loader, kept styles, random look, conversion ...), problems of this session, whether the mod is installed so that it runs (VISE, the mod's files, the fitted styles, mods known to clash with it, the other mods), the newest log lines |
 | **Logs** | Open the log folder, remove old logs, clear all logs; the log files with their sizes |
-| **About** | Version, **Report a problem on GitHub** (logs as a zip, opens the bug report form), mod info, worn styles panel, reset to the recommended settings; updates (check now, download, install) |
+| **About** | Version, **Report a problem on GitHub** (logs as a zip, opens the bug report form), **Open the mod folder**, mod info, worn styles panel, reset to the recommended settings; updates (check now, download, install) |
 
 Most pages have two columns: up / down move inside one column, <kbd>X</kbd> / <kbd>□</kbd> or <kbd>Tab</kbd> switches
 to the other one. The column not in use is drawn faded.
@@ -171,7 +171,9 @@ in [`assets/logo`](https://github.com/iMex6K/ExtendedShops/blob/main/assets/logo
 
 ### Files
 
-All in `bin\plugins\ExtendedShops\`:
+All in `bin\plugins\ExtendedShops\`. At the top only the settings, the main log and the setup's files; the rest is in
+folders (since 1.1.0; the first start of 1.1.0 moves the files of earlier versions there, nothing is deleted).
+**About > Open the mod folder** in the mod's window opens it.
 
 <details>
 <summary><b>All files</b></summary>
@@ -181,18 +183,13 @@ All in `bin\plugins\ExtendedShops\`:
 | `ExtendedShops.ini` | Settings |
 | `ExtendedShops.log`, `ExtendedShops.previous.log` | Log of this and the last session: its header, the mod's core and every warning and error. **Please attach it to bug reports.** |
 | folder `logs\` | One log per part of the mod (`shop`, `styles`, `random`, `convert`, `fit`, `ui`, `update`, `dev`, `reload`, `install`), `summary.txt` (counts and codes of the session), `install_check.txt` (the result of the install check, as on the menu's Status page), `archive\` (older logs, deleted after 14 days). See [Logs](#logs) |
-| `install_check_seen.txt` | The clashing mods the install check has already told you about (each is told once) |
-| `KeptStyles.txt` | NPC styles you bought, per character (for putting them back on after loading) |
-| `TattooCameras.txt` | The cameras you picked for NPC tattoos |
-| `catalog.txt` | Shop lists and items the mod learned while you played |
-| `RandomLookBackup.txt`, `UnderwearBackup.txt` | Your own look while the random look or underwear mode is on, so it comes back even after a crash |
-| `UnderwearLook.txt` | The underwear sets for the random look |
-| `esconvert.exe`, `convert_models.txt` | The converter and the list of models it converts |
-| `converted.txt`, `convert_*.txt`, folder `converted\` | What the converter fitted, its progress and its errors, and the fitted copies |
-| `reported_styles.txt` | Styles you reported as looking wrong |
-| `reports\ExtendedShops_report_<time>.zip`, `ExtendedShops_worn_styles.txt` | Written from the About page, for bug reports |
+| folder `data\` | What you made: `KeptStyles.txt` (NPC styles you bought, per character, for putting them back on after loading), `category_fixes.txt` and `copy_check.txt` (your sorting from the Sort & check page), `TattooCameras.txt` (the cameras you picked for NPC tattoos), `RandomLookBackup.txt` and `UnderwearBackup.txt` (your own look while the random look or underwear mode is on, so it comes back even after a crash), `UnderwearLook.txt` (the underwear sets for the random look), `install_check_seen.txt` (the clashing mods the install check has already told you about) |
+| folder `converter\` | The converter that fits styles to your body: `esconvert.exe`, `convert_models.txt` (the models it converts), `converted.txt`, `convert_*.txt` (what it fitted, its progress and errors), `reported_styles.txt` (styles you reported as looking wrong) and the folder `converted\` with the fitted copies |
+| folder `cache\` | What the mod learned from the game while you played (`catalog.txt` with shop lists and items, `hair_kit_models.txt`, ...). Made again when deleted |
+| folder `reports\` | Written for you to read or send: `ExtendedShops_report_<time>.zip` and `ExtendedShops_worn_styles.txt` from the About page, `exports\ExtendedShops_sorting_<time>.txt` from the Sort & check page |
 | folder `update\` | The in-game update: the downloaded setup, its install log and `backup-<version>\` (your files before the update) |
-| `category_fixes.txt`, `copy_check.txt`, `exports\ExtendedShops_sorting_<time>.txt` | Your sorting from the Sort & check page: styles moved to another tab, styles checked for copies, the export of both |
+| folder `dev\` | Only with `developer=1`: dumps and tables of the developer tools |
+| `before-1.1.0\` in a folder | Only when the update to 1.1.0 found a file twice (the old one at the top and a newer one in its folder): the old one is kept there. Nothing in it is used; delete it when everything works |
 | `logo.png`, `symbol.png` | Tile picture and symbol |
 | `installed.txt`, `Uninstall ExtendedShops.exe` | From the setup program: the list of installed files and the uninstaller |
 

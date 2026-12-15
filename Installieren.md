@@ -71,8 +71,8 @@
    bin\plugins\ExtendedShops.asi                 der Mod, wird von VISE geladen
    bin\plugins\ExtendedShops\logo.png            Bild für die Kacheln der NPC-Styles
    bin\plugins\ExtendedShops\symbol.png          optionales kleines Symbol über dem Logo
-   bin\plugins\ExtendedShops\esconvert.exe       der Konverter, der Styles an deinen Körper anpasst
-   bin\plugins\ExtendedShops\convert_models.txt  die Liste der Modelle, die er umwandelt
+   bin\plugins\ExtendedShops\converter\esconvert.exe       der Konverter, der Styles an deinen Körper anpasst
+   bin\plugins\ExtendedShops\converter\convert_models.txt  die Liste der Modelle, die er umwandelt
    bin\scripts\ExtendedShops_pause_icon.luau     VISE-Skript: das Logo an der Zeile im Pause-Menü
    bin\scripts\ExtendedShops\pause_icon.png      dessen Bild
    ```
