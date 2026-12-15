@@ -38,7 +38,7 @@ den Vergleich aller NPC-Styles mit denen des Spiels ([`style_check.csv`](https:/
 [`docs/styles`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles) listet alles, was der Mod anbietet, erzeugt aus den Dateien des Spiels: die Style-Artikel
 des Spiels (mit den Shops, die sie verkaufen, und denen, die der Mod ergänzt), die NPC-Styles (Art, Shop und welche
 NPC-Modelle sie tragen), die [Style-Prüfung](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/style_check.md) aller NPC-Styles (einzigartig, Variante oder
-nicht prüfbar) und die [Frisuren-Gruppen](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/hair_duplicates.md) nach 3D-Modell. GitHub zeigt die
+nicht prüfbar) und die [Frisuren-Gruppen](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/hair_duplicates.md) nach 3D-Modell und die [Styles mit identischen Kit-Daten](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/identical_styles.md). GitHub zeigt die
 CSV-Dateien als durchsuchbare Tabellen.
 
 ### Selbst bauen
