@@ -20,7 +20,10 @@ wenn du aufhörst.
    dreht sich zum Gesicht deiner Figur und das Feld des Werkzeugs geht auf. Deine Figur trägt einen Style nach dem
    anderen.
 
-<!-- Bild: die Seite Sort & check im Menü des Mods (docs/screenshots/menu-sort-check.jpg) -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-sort-check.jpg" alt="Die Seite Sort & check im Menü des Mods" width="100%"><br>
+  <sub>Die Seite Sort & check im Menü des Mods</sub>
+</p>
 
 Das Feld zeigt unten immer seine Tasten, für den Controller oder die Tastatur, die du benutzt. Die Texte im Spiel
 sind Englisch; hier stehen sie so, wie du sie siehst.

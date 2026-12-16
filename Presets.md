@@ -22,6 +22,6 @@ the mod's menu (pause menu → **ExtendedShops**) or in `ExtendedShops.ini`. Eve
 [Settings](Settings).
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu.jpg?v=2" alt="The mod's menu, opened from the game's pause menu" width="100%"><br>
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu.jpg?v=3" alt="The mod's menu, opened from the game's pause menu" width="100%"><br>
   <sub>The mod's menu, opened from the game's pause menu: four presets and a page for every setting</sub>
 </p>

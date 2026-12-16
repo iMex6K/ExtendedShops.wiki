@@ -93,8 +93,8 @@ vollständigen Listen stehen in [`docs/styles`](https://github.com/iMex6K/Extend
 ### Passend für deinen Körper
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/fit-before-after.jpg" alt="Vor und nach der Umwandlung" width="100%"><br>
-  <sub>Derselbe NPC-Style vor und nach der Umwandlung</sub>
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/shots/feat-same-hair.jpg" alt="Jason und Lucia mit derselben NPC-Frisur" width="100%"><br>
+  <sub>Jason und Lucia mit derselben NPC-Frisur, jeweils an den eigenen Körper angepasst</sub>
 </p>
 
 - **Jeder Körper seine eigene Kopie:** ein Style, der an den anderen Körper angepasst wurde, wird ein eigenes Modell.
@@ -146,7 +146,7 @@ vollständigen Listen stehen in [`docs/styles`](https://github.com/iMex6K/Extend
 ### Mod-Styles wieder entfernen
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-help.jpg?v=2" alt="Die Seite Remove styles im Menü des Mods nimmt die Styles des Mods ohne Shop ab" width="100%"><br>
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-remove.jpg" alt="Die Seite Remove styles im Menü des Mods nimmt die Styles des Mods ohne Shop ab" width="100%"><br>
   <sub>Die Seite Remove styles im Menü des Mods nimmt die Styles des Mods ohne Shop ab</sub>
 </p>
 
@@ -158,6 +158,11 @@ Spielstart ab):
 |---|---|---|
 | Friseur / Haarsalon | **Remove Mod Styles**, in der Hauptliste | je Kachel eine Art: **Remove Mod Hairstyles**, **Remove Mod Beards**, **Remove Mod Make-up** (Make-up und Brauen) |
 | Tattoostudio | **Remove Mod Tattoos**, **Remove Mod Piercings**, **Remove Mod Grillz**, neben Grillz | je eine Art; Tattoos und Piercings haben eine zweite Kachel, die **alle** abnimmt, auch die des Spiels |
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/remove-makeup.jpg" alt="Remove Mod Make-up beim Friseur" width="100%"><br>
+  <sub>Remove Mod Make-up beim Friseur</sub>
+</p>
 | Nagelstudio | **Remove Mod Nails**, ein Tab | Nägel |
 
 Markieren zeigt dich in der Vorschau ohne diese Styles, Kaufen (kostenlos) nimmt sie ab.

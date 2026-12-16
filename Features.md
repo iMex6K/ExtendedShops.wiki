@@ -89,8 +89,8 @@ can't tell, because their look goes by the kit's name. The full lists are in [`d
 ### Fitted to your body
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/fit-before-after.jpg" alt="Before and after the conversion" width="100%"><br>
-  <sub>The same NPC style before and after the conversion</sub>
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/shots/feat-same-hair.jpg" alt="Jason and Lucia in the same NPC hairstyle" width="100%"><br>
+  <sub>Jason and Lucia in the same NPC hairstyle, each fitted to their own body</sub>
 </p>
 
 - **Each body its own copy:** a style fitted to the other body becomes a model of its own. Jason, Lucia and NPCs can
@@ -141,7 +141,7 @@ can't tell, because their look goes by the kit's name. The full lists are in [`d
 ### Removing the mod's styles again
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-help.jpg?v=2" alt="The Remove styles page of the mod's menu takes the mod's styles off without a shop" width="100%"><br>
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-remove.jpg" alt="The Remove styles page of the mod's menu takes the mod's styles off without a shop" width="100%"><br>
   <sub>The Remove styles page of the mod's menu takes the mod's styles off without a shop</sub>
 </p>
 
@@ -153,6 +153,11 @@ the next game start):
 |---|---|---|
 | Barber / hair salon | **Remove Mod Styles**, in the main list | one kind per tile: **Remove Mod Hairstyles**, **Remove Mod Beards**, **Remove Mod Make-up** (make-up and brows) |
 | Tattoo studio | **Remove Mod Tattoos**, **Remove Mod Piercings**, **Remove Mod Grillz**, beside Grillz | one kind each; tattoos and piercings have a second tile that takes off **all** of them, the game's own too |
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/remove-makeup.jpg" alt="Remove Mod Make-up at the barber" width="100%"><br>
+  <sub>Remove Mod Make-up at the barber</sub>
+</p>
 | Nail salon | **Remove Mod Nails**, a tab | nails |
 
 Highlight the tile to preview yourself without those styles, buy it (free) to take them off.

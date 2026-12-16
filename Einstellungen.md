@@ -13,7 +13,7 @@ drücken und dort **ExtendedShops** wählen. Jede Zeile zeigt eine Erklärung un
 <table>
   <tr>
     <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/pause-menu.jpg" alt="Die ExtendedShops-Zeile im Pause-Menü des Spiels"><br><sub>Die ExtendedShops-Zeile im Pause-Menü des Spiels</sub></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-conversion.jpg?v=2" alt="Die Seite Conversion"><br><sub>Die Seite Conversion</sub></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-conversion.jpg?v=3" alt="Die Seite Conversion"><br><sub>Die Seite Conversion</sub></td>
   </tr>
 </table>
 
@@ -199,6 +199,13 @@ gelöscht wird nichts). **About > Open the mod folder** im Fenster des Mods öff
 <a name="logs"></a>
 
 ### Logs
+
+<table>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-status.jpg" alt="Die Seite Status: was jeder Teil des Mods gerade tut"><br><sub>Die Seite Status: was jeder Teil des Mods gerade tut</sub></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-logs.jpg" alt="Die Seite Logs: die Logdateien und ihr Platz"><br><sub>Die Seite Logs: die Logdateien und ihr Platz</sub></td>
+  </tr>
+</table>
 
 `ExtendedShops.log` enthält den Kopf (Version, Runner, Spiel, Figur, Einstellungen), den Kern und jede Warnung und
 jeden Fehler aller Teile. Jeder Teil schreibt seine eigene Datei in `logs\`: `shop`, `styles`, `random`, `convert`,

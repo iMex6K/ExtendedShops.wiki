@@ -95,6 +95,11 @@ zeigt, ein neuer Tab kann also ein paar Sekunden zum Füllen brauchen; wirkt ein
 
 ### Aktualisieren
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/update-popup.jpg" alt="Das Update-Fenster des Mods beim Spielstart" width="100%"><br>
+  <sub>Das Update-Fenster des Mods beim Spielstart</sub>
+</p>
+
 Das Setup-Programm starten; es behält deine Einstellungen und fragt nach, bevor es eine ältere Version über eine
 neuere installieren würde. Beim Start fragt das Setup GitHub nach einem neueren Setup und bietet an, sich zuerst selbst
 zu aktualisieren (**Update** / **Cancel**; der Download wird gegen die SHA-256 und die Größe geprüft, die GitHub

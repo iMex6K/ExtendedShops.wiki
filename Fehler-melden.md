@@ -9,6 +9,11 @@
 > Schau vorher in die [Bekannten Probleme](Bekannte-Probleme); schwebende Haare oder falsch sitzende Grillz sind
 > bekannt und hängen vom Style ab.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-about.jpg" alt="Die Seite About mit Report a problem on GitHub" width="100%"><br>
+  <sub>Die Seite About mit Report a problem on GitHub</sub>
+</p>
+
 [Issue öffnen](https://github.com/iMex6K/ExtendedShops/issues/new?template=bug_report.yml). Am schnellsten: im Menü des Mods packt **About** →
 **Report a problem on GitHub** `reports\ExtendedShops_report_<Zeit>.zip` in `plugins\ExtendedShops\`: `report.txt` (Version, Runner,
 Einstellungen, getragene Styles, das Ende der `vise.log`) und alle Logs dieser und der letzten Sitzung (`ExtendedShops.log`,

@@ -8,6 +8,11 @@
 > [!TIP]
 > Look at [Known issues](Known-issues) first; floating hair or misplaced grillz are known and depend on the style.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-about.jpg" alt="The About page with Report a problem on GitHub" width="100%"><br>
+  <sub>The About page with Report a problem on GitHub</sub>
+</p>
+
 [Open an issue](https://github.com/iMex6K/ExtendedShops/issues/new?template=bug_report.yml). The quickest way: in the mod's menu, **About** →
 **Report a problem on GitHub** packs `reports\ExtendedShops_report_<time>.zip` in `plugins\ExtendedShops\`: `report.txt` (version,
 runner, settings, worn styles, the end of `vise.log`) and every log of this and the last session (`ExtendedShops.log`,

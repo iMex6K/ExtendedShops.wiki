@@ -22,6 +22,6 @@ Einstellungen änderst du jederzeit im Menü des Mods (Pause-Menü → **Extende
 `ExtendedShops.ini`. Jeder Schalter steht unter [Einstellungen](Einstellungen).
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu.jpg?v=2" alt="Das Menü des Mods, geöffnet aus dem Pause-Menü des Spiels" width="100%"><br>
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu.jpg?v=3" alt="Das Menü des Mods, geöffnet aus dem Pause-Menü des Spiels" width="100%"><br>
   <sub>Das Menü des Mods, geöffnet aus dem Pause-Menü des Spiels: vier Voreinstellungen und eine Seite für jede Einstellung</sub>
 </p>

@@ -13,7 +13,7 @@ pick **ExtendedShops** there. Every row shows an explanation and its recommended
 <table>
   <tr>
     <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/pause-menu.jpg" alt="The ExtendedShops row in the game's pause menu"><br><sub>The ExtendedShops row in the game's pause menu</sub></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-conversion.jpg?v=2" alt="The Conversion page"><br><sub>The Conversion page</sub></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-conversion.jpg?v=3" alt="The Conversion page"><br><sub>The Conversion page</sub></td>
   </tr>
 </table>
 
@@ -196,6 +196,13 @@ folders (since 1.1.0; the first start of 1.1.0 moves the files of earlier versio
 <a name="logs"></a>
 
 ### Logs
+
+<table>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-status.jpg" alt="The Status page: what each part of the mod is doing"><br><sub>The Status page: what each part of the mod is doing</sub></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-logs.jpg" alt="The Logs page: the log files and the space they use"><br><sub>The Logs page: the log files and the space they use</sub></td>
+  </tr>
+</table>
 
 `ExtendedShops.log` holds the header (version, runner, game, character, settings), the core and every warning and
 error of all parts. Each part writes its own file in `logs\`: `shop`, `styles`, `random`, `convert`, `fit`, `ui`,

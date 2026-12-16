@@ -17,7 +17,10 @@ player. Nothing is bought, and your own look comes back when you stop.
 3. Pick a tool and press <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd>. The menu closes, the camera turns to your
    character's face and the tool's panel opens. Every style is put on your character in turn.
 
-<!-- Picture: the Sort & check page of the mod's menu (docs/screenshots/menu-sort-check.jpg) -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-sort-check.jpg" alt="The Sort & check page of the mod's menu" width="100%"><br>
+  <sub>The Sort & check page of the mod's menu</sub>
+</p>
 
 The panel always lists its buttons at the bottom, for the controller or keyboard you use.
 

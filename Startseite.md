@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/banner.jpg?v=1" alt="ExtendedShops" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/banner.jpg?v=2" alt="ExtendedShops" width="100%"></p>
 
 **Deutsch** · [English](Home)
 

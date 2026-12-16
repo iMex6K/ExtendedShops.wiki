@@ -91,6 +91,11 @@ can take a few seconds to fill; if a list looks short, leave the menu and open i
 
 ### Updating
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/update-popup.jpg" alt="The mod's update window at game start" width="100%"><br>
+  <sub>The mod's update window at game start</sub>
+</p>
+
 Run the setup program; it keeps your settings and asks before it would install an older version over a newer
 one. At its start the setup asks GitHub for a newer setup and offers to update itself first (**Update** / **Cancel**;
 the download is checked against GitHub's SHA-256 and size). By hand: close the game and copy the release's `bin` folder over the old files. With `enable_plugin_watch = true`
