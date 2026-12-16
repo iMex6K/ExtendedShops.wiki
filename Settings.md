@@ -32,8 +32,6 @@ pick **ExtendedShops** there. Every row shows an explanation and its recommended
 Most pages have two columns: up / down move inside one column, <kbd>X</kbd> / <kbd>□</kbd> or <kbd>Tab</kbd> switches
 to the other one. The column not in use is drawn faded.
 
-**Status** and **Logs** come with release 1.1.0.
-
 The bottom row shows the keys for the device you use:
 
 | | Controller | Keyboard |
@@ -184,7 +182,7 @@ folders (since 1.1.0; the first start of 1.1.0 moves the files of earlier versio
 | `ExtendedShops.log`, `ExtendedShops.previous.log` | Log of this and the last session: its header, the mod's core and every warning and error. **Please attach it to bug reports.** |
 | folder `logs\` | One log per part of the mod (`shop`, `styles`, `random`, `convert`, `fit`, `ui`, `update`, `dev`, `reload`, `install`), `summary.txt` (counts and codes of the session), `install_check.txt` (the result of the install check, as on the menu's Status page), `archive\` (older logs, deleted after 14 days). See [Logs](#logs) |
 | folder `data\` | What you made: `KeptStyles.txt` (NPC styles you bought, per character, for putting them back on after loading), `category_fixes.txt` and `copy_check.txt` (your sorting from the Sort & check page), `TattooCameras.txt` (the cameras you picked for NPC tattoos), `RandomLookBackup.txt` and `UnderwearBackup.txt` (your own look while the random look or underwear mode is on, so it comes back even after a crash), `UnderwearLook.txt` (the underwear sets for the random look), `install_check_seen.txt` (the clashing mods the install check has already told you about) |
-| folder `converter\` | The converter that fits styles to your body: `esconvert.exe`, `convert_models.txt` (the models it converts), `converted.txt`, `convert_*.txt` (what it fitted, its progress and errors), `reported_styles.txt` (styles you reported as looking wrong), `body_fit_running.txt`, `body_fit_paused.txt` and `body_fit_unclear_ends.txt` (the crash guard: converted styles in use, switched off after a crash, sessions that ended unseen) and the folder `converted\` with the fitted copies |
+| folder `converter\` | The converter that fits styles to your body: `esconvert.exe`, `convert_models.txt` (the models it converts), `converted.txt`, `convert_*.txt` (what it fitted, its progress and errors), `reported_styles.txt` (styles you reported as looking wrong), `body_fit_running.txt`, `body_fit_paused.txt` and `body_fit_unclear_ends.txt` (the crash guard: converted styles in use, switched off after a crash, sessions that ended unseen) and the folder `converted\` with the fitted files and `copies\` with the copies of styles for the other body |
 | folder `cache\` | What the mod learned from the game while you played (`catalog.txt` with shop lists and items, `hair_kit_models.txt`, ...). Made again when deleted |
 | folder `reports\` | Written for you to read or send: `ExtendedShops_report_<time>.zip` and `ExtendedShops_worn_styles.txt` from the About page, `exports\ExtendedShops_sorting_<time>.txt` from the Sort & check page |
 | folder `update\` | The in-game update: the downloaded setup, its install log and `backup-<version>\` (your files before the update) |
@@ -198,8 +196,6 @@ folders (since 1.1.0; the first start of 1.1.0 moves the files of earlier versio
 <a name="logs"></a>
 
 ### Logs
-
-This way of logging comes with release 1.1.0; 1.0.31 writes everything into `ExtendedShops.log`.
 
 `ExtendedShops.log` holds the header (version, runner, game, character, settings), the core and every warning and
 error of all parts. Each part writes its own file in `logs\`: `shop`, `styles`, `random`, `convert`, `fit`, `ui`,

@@ -14,9 +14,9 @@
 > alles für dich). Die `ExtendedShops-<version>.zip` ist nur für die Installation von Hand.
 
 > [!WARNING]
-> **Sichere zuerst deine Speicherstände.** Der Mod sollte ihnen nicht schaden, aber man weiß ja nie. Das Setup des
-> Releases 1.1.0 macht das vor der Installation für dich, siehe [Installieren](#installieren). Mit
-> einem älteren Setup oder der Zip-Datei kopier deine Spielstände selbst an einen sicheren Ort.
+> **Sichere zuerst deine Speicherstände.** Der Mod sollte ihnen nicht schaden, aber man weiß ja nie. Das Setup macht
+> das vor der Installation für dich, siehe [Installieren](#installieren). Mit der Zip-Datei kopier deine Spielstände
+> selbst an einen sicheren Ort.
 
 ### Voraussetzungen
 
@@ -36,8 +36,7 @@
 > Dateien, legt einen Uninstaller an und prüft danach den Ordner (VISE, die Dateien der Mod, bekannte störende Mods).
 > Siehe [tools/installer](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer/README.md). Die Schritte unten sind dasselbe von Hand.
 >
-> Die Sicherung der Spielstände, die Prüfung danach und die breitere Runner-Suche kommt mit Release 1.1.0. Die
-> Spielstände landen in `%LOCALAPPDATA%\ExtendedShops\Save backups` (pro Spielstand-Ordner bleiben die neuesten drei;
+> Die Spielstände landen in `%LOCALAPPDATA%\ExtendedShops\Save backups` (pro Spielstand-Ordner bleiben die neuesten drei;
 > **Save backups** auf der letzten Seite öffnet den Ordner). Findet das Setup keine Spielstände, sagt es das und
 > installiert trotzdem. Runner fehlt oder Spielstände liegen woanders? **Runner settings (runners.ini)** auf der Seite
 > Runner folders öffnet deine eigene Runner-Liste im Editor: Runner, Suchordner oder Spielstand-Ordner eintragen,
@@ -96,15 +95,17 @@ zeigt, ein neuer Tab kann also ein paar Sekunden zum Füllen brauchen; wirkt ein
 
 ### Aktualisieren
 
-Das neue Setup-Programm starten; es behält deine Einstellungen und fragt nach, bevor es eine ältere Version über eine
-neuere installieren würde. Von Hand: Spiel schließen und den `bin`-Ordner des Releases über die alten Dateien kopieren.
+Das Setup-Programm starten; es behält deine Einstellungen und fragt nach, bevor es eine ältere Version über eine
+neuere installieren würde. Beim Start fragt das Setup GitHub nach einem neueren Setup und bietet an, sich zuerst selbst
+zu aktualisieren (**Update** / **Cancel**; der Download wird gegen die SHA-256 und die Größe geprüft, die GitHub
+angibt). Von Hand: Spiel schließen und den `bin`-Ordner des Releases über die alten Dateien kopieren.
 Mit `enable_plugin_watch = true` in der `vise.ini` geht das auch bei laufendem Spiel; VISE tauscht die Version dann aus.
-Ab Release 1.1.0 übernimmt die neue Kopie den Shop-Besuch der alten: gerade gekauftes Make-up behält
+Die neue Kopie übernimmt den Shop-Besuch der alten: gerade gekauftes Make-up behält
 sein Häkchen und **Remove Makeup**, nicht gekaufte Vorschauen gehen trotzdem wieder ab, und die Styles der anderen Figur
 behalten Namen und Abzeichen. Ein Shop-Menü, das beim Austausch offen ist, zeichnet sich nicht selbst neu; verlass den
 Shop und geh wieder hinein.
 
-**Updates im Spiel** (ab Release 1.1.0): ist ein neueres Release da, fragt ein Fenster des Mods beim Spielstart:
+**Updates im Spiel:** ist ein neueres Release da, fragt ein Fenster des Mods beim Spielstart:
 **Start update**, **Later** (fragt beim nächsten Start wieder) oder **Open changelog** (im Vollbild wie auf GitHub; X / Viereck oder Tab öffnet die Release-Seite). **Start update** lädt das
 Setup aus dem GitHub-Release, prüft es gegen die SHA-256, die GitHub dafür angibt, sichert deine Dateien nach
 `plugins\ExtendedShops\update\backup-<Version>\` und installiert es: sofort per Hot Reload, oder wenn du das Spiel

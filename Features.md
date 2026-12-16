@@ -26,8 +26,8 @@ like the game's own.
 - **Bought like the game's own:** a purchase needs your confirm press, the tile gets the game's own tick, and the style
   is booked into the inventory and the save. NPC styles cost what the game's own style they are based on costs (or
   nothing, if you prefer)
-- **Your look stays:** the mod puts bought NPC styles back on after a save is loaded and after the game dresses the
-  player again
+- **Your look stays:** bought styles are kept in the save like the game's own items, and the mod puts them back on after a
+  save is loaded and after a character switch
 - **The right camera and look:** NPC styles get the camera and pose of the game's styles of their kind. For an NPC
   tattoo you can pick another camera with <kbd>Page Up</kbd> / <kbd>Page Down</kbd> (D-pad up / down on a controller),
   and the mod remembers your choice. In the Head & Neck previews <kbd>T</kbd> (<kbd>L3</kbd>) ties the hair back so
@@ -93,6 +93,9 @@ can't tell, because their look goes by the kit's name. The full lists are in [`d
   <sub>The same NPC style before and after the conversion</sub>
 </p>
 
+- **Each body its own copy:** a style fitted to the other body becomes a model of its own. Jason, Lucia and NPCs can
+  wear the same hairstyle, beard, brows or lashes at the same time, and each shows the version made for their body.
+  After an update that brings new copies the conversion runs once more in the background
 - **NPC style conversion:** many NPC styles are made for one body only and would float or sit in the wrong place on
   the other. The mod reshapes them from your own game files to Jason's and Lucia's heads, in the background at low
   priority, and picks up where it stopped after a restart
@@ -153,6 +156,10 @@ the next game start):
 | Nail salon | **Remove Mod Nails**, a tab | nails |
 
 Highlight the tile to preview yourself without those styles, buy it (free) to take them off.
+
+The game's own **Remove Makeup** at the barber works per make-up tab: it shows in a tab (Lipstick, Eyeshadow, ...)
+only while you wear a make-up of that tab, and it removes only that one. Afterwards the tile shows you without it
+until you move on.
 
 <details>
 <summary><b>What exactly comes off</b></summary>

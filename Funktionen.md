@@ -27,8 +27,8 @@ Kacheln sehen aus wie die des Spiels.
 - **Gekauft wie die Styles des Spiels:** ein Kauf braucht deinen Bestätigen-Druck, die Kachel bekommt den Haken des
   Spiels, und der Style landet im Inventar und im Spielstand. NPC-Styles kosten so viel wie der spieleigene Style, auf
   dem sie aufsetzen (oder nichts, wenn du willst)
-- **Dein Look bleibt:** der Mod zieht gekaufte NPC-Styles nach dem Laden eines Spielstands und nach dem Umziehen durch
-  das Spiel wieder an
+- **Dein Look bleibt:** gekaufte Styles stehen wie die Items des Spiels im Spielstand, und der Mod zieht sie nach dem
+  Laden eines Spielstands und nach einem Figurenwechsel wieder an
 - **Passende Kamera und Optik:** NPC-Styles bekommen Kamera und Pose der Styles ihrer Art. Bei einem NPC-Tattoo kannst
   du mit <kbd>Bild auf</kbd> / <kbd>Bild ab</kbd> (Steuerkreuz hoch / runter) eine andere Kamera wählen, und der Mod
   merkt sich deine Wahl. In den Vorschauen von Kopf & Hals bindet <kbd>T</kbd> (<kbd>L3</kbd>) die Haare zurück, damit
@@ -97,6 +97,10 @@ vollständigen Listen stehen in [`docs/styles`](https://github.com/iMex6K/Extend
   <sub>Derselbe NPC-Style vor und nach der Umwandlung</sub>
 </p>
 
+- **Jeder Körper seine eigene Kopie:** ein Style, der an den anderen Körper angepasst wurde, wird ein eigenes Modell.
+  Jason, Lucia und NPCs können dieselbe Frisur, denselben Bart, dieselben Brauen oder Wimpern zugleich tragen, und
+  jeder zeigt die Fassung für seinen Körper. Nach einem Update mit neuen Kopien läuft die Umwandlung einmal im
+  Hintergrund nach
 - **NPC-Style-Umwandlung:** viele NPC-Styles sind nur für einen Körper gemacht und würden am anderen schweben oder
   falsch sitzen. Der Mod formt sie aus deinen eigenen Spieldateien auf Jasons und Lucias Kopf um, im Hintergrund mit
   niedriger Priorität, und macht nach einem Neustart dort weiter, wo er aufgehört hat
@@ -157,6 +161,10 @@ Spielstart ab):
 | Nagelstudio | **Remove Mod Nails**, ein Tab | Nägel |
 
 Markieren zeigt dich in der Vorschau ohne diese Styles, Kaufen (kostenlos) nimmt sie ab.
+
+Das **Remove Makeup** des Spiels beim Friseur gilt pro Make-up-Tab: Es erscheint in einem Tab (Lipstick, Eyeshadow,
+...) nur, solange du ein Make-up dieses Tabs trägst, und nimmt nur dieses ab. Danach zeigt die Kachel dich ohne es, bis
+du weitergehst.
 
 <details>
 <summary><b>Was genau abgenommen wird</b></summary>
