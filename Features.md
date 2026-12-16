@@ -99,6 +99,10 @@ can't tell, because their look goes by the kit's name. The full lists are in [`d
 - **You choose what is converted:** hairstyles, piercings, grillz, and make-up, brows, nails and beards
 - **Report a wrong style:** a style that still looks wrong can be reported in the shop (<kbd>R3</kbd> + D-pad down,
   or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd>); it is fitted again with more care
+- **After a crash:** if the game crashed while it was loading a converted style, the next start switches converted
+  styles off for this version of the mod and says so in the small window. Switch them on again in the mod window
+  under Conversion, "Use the game's own model for this body first"; the next mod version also switches them on
+  again. A crash anywhere else leaves them on, and the window says where it happened
 
 ### Random look
 

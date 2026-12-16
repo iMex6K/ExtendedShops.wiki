@@ -103,6 +103,10 @@ vollständigen Listen stehen in [`docs/styles`](https://github.com/iMex6K/Extend
 - **Du wählst, was umgewandelt wird:** Frisuren, Piercings, Grillz sowie Make-up, Brauen, Nägel und Bärte
 - **Falschen Style melden:** ein Style, der noch falsch aussieht, lässt sich im Shop melden (<kbd>R3</kbd> +
   Steuerkreuz runter oder <kbd>Strg</kbd> + <kbd>Umschalt</kbd> + <kbd>C</kbd>); er wird dann sorgfältiger neu angepasst
+- **Nach einem Absturz:** stürzt das Spiel ab, während es einen umgewandelten Style lädt, schaltet der nächste Start
+  die umgewandelten Styles für diese Mod-Version ab und sagt das im kleinen Fenster. Wieder einschalten im
+  Mod-Fenster unter Conversion, "Use the game's own model for this body first"; die nächste Mod-Version schaltet sie
+  auch wieder ein. Ein Absturz an anderer Stelle lässt sie an, und das Fenster sagt, wo er passiert ist
 
 ### Zufalls-Look
 

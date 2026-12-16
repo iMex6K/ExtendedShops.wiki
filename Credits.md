@@ -5,10 +5,12 @@
 
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-credits.jpg" alt="Credits and license" width="100%">
 
-Made by iMex6K, built with the help of Claude. Thanks to the authors of VISE, MinHook, the Z-ROX trainer data and
-gta6-runtime-hashes. See [`THIRD_PARTY_NOTICES.md`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/THIRD_PARTY_NOTICES.md).
+Made by iMex6K, built with the help of Claude. Thanks to the authors of VISE, MinHook and gta6-runtime-hashes. See [`THIRD_PARTY_NOTICES.md`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/THIRD_PARTY_NOTICES.md).
 
-Licensed under the [GNU General Public License v3.0](https://github.com/iMex6K/ExtendedShops/blob/main/LICENSE) (the style tables are derived from GPL-3.0 data).
+Licensed under the [PolyForm Strict License 1.0.0](https://github.com/iMex6K/ExtendedShops/blob/main/LICENSE): free to use, the source is there to read, but it may
+not be changed, reused or uploaded elsewhere without the author's written permission. What that means in plain words:
+[Terms of use](https://github.com/iMex6K/ExtendedShops/blob/main/docs/TERMS.md). Versions up to and including 1.1.2 were published under the GNU General Public License v3.0,
+which still applies to those copies.
 
 <a name="copyright-and-notes"></a>
 
