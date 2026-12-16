@@ -37,10 +37,12 @@
 > Siehe [tools/installer](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer/README.md). Die Schritte unten sind dasselbe von Hand.
 >
 > Die Spielstände landen in `%LOCALAPPDATA%\ExtendedShops\Save backups` (pro Spielstand-Ordner bleiben die neuesten drei;
-> **Save backups** auf der letzten Seite öffnet den Ordner). Findet das Setup keine Spielstände, sagt es das und
-> installiert trotzdem. Runner fehlt oder Spielstände liegen woanders? **Runner settings (runners.ini)** auf der Seite
-> Runner folders öffnet deine eigene Runner-Liste im Editor: Runner, Suchordner oder Spielstand-Ordner eintragen,
-> speichern, dann **Search again**. [So liest sich runners.ini](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer/README.md#finding-runners-runnersini)
+> **Save backups** auf der letzten Seite öffnet den Ordner). Findet das Setup keine Spielstände, fragt es beim Klick
+> auf Install nach ihrem Ordner: eintippen oder einfügen, mit **Browse** auswählen (den Ordner `data`, den
+> Nummern-Ordner darin oder `saves` selbst) oder ohne Sicherung installieren. **Set save folder** in der Zeile eines
+> Runners geht jederzeit; das Setup merkt sich den Ordner für die nächste Installation. Runner fehlt?
+> **Runner settings (runners.ini)** auf der Seite Runner folders öffnet deine eigene Runner-Liste im Editor: Runner
+> oder Suchordner eintragen, speichern, dann **Search again**. [So liest sich runners.ini](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer/README.md#finding-runners-runnersini)
 
 > [!NOTE]
 > **Virenscanner-Warnungen beim Setup-Programm.** Einzelne Scanner schlagen bei `ExtendedShops-Setup-<version>.exe`
