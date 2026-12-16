@@ -7,7 +7,7 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/barber-npc-tab.jpg" alt="NPC hairstyles by length at the barber, tiles with the mod's logo, here NPC Hairstyle 142 on Lucia"><br><sub>NPC hairstyles by length at the barber, tiles with the mod's logo, here NPC Hairstyle 142 on Lucia</sub></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/barber-npc-tab.jpg" alt="NPC hairstyles by length at the barber, tiles with the mod's logo, here NPC Hairstyle 568 on Lucia"><br><sub>NPC hairstyles by length at the barber, tiles with the mod's logo, here NPC Hairstyle 568 on Lucia</sub></td>
     <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/partner-tab.jpg" alt="Jason's hairstyles in Lucia's barber, in a tab of their own"><br><sub>Jason's hairstyles in Lucia's barber, in a tab of their own</sub></td>
   </tr>
   <tr>
