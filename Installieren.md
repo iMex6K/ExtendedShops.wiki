@@ -32,8 +32,10 @@
 
 > [!TIP]
 > **Am einfachsten:** `ExtendedShops-Setup-<version>.exe` aus dem [neuesten Release](https://github.com/iMex6K/ExtendedShops/releases/latest) starten. Es findet deine Runner-Ordner
-> selbst (oder du wählst einen aus), sichert zuerst deine Spielstände, installiert auf Wunsch VISE, kopiert die
-> Dateien, legt einen Uninstaller an und prüft danach den Ordner (VISE, die Dateien der Mod, bekannte störende Mods).
+> selbst (oder du wählst einen aus), zeigt zuerst einen Überblick (jede andere Mod im Ordner und ob sie mit
+> ExtendedShops läuft, ein noch laufendes Spiel, fehlende Rechte oder fehlender Platz, eine neuere VISE), sichert deine
+> Spielstände, installiert auf Wunsch VISE, kopiert die Dateien, legt einen Uninstaller an und prüft danach den Ordner
+> (VISE, die Dateien der Mod, bekannte störende Mods).
 > Siehe [tools/installer](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer/README.md). Die Schritte unten sind dasselbe von Hand.
 >
 > Die Spielstände landen in `%LOCALAPPDATA%\ExtendedShops\Save backups` (pro Spielstand-Ordner bleiben die neuesten drei;
