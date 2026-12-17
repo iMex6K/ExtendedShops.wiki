@@ -11,7 +11,7 @@ Hier steht alles, was nicht ins kurze README passt. Such dir aus, was du brauchs
 | **[Bilder](Bilder)** | So sieht es in den Shops aus |
 | **[Funktionen](Funktionen)** | Shops, NPC-Styles, Umwandlung, Zufalls-Look, Styles entfernen |
 | **[Einstellungen](Einstellungen)** | Das Menü des Mods, jeder ini-Schalter, Texte, Dateien |
-| **[Andere Mods](Andere-Mods)** | Charakter-Editoren, Trainer, vise-menu |
+| **[Andere Mods](Andere-Mods)** | Protagonist Swap, Modmee, Charakter-Editoren, Trainer, vise-menu |
 | **[Bekannte Probleme](Bekannte-Probleme)** | Was noch nicht klappt |
 | **[Styles sortieren helfen](Styles-sortieren-helfen)** | Styles in die richtigen Tabs sortieren, Kopien finden, Sortierung einschicken |
 | **[Fehler melden](Fehler-melden)** | Was du schicken kannst |

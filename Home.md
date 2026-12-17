@@ -11,7 +11,7 @@ Everything that does not fit into the short README. Pick what you need:
 | **[Screenshots](Screenshots)** | What it looks like in the shops |
 | **[Features](Features)** | Shops, NPC styles, conversion, random look, removing styles |
 | **[Settings](Settings)** | The mod's menu, every ini switch, texts, files |
-| **[Other mods](Other-mods)** | Character editors, trainers, vise-menu |
+| **[Other mods](Other-mods)** | Protagonist Swap, Modmee, character editors, trainers, vise-menu |
 | **[Known issues](Known-issues)** | What does not work yet |
 | **[Help sort styles](Help-sort-styles)** | Sort styles into the right tabs, find copies, send in your sorting |
 | **[Report a bug](Report-a-bug)** | What to send |
