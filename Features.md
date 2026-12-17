@@ -43,7 +43,7 @@ like the game's own.
   **Buns**, **Ponytails**, **Dreads**, **Afro** and **Mohawk**, NPC beards and moustaches (and their colours) have a
   tab each, NPC hair colours one per colour family (**Blonde**, **Bleach Blonde**, **Platinum**, **Brown**, **Black**,
   **Red & Fantasy**, **Other Colors**), NPC make-up one tab per kind, one of each kind worn at once (**Lipstick**, **Eyeshadow**, **Eyeliner**, **Blush**,
-  **Brow Makeup**, **Lashes**, **Other Makeup**). The nail salon has **Fingernails** and **Toenails**, both worn at once, the tattoo
+  **Brows**, **Lashes**, **Other Makeup**; Brows and Lashes also hold the brows and lashes of all NPCs). The nail salon has **Fingernails** and **Toenails**, both worn at once, the tattoo
   studio **Piercing Sets**, **Earrings**, **Nose Piercings**, **Lip Piercings**, **Brow Piercings** and **Other Piercings**, and every tattoo zone an
   **NPCs** tab. Facial Hair Color and Grillz, lists without tabs in the game, get one tab for the game's
   own items and one for the NPC styles
@@ -78,7 +78,8 @@ like the game's own.
 | **Game styles added to shops that did not sell them** (other character's styles, styles no shop sells) | **1,337** |
 | **New in the shops, in all** | **about 6,500** |
 
-Plus every magazine, chapter, edition and pack style unlocked, and with `npc_brows=1` another 158 NPC brows.
+Plus every magazine, chapter, edition and pack style unlocked, and the brows and lashes of all NPCs (371 brows, 37 lashes;
+`npc_brows=0` leaves them out).
 Hairstyles that share a 3D model sit on one tile in the shop, so the hairstyle tabs show fewer tiles than styles.
 
 **How new are the NPC styles?** We compared 4,768 of them with the game's own styles

@@ -79,7 +79,7 @@ Changes in the ini are read at the next game start.
 | `hair_variants_tab` | 1 | NPC hairstyles that use the 3D model of a game hairstyle go into a **Variants** tab behind the NPC tab. Needs `npc_tab` and a game restart |
 | `npc_kind_tabs` | 1 | NPC hair colours and make-up (barber), NPC tattoos of each body zone and NPC piercings (tattoo studio) get tabs of their own; `0` mixes them into the game's tabs |
 | `npc_list_tabs` | 1 | With `npc_kind_tabs`: Facial Hair Color and Grillz get two tabs, the game's own items and the NPC styles |
-| `npc_brows` | 0 | `1` also lists the 158 NPC brows at the barbers (the game itself lets no one choose brows) |
+| `npc_brows` | 1 | the brows and lashes of all NPCs in the barbers' Brows and Lashes tabs (the game itself lets no one choose brows); `0` leaves them out |
 | `npc_body_tattoos` | 1 | NPC tattoos below the head as well; `0`: only head and neck |
 | `other_studio_zones` | 1 | An NPC tattoo of a kind only the other character's studio sells still goes into the right zone tab |
 | `piercing_metal` | 1 | NPC piercings, which come without a metal (black in the studio), are silver |

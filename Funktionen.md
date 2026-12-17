@@ -44,7 +44,7 @@ Kacheln sehen aus wie die des Spiels.
   **Buns**, **Ponytails**, **Dreads**, **Afro** und **Mohawk**, NPC-Bärte und -Schnurrbärte (und ihre Farben) haben je
   einen Tab, NPC-Haarfarben einen pro Farbfamilie (**Blonde**, **Bleach Blonde**, **Platinum**, **Brown**, **Black**,
   **Red & Fantasy**, **Other Colors**), NPC-Make-up einen Tab pro Art, je eins pro Art gleichzeitig tragbar (**Lipstick**, **Eyeshadow**, **Eyeliner**,
-  **Blush**, **Brow Makeup**, **Lashes**, **Other Makeup**). Das Nagelstudio hat **Fingernails** und **Toenails**, beide gleichzeitig tragbar, das
+  **Blush**, **Brows**, **Lashes**, **Other Makeup**; Brows und Lashes enthalten auch die Brauen und Wimpern aller NPCs). Das Nagelstudio hat **Fingernails** und **Toenails**, beide gleichzeitig tragbar, das
   Tattoostudio **Piercing Sets**, **Earrings**, **Nose Piercings**, **Lip Piercings**, **Brow Piercings** und **Other Piercings**, jede Tattoo-Zone
   einen Tab **NPCs**. Facial Hair Color und Grillz, im Spiel Listen ohne Tabs, bekommen einen Tab für die Artikel des
   Spiels und einen für die NPC-Styles
@@ -80,7 +80,8 @@ Kacheln sehen aus wie die des Spiels.
 | **Styles des Spiels in Shops, die sie vorher nicht hatten** (Styles der anderen Figur, Styles ohne Shop) | **1.337** |
 | **Neu in den Shops, insgesamt** | **rund 6.500** |
 
-Dazu jeder Magazin-, Kapitel-, Editions- und Pack-Style freigeschaltet, und mit `npc_brows=1` noch 158 NPC-Brauen.
+Dazu jeder Magazin-, Kapitel-, Editions- und Pack-Style freigeschaltet, und die Brauen und Wimpern aller NPCs (371 Brauen,
+37 Wimpern; `npc_brows=0` lässt sie weg).
 Frisuren mit demselben 3D-Modell liegen im Shop auf einer Kachel, die Frisuren-Tabs zeigen also weniger Kacheln als
 Styles.
 
