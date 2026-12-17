@@ -212,7 +212,7 @@ where it crashed. A crash it could not see is named at the next start.
 
 Every line has the same columns: `time | level | area | code | text | key=value`. Levels are `ERROR`, `WARN`,
 `INFO` (always written) and `DEBUG`, `TRACE` (only with `developer=1`). Every warning and error has a fixed code such as
-`CONV-E01`; [logging.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/logging.md) lists them with their meaning and likely cause. The same line many times in a row
+`CONV-E01`; [the log codes](https://github.com/iMex6K/ExtendedShops/blob/main/docs/notes/log-codes.md) list them with their meaning and likely cause. The same line many times in a row
 is written once, followed by `same as above xN`. Logs rotate by themselves: a full file (4 MB for `ExtendedShops.log`, 2 MB for a
 part) goes to `logs\archive\`, the last session's files are kept as `.previous.log` and go to the archive at the next
 start, and archived files are deleted after 14 days or when the archive grows above 64 MB (oldest first). After an

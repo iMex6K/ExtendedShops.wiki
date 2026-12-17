@@ -104,11 +104,11 @@ scripts in `tools/`).
 Everything we learned on the way, with the exact hashes and offsets, is in
 [`docs/modding-notes.md`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/modding-notes.md), including how we did the visible parts:
 
-- [the logo on the item tiles and the message card](https://github.com/iMex6K/ExtendedShops/blob/main/docs/modding-notes.md#pictures-and-message-cards)
-- [own tabs and the Remove Mod Styles tile](https://github.com/iMex6K/ExtendedShops/blob/main/docs/modding-notes.md#own-menu-entries-and-action-tiles)
-- [item names, badges and texts](https://github.com/iMex6K/ExtendedShops/blob/main/docs/modding-notes.md#item-names-badges-and-texts)
-- [loading NPC styles without NPCs](https://github.com/iMex6K/ExtendedShops/blob/main/docs/modding-notes.md#loading-an-npcs-outfit-without-the-npc) and
-  [the character kit files](https://github.com/iMex6K/ExtendedShops/blob/main/docs/modding-notes.md#character-kit-files)
+- [the logo on the item tiles and the message card](https://github.com/iMex6K/ExtendedShops/blob/main/docs/notes/shops.md#pictures-and-message-cards)
+- [own tabs and the Remove Mod Styles tile](https://github.com/iMex6K/ExtendedShops/blob/main/docs/notes/shops.md#own-menu-entries-and-action-tiles)
+- [item names, badges and texts](https://github.com/iMex6K/ExtendedShops/blob/main/docs/notes/shops.md#item-names-badges-and-texts)
+- [loading NPC styles without NPCs](https://github.com/iMex6K/ExtendedShops/blob/main/docs/notes/dressing.md#loading-an-npcs-outfit-without-the-npc) and
+  [the character kit files](https://github.com/iMex6K/ExtendedShops/blob/main/docs/notes/items-and-kits.md#character-kit-files)
 
 **Style and item list:** [`docs/styles`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles) has every style item of the game
 ([`shop_items.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/shop_items.csv): 1,466 items with name, kind and which shops sell them) and every NPC
