@@ -97,7 +97,6 @@ Changes in the ini are read at the next game start.
 | `remove_all_tiles` | 1 | With `remove_entry`: **Remove Mod Tattoos** and **Remove Mod Piercings** get a second tile that takes off every tattoo or piercing, the game's own too (they stay in your inventory) |
 | `remove_nails_entry` | 1 | With `remove_entry` on, the nail salon gets such an entry too (a tab with one tile) |
 | `remove_alert` | 0 | In test: the message after a removal is the game's alert screen with a button instead of a message card |
-| `other_look_mods` | 1 | Steps back when another mod dresses the player (see [Other mods](Other-mods)) |
 | `logo` | 1 | Tiles of NPC styles show `logo.png` |
 | `mod_symbol` | 0 | Lays `symbol.png` over the logo's bottom right corner |
 | `random_beard` | 0 | Random look also gives Jason a random beard with a random colour |
@@ -157,7 +156,6 @@ example to translate them or to give the mod another name. The mod's own menu an
 | `hair_variant` | `Variant` (name of a hairstyle tile's variants: Variant 1, 2, 3 ...) |
 | `remove_beard_tile` | `Clean Shaven` |
 | `alert_button` | `OK` (button of the alert screen with `remove_alert=1`) |
-| `other_mod_message` | `Another mod changes the character's look. Bought NPC styles are not put back on until the game is restarted.` |
 
 </details>
 
