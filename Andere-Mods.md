@@ -21,10 +21,21 @@
     erscheinen nicht.
   - Nach dem Wählen einer Figur oder dem Ändern von Body einmal speichern und diesen Spielstand unter **Spiel laden**
     laden („Fortsetzen“ lädt den Autosave). Erst dann gehen Kleiderschrank und Shops für die neue Figur.
+  - Immer nur eine Figur wählen und etwa eine Sekunde warten, bis der Wechsel fertig ist: mehrere schnell
+    hintereinander können das Spiel in Protagonist Swap abstürzen lassen ([Bekannte Probleme](Bekannte-Probleme)).
 
-  Gekaufte Styles kommen gleich nach dem Wählen einer Figur wieder dran und bleiben beim Speichern und Laden an. Hat
+  Gekaufte Styles, die des Mods und die des Spiels, kommen auf die gewählte Figur und bleiben beim Speichern und Laden
+  an: sie gehören Jason oder Lucia, egal wen du spielst. Die Entfernen-Kacheln beim Friseur geben der gespielten
+  Figur ihre eigene Frisur, ihren Bart und ihr Make-up zurück. Hat
   die Figur ein eigenes Gesicht, fragt ExtendedShops einmal, ob es seine Styles daran anpassen soll (Seite **Faces**
   im Menü des Mods).
+
+  <p align="center">
+    <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/shots/other-mods-raul.jpg" alt="Raul aus Protagonist Swap mit einer NPC-Haarfarbe" width="49%">
+    <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/shots/other-mods-vicki.jpg" alt="Vicki aus Protagonist Swap mit einer NPC-Frisur" width="49%"><br>
+    <sub>Raul und Vicki aus Protagonist Swap mit Styles aus ExtendedShops</sub>
+  </p>
+
 - **Modmee Character Editor**: Unterstützung wird erwartet und hängt vom Entwickler von Modmee ab. Modmee legt
   immer wieder seinen eigenen gespeicherten Look an, deshalb kann ein Style, den du kaufst, während es dich anzieht,
   wieder abgehen. ExtendedShops bietet dafür die [Mod-Schnittstelle](Mod-Schnittstelle); sobald Modmee die gekauften Styles

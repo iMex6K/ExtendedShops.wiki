@@ -20,10 +20,21 @@
   - **Wardrobe: On**. With Off, Protagonist Swap keeps its menu's outfit on and the shops' previews don't show.
   - After picking a character or changing Body, save once and load that save under **Load Game** (Continue loads the
     autosave). Only then do the wardrobe and the shops work for the new character.
+  - Pick one character at a time and wait about a second until the change is done: picking several quickly can crash
+    the game inside Protagonist Swap ([Known issues](Known-issues)).
 
-  Bought styles go back on right after a character is picked and stay on through saving and loading. When the
+  Bought styles, the mod's and the game's, go onto the picked character and stay on through saving and loading: they
+  belong to Jason or Lucia, whoever you play. The barber's remove tiles give the played character their own
+  hairstyle, beard and make-up back. When the
   character has a face of their own, ExtendedShops asks once whether to fit its styles to that face (the **Faces**
   page of the mod's menu).
+
+  <p align="center">
+    <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/shots/other-mods-raul.jpg" alt="Raul from Protagonist Swap with an NPC hair colour" width="49%">
+    <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/shots/other-mods-vicki.jpg" alt="Vicki from Protagonist Swap with an NPC hairstyle" width="49%"><br>
+    <sub>Raul and Vicki from Protagonist Swap with styles bought in ExtendedShops</sub>
+  </p>
+
 - **Modmee Character Editor**: support is expected and depends on Modmee's developer. Modmee keeps putting its own
   saved look back on, so a style bought while it dresses you can come off again. ExtendedShops offers the
   [mod API](Mod-API) for this; once Modmee reads the bought styles from it, they stay on.

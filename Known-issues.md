@@ -8,3 +8,6 @@
 - **Single styles still look wrong.** The converter fits the NPC styles and the other character's styles to Jason
   and Lucia, and nearly all look right now. A few single ones still don't: hair can float or clip, or a grill sits in
   the wrong place.
+- **Protagonist Swap: the game can crash when you pick characters quickly in its F5 menu.** This comes from
+  Protagonist Swap, not from ExtendedShops (the game stops while Protagonist Swap is still loading the last pick). Wait
+  about a second, until the character has changed, before you pick the next one.
