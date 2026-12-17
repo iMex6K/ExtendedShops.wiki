@@ -71,6 +71,7 @@ scripts in `tools/`).
 | `kept_styles_shop_priority.cpp` | In a shop the style you look at comes first: NPCs anywhere that hold its parts get another style for the visit, and their own back after it |
 | `kept_styles_look_loss.cpp` | Writes to the log why bought styles left the character's look and what put them back on (only when something changed) |
 | `kept_styles_self_test.cpp`, `kept_styles_copies_loop.cpp`, `kept_styles_inventory_test.cpp`, `kept_styles_shots.cpp`, `kept_styles_shots_panel.cpp`, `kept_styles_test_dressing.cpp`, `kept_styles_internal.hpp` | Developer self-tests, the loop test of per-character copies ([copies-loop-test.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/copies-loop-test.md)), the inventory test ([inventory-test.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/inventory-test.md)), the screenshot scenes and their panel ([screenshot-scenes.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/screenshot-scenes.md)) and the dressing they share; what the `kept_styles*` units share |
+| `convert_files.cpp` | The converter's files as the game and the converter window both read them: game folder, progress, time left, the list of styles to fit first |
 | `convert.cpp`, `body_fit.cpp` (and its parts `body_fit_slots`, `_probe`, `_load`, `_kit_store`, `_companion`, `_swap`), `body_fit_guard.cpp`, `body_fit_crash.cpp`, `tools/esconvert` (Rust) | Fitting styles to the other body: starts the converter, uses its results |
 | `copies.cpp`, `copies_hooks.cpp` | Per-character copies: a converted style is its own model for the other body, and each body's look wears it |
 | `kit_templates.cpp` | The game's grill templates (NPC Grillz offered by the mod) made wearable kits |
@@ -111,6 +112,9 @@ Everything we learned on the way, with the exact hashes and offsets, is in
 - [item names, badges and texts](https://github.com/iMex6K/ExtendedShops/blob/main/docs/notes/shops.md#item-names-badges-and-texts)
 - [loading NPC styles without NPCs](https://github.com/iMex6K/ExtendedShops/blob/main/docs/notes/dressing.md#loading-an-npcs-outfit-without-the-npc) and
   [the character kit files](https://github.com/iMex6K/ExtendedShops/blob/main/docs/notes/items-and-kits.md#character-kit-files)
+
+**Mod API:** another mod (a look editor, for example) can ask a running ExtendedShops for the name and kind of
+every NPC style and the styles a character bought, through a small C header: [Mod API](Mod-API).
 
 **Style and item list:** [`docs/styles`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles) has every style item of the game
 ([`shop_items.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/shop_items.csv): 1,466 items with name, kind and which shops sell them) and every NPC

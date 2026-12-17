@@ -14,6 +14,7 @@
 - [Help sort styles](Help-sort-styles)
 - [Report a bug](Report-a-bug)
 - [For modders](For-modders)
+- [Mod API](Mod-API)
 - [Credits](Credits)
 
 **[Deutsch](Startseite)**
@@ -28,4 +29,5 @@
 - [Styles sortieren helfen](Styles-sortieren-helfen)
 - [Fehler melden](Fehler-melden)
 - [Für Modder](Für-Modder)
+- [Mod Schnittstelle](Mod-Schnittstelle)
 - [Credits und Lizenz](Credits-und-Lizenz)

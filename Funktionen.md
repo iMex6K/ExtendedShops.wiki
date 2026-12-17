@@ -107,6 +107,14 @@ vollständigen Listen stehen in [`docs/styles`](https://github.com/iMex6K/Extend
 - **NPC-Style-Umwandlung:** viele NPC-Styles sind nur für einen Körper gemacht und würden am anderen schweben oder
   falsch sitzen. Der Mod formt sie aus deinen eigenen Spieldateien auf Jasons und Lucias Kopf um, im Hintergrund mit
   niedriger Priorität, und macht nach einem Neustart dort weiter, wo er aufgehört hat
+- **Anpassen vor dem Spielen:** auf einem langsameren PC dauert das Anpassen lange und kostet das Spiel Bilder. Der
+  Setup bietet nach der Installation "Fit styles now" an; später öffnet `ExtendedShops Converter.exe` in
+  `plugins\ExtendedShops\converter\` (oder ein Doppelklick auf `esconvert.exe` dort) dieselbe Seite. Sie zeigt den
+  Fortschritt und die Restzeit. Du kannst sie jederzeit schließen, und startest du das Spiel während des Anpassens,
+  übernimmt das Spiel an derselben Stelle. Den Spielordner kennt sie vom Mod (er notiert ihn in `game_folder.txt`,
+  wenn das Spiel läuft), aus `[Convert] game_folder=` oder den üblichen Installationsorten; "Game folder" auf der Seite
+  wählt ihn von Hand. Gesichter, die ein anderer Mod Jason oder Lucia gegeben hat, stehen darunter, sobald das Spiel
+  sie einmal gesehen hat, jedes mit einem eigenen Satz zum Anpassen
 - **Du wählst, was umgewandelt wird:** Frisuren, Piercings, Grillz sowie Make-up, Brauen, Nägel und Bärte
 - **Falschen Style melden:** ein Style, der noch falsch aussieht, lässt sich im Shop melden (<kbd>R3</kbd> +
   Steuerkreuz runter oder <kbd>Strg</kbd> + <kbd>Umschalt</kbd> + <kbd>C</kbd>); er wird dann sorgfältiger neu angepasst

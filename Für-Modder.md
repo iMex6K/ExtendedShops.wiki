@@ -33,6 +33,10 @@ auf die Kacheln gebracht, eigene Tabs gebaut, Namen und Badges ersetzt und NPC-S
 ([`shop_items.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/shop_items.csv)), jeden NPC-Style ([`npc_styles.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/npc_styles.csv)) und
 den Vergleich aller NPC-Styles mit denen des Spiels ([`style_check.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/style_check.csv)).
 
+**Mod-API:** Eine andere Mod (etwa ein Look-Editor) kann ein laufendes ExtendedShops nach Name und Art jedes
+NPC-Styles und nach den gekauften Styles einer Figur fragen, über einen kleinen C-Header:
+[Mod-API](Mod-Schnittstelle).
+
 ### Alle Styles im Überblick
 
 [`docs/styles`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles) listet alles, was der Mod anbietet, erzeugt aus den Dateien des Spiels: die Style-Artikel

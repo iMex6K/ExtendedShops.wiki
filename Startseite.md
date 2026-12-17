@@ -16,6 +16,7 @@ Hier steht alles, was nicht ins kurze README passt. Such dir aus, was du brauchs
 | **[Styles sortieren helfen](Styles-sortieren-helfen)** | Styles in die richtigen Tabs sortieren, Kopien finden, Sortierung einschicken |
 | **[Fehler melden](Fehler-melden)** | Was du schicken kannst |
 | **[Für Modder](Für-Modder)** | Wie es funktioniert, Style-Listen, selbst bauen |
+| **[Mod Schnittstelle](Mod-Schnittstelle)** | Für Mod-Autoren: Style-Namen, Arten und gekaufte Styles aus ExtendedShops |
 | **[Credits und Lizenz](Credits-und-Lizenz)** | Credits, Lizenz, Urheberrecht |
 
 [Herunterladen](https://github.com/iMex6K/ExtendedShops/releases) · [Kurzes README](https://github.com/iMex6K/ExtendedShops/blob/main/docs/README.de.md) · [Fehler melden](https://github.com/iMex6K/ExtendedShops/issues/new)
