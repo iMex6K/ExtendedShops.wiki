@@ -7,7 +7,7 @@
 
 ### The mod's menu
 
-Open the pause menu and choose **ExtendedShops** (needs VISE 0.5.0 or newer; the pause menu closes and the game shows
+Open the pause menu and choose **ExtendedShops** (needs VISE 0.7.1 or newer; the pause menu closes and the game shows
 in the middle of the menu), press <kbd>Ctrl</kbd> + <kbd>M</kbd> or hold <kbd>R3</kbd> and press D-pad right anywhere
 in the game, or press <kbd>F4</kbd> (vise-menu) and pick **ExtendedShops** there. The pages are in the bar on the
 left, the rows stand left and right of your character, and the box at the bottom right explains the row under the

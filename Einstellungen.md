@@ -7,7 +7,7 @@
 
 ### Das Menü des Mods
 
-Pause-Menü öffnen und **ExtendedShops** wählen (braucht VISE 0.5.0 oder neuer; das Pause-Menü schließt sich und
+Pause-Menü öffnen und **ExtendedShops** wählen (braucht VISE 0.7.1 oder neuer; das Pause-Menü schließt sich und
 das Spiel ist in der Mitte des Menüs zu sehen), irgendwo im Spiel <kbd>Strg</kbd> + <kbd>M</kbd> drücken oder
 <kbd>R3</kbd> halten und Steuerkreuz rechts drücken, oder <kbd>F4</kbd> (vise-menu) drücken und dort
 **ExtendedShops** wählen. Die Seiten stehen in der Leiste links, die Zeilen links und rechts von deiner Figur, und

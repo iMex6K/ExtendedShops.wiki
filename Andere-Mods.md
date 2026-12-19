@@ -19,4 +19,4 @@
   sie kommen sich auch nicht in die Quere.
 - **Andere Mods, die die Textsuche des Spiels hooken** (und andere Hooks anderer Mods), werden verkettet, nicht
   ersetzt.
-- **vise-menu** ist optional: mit VISE 0.5.0 öffnet sich das Menü des Mods aus dem Pause-Menü.
+- **vise-menu** ist optional: mit VISE 0.7.1 öffnet sich das Menü des Mods aus dem Pause-Menü.

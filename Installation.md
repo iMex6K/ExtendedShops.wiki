@@ -23,7 +23,7 @@
 |---|---|
 | **Game** | GTA VI, Xbox Series build **1.0.2.1**. Only this build: the mod checks every address it touches and switches the affected feature off when the code does not match, so on other builds it does nothing useful |
 | **Runner** | A larp-based runner: LarpCity (tested with CNF / LarpCity v1.2.6) or [Vodka](https://github.com/Viztay/vodka-Copia) (tested with 0.4.14). The setup also finds other larp forks and marks them as untested |
-| **[VISE](https://github.com/letilav0/VISE)** | **0.5.0** or newer recommended: it brings the ExtendedShops row in the game's pause menu. 0.4.0 still loads the mod, the menu then opens through vise-menu only. The setup program can install VISE for you |
+| **[VISE](https://github.com/letilav0/VISE)** | **0.7.1** or newer. An older VISE still loads the mod, but its install check asks you at every start to update. The setup program installs or updates VISE for you |
 | **Optional** | `vise-menu.asi` (comes with VISE): its <kbd>F4</kbd> menu has an entry that opens the mod's menu too |
 | **Disk space** | For the conversion: room for the fitted copies (the menu shows the size per kind before you start) |
 

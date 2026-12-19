@@ -18,4 +18,4 @@
 - **Other look mods** that only add things and never take off one of your NPC styles are not noticed, and they don't
   get in each other's way either.
 - **Other mods that hook the game's text lookup** (and other hooks other mods placed) are chained, not replaced.
-- **vise-menu** is optional: with VISE 0.5.0 the mod's menu opens from the pause menu.
+- **vise-menu** is optional: with VISE 0.7.1 the mod's menu opens from the pause menu.
