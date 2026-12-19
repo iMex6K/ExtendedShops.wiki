@@ -19,8 +19,9 @@ seinem F5-Menü, unter der Figur:
 Gekaufte Styles, die des Mods und die des Spiels, kommen auf die gewählte Figur und bleiben beim Speichern und Laden
 an: sie gehören Jason oder Lucia, egal wen du spielst. Die Entfernen-Kacheln beim Friseur geben der gespielten
 Figur ihre eigene Frisur, ihren Bart und ihr Make-up zurück. Hat
-die Figur ein eigenes Gesicht, fragt ExtendedShops einmal, ob es seine Styles daran anpassen soll (Seite **Faces**
-im Menü des Mods).
+die Figur ein eigenes Gesicht, passt ExtendedShops die getragenen und angesehenen Styles nach Bedarf daran an (mit
+"Fit styles: All in the background" fragt es einmal, ob es alle anpassen soll); die Gesichter stehen auf der Seite
+**Fit NPC styles** im Menü des Mods.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/shots/other-mods-raul.jpg" alt="Raul aus Protagonist Swap mit einer NPC-Haarfarbe" width="49%">

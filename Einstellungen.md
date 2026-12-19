@@ -16,7 +16,7 @@ das Feld unten rechts erklärt die Zeile unter dem Cursor mit ihrem empfohlenen 
 <table>
   <tr>
     <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/pause-menu.jpg" alt="Die ExtendedShops-Zeile im Pause-Menü des Spiels"><br><sub>Die ExtendedShops-Zeile im Pause-Menü des Spiels</sub></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-conversion.jpg?v=3" alt="Die Seite Conversion"><br><sub>Die Seite Conversion</sub></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-conversion.jpg?v=3" alt="Die Seite Fit NPC styles"><br><sub>Die Seite Fit NPC styles</sub></td>
   </tr>
 </table>
 
@@ -25,7 +25,7 @@ das Feld unten rechts erklärt die Zeile unter dem Cursor mit ihrem empfohlenen 
 | **Start** | Die vier Voreinstellungen: Immersive, Complete, Lite, Custom. Rechts: der Zufalls-Look und seine Kombinationen, deine Spielstatistik (Spielzeit gesamt und als Jason und als Lucia, gekaufte Styles, Zufalls-Looks, die Art Shop, in der du am meisten kaufst) |
 | **Settings** | Links: was Friseure, Tattoostudios und Nagelstudios verkaufen (gesperrte Styles, NPC-Styles, Styles der anderen Figur, Preise, jeder Shop alles oder eigenes Sortiment). Rechts: wie viele Meldungen der Mod zeigt und wo (in einem eigenen kleinen Fenster), Tastensymbole, Menü-Töne, Updates (suchen, laden, installieren) |
 | **Controls** | Die Tasten und Controller-Knöpfe des Mods: die Kombinationen, die dieses Menü und den Zufalls-Look öffnen, falschen Style im Shop melden, die Tasten in den Shops und im Panel des Zufalls-Looks |
-| **Conversion** | Links: warum und was, welche Arten an deinen Körper angepasst werden. Rechts: starten, ausschalten, neu konvertieren oder löschen, der Fortschritt, und die Gesichter, die eine andere Mod (z. B. Modmee) Jason oder Lucia gegeben hat, mit einem Start für jedes |
+| **Fit NPC styles** | Links: warum und wie, "Fit styles" (As needed oder All in the background) und welche Arten angepasst werden. Rechts: Fit all now, die eigenen Modelle des Spiels nutzen, alle neu anpassen oder die angepassten Dateien löschen, der Fortschritt, und die Gesichter, die eine andere Mod (z. B. Modmee) Jason oder Lucia gegeben hat, mit einem Start für jedes |
 | **Styles** | Links: alle Styles des Mods oder eine Art abnehmen, ohne Shop. Rechts: NPC-Styles in die richtigen Tabs sortieren, gleich aussehende Styles finden, die Sortierung exportieren (siehe [Styles sortieren helfen](Styles-sortieren-helfen)) |
 | **Help** | **Report a problem on GitHub** (Logs als Zip, öffnet das Fehlerformular), die Anleitung, die Website; Version, Probleme dieser Sitzung, was gerade läuft, ob der Mod so installiert ist, dass er läuft; die neuesten Log-Zeilen, die Log-Dateien, Logs leeren; Mod-Info, Panel mit getragenen Styles, **Open the mod folder**, alles auf die empfohlenen Werte zurücksetzen |
 
@@ -129,9 +129,11 @@ Alles andere steht in `bin\plugins\ExtendedShops\ExtendedShops.ini`, Abschnitt `
 | `npc_outfit_keep_seconds`, `npc_outfits_max` | 90, 60 | Wie lange ein NPC-Outfit geladen bleibt, nachdem seine Styles zuletzt gezeigt wurden, und wie viele höchstens |
 
 Der Abschnitt `[Random]` hält fest, was das Zufalls-Look-Panel setzt (Stil, Schleifenzeit, Lautstärke, Kategorien,
-die Controller-Tasten), und `[Convert] game_folder=` nennt den Spielordner für die Umwandlung. Findet der Mod ihn nicht
-selbst, fragt das Anpassen beim Start in einem Ordnerfenster danach und merkt ihn sich hier; "Pick the game folder"
-auf der Seite Conversion ändert ihn.
+die Controller-Tasten), und `[Convert] game_folder=` nennt den Spielordner für das Anpassen der NPC-Styles. Findet der
+Mod ihn nicht selbst, fragt das Anpassen beim Start in einem Ordnerfenster danach und merkt ihn sich hier; "Pick the
+game folder" auf der Seite Fit NPC styles ändert ihn. `[Convert] fit_mode=` ist `as_needed` (getragene und angesehene
+Styles werden dann angepasst; jedes Update stellt das einmal ein) oder `all` (jeder Style im Hintergrund, nach einem
+Update, das das Anpassen verbessert, noch einmal).
 `[Random] keys_off=` listet die Tasten, die im Tab Controls aus sind (zum Beispiel `panel_hide,tie_hair`); die
 Controller-Kombination des Zufalls-Looks ist mit `pad_toggle=none` aus.
 

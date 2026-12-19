@@ -16,7 +16,7 @@ cursor with its recommended value.
 <table>
   <tr>
     <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/pause-menu.jpg" alt="The ExtendedShops row in the game's pause menu"><br><sub>The ExtendedShops row in the game's pause menu</sub></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-conversion.jpg?v=3" alt="The Conversion page"><br><sub>The Conversion page</sub></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-conversion.jpg?v=3" alt="The page Fit NPC styles"><br><sub>The page Fit NPC styles</sub></td>
   </tr>
 </table>
 
@@ -25,7 +25,7 @@ cursor with its recommended value.
 | **Start** | The four presets: Immersive, Complete, Lite, Custom. Right: the Random look and its combos, your play stats (play time in total and as Jason and as Lucia, styles bought, random looks, the kind of shop you buy most in) |
 | **Settings** | Left: what the barbers, tattoo studios and nail salons sell (locked styles, NPC styles, the other character's styles, prices, every shop or a range per shop). Right: how many messages the mod shows and where (in a small window of the mod's own), button symbols, menu sounds, updates (look for them, download, install) |
 | **Controls** | The keys and controller buttons of the mod: the combos that open this menu and Random look, reporting a wrong style in a shop, the keys in the shops and inside the Random look panel |
-| **Conversion** | Left: why and what, which kinds are fitted to your body. Right: start, switch off, convert again or delete, the progress, and the faces another mod (e.g. Modmee) gave Jason or Lucia with a start for each |
+| **Fit NPC styles** | Left: why and how, "Fit styles" (As needed or All in the background) and which kinds are fitted. Right: Fit all now, use the game's own models, fit all again or delete the fitted files, the progress, and the faces another mod (e.g. Modmee) gave Jason or Lucia with a start for each |
 | **Styles** | Left: take off all styles of the mod, or one kind, without a shop. Right: put NPC styles into the right tabs, find styles that look the same, export your sorting (see [Help sort the styles](Help-sort-styles)) |
 | **Help** | **Report a problem on GitHub** (logs as a zip, opens the bug report form), the guide, the website; version, problems of this session, what runs right now, whether the mod is installed so that it runs; the newest log lines, the log files, clearing them; mod info, worn styles panel, **Open the mod folder**, reset to the recommended settings |
 
@@ -128,9 +128,10 @@ Changes in the ini are read at the next game start.
 | `npc_outfit_keep_seconds`, `npc_outfits_max` | 90, 60 | How long an NPC outfit stays loaded after its styles were last shown, and how many at most |
 
 Section `[Random]` holds what the random look panel sets (style, loop time, sound volume, categories, the controller
-buttons), and `[Convert] game_folder=` names the game folder for the conversion. Should the mod not find it by itself, starting the
-fitting asks you to pick it in a folder window and keeps it here; "Pick the game folder" on the Conversion page
-changes it.
+buttons), and `[Convert] game_folder=` names the game folder for fitting NPC styles. Should the mod not find it by itself, starting the
+fitting asks you to pick it in a folder window and keeps it here; "Pick the game folder" on the page Fit NPC styles
+changes it. `[Convert] fit_mode=` is `as_needed` (styles worn or looked at are fitted then; every update sets it once)
+or `all` (every style in the background, again after an update that improves the fitting).
 `[Random] keys_off=` lists the keys switched off on the Controls tab (for example `panel_hide,tie_hair`); the random
 look's controller combo is off with `pad_toggle=none`.
 
