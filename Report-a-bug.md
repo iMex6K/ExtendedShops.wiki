@@ -13,7 +13,7 @@
   <sub>The About page with Report a problem on GitHub</sub>
 </p>
 
-[Open an issue](https://github.com/iMex6K/ExtendedShops/issues/new?template=bug_report.yml). The quickest way: in the mod's menu, **About** →
+[Open an issue](https://github.com/iMex6K/ExtendedShops/issues/new?template=bug_report.yml). The quickest way: in the mod's menu, **Help** →
 **Report a problem on GitHub** packs `reports\ExtendedShops_report_<time>.zip` in `plugins\ExtendedShops\`: `report.txt` (version,
 runner, settings, worn styles, the end of `vise.log`) and every log of this and the last session (`ExtendedShops.log`,
 `logs\*.log`, `summary.txt`, the `.previous` files, the parts of this session that rotation moved to `logs\archive\`,

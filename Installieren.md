@@ -121,7 +121,7 @@ Shop und geh wieder hinein.
 Setup aus dem GitHub-Release, prüft es gegen die SHA-256, die GitHub dafür angibt, sichert deine Dateien nach
 `plugins\ExtendedShops\update\backup-<Version>\` und installiert es: sofort per Hot Reload, oder wenn du das Spiel
 schließt, falls das Release einen Neustart braucht oder VISEs Plugin-Watch aus ist. Klappt die Installation nicht,
-kommen deine alten Dateien zurück. **About** hat dieselben Knöpfe unter Updates; die Schalter sind `check_updates`,
+kommen deine alten Dateien zurück. **Settings** hat dieselben Knöpfe unter Updates; die Schalter sind `check_updates`,
 `update_check_minutes` und `auto_update` (siehe [Schalter](Einstellungen#schalter)). Ohne deine Wahl wird nichts installiert.
 
 **Versionsnummern** folgen [Semantic Versioning](https://semver.org): ein Release heißt `MAJOR.MINOR.PATCH` (1.1.0);

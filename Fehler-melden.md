@@ -14,7 +14,7 @@
   <sub>Die Seite About mit Report a problem on GitHub</sub>
 </p>
 
-[Issue öffnen](https://github.com/iMex6K/ExtendedShops/issues/new?template=bug_report.yml). Am schnellsten: im Menü des Mods packt **About** →
+[Issue öffnen](https://github.com/iMex6K/ExtendedShops/issues/new?template=bug_report.yml). Am schnellsten: im Menü des Mods packt **Help** →
 **Report a problem on GitHub** `reports\ExtendedShops_report_<Zeit>.zip` in `plugins\ExtendedShops\`: `report.txt` (Version, Runner,
 Einstellungen, getragene Styles, das Ende der `vise.log`) und alle Logs dieser und der letzten Sitzung (`ExtendedShops.log`,
 `logs\*.log`, `summary.txt`, die `.previous`-Dateien, die Teile dieser Sitzung, die die Rotation nach `logs\archive\`

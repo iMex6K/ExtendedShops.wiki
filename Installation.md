@@ -114,7 +114,7 @@ badges. A shop menu that is open during the swap does not redraw by itself; leav
 setup from the GitHub release, checks it against the SHA-256 GitHub lists for it, backs up your files into
 `plugins\ExtendedShops\update\backup-<version>\` and installs it: right away by hot reload, or when you close the
 game if the release needs a restart or VISE's plugin watch is off. If the install fails, your old files are put back.
-**About** has the same buttons under Updates; the switches are `check_updates`, `update_check_minutes` and
+**Settings** has the same buttons under Updates; the switches are `check_updates`, `update_check_minutes` and
 `auto_update` (see [Switches](Settings#switches)). Nothing is installed without your pick.
 
 **Version numbers** follow [Semantic Versioning](https://semver.org): a release is `MAJOR.MINOR.PATCH` (1.1.0); the

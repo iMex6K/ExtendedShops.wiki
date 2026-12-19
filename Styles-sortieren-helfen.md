@@ -14,8 +14,7 @@ wenn du aufhörst.
 ### Starten
 
 1. Das Menü des Mods öffnen (Pause-Menü → **ExtendedShops**, oder vise-menu).
-2. Mit <kbd>LB</kbd> <kbd>RB</kbd> / <kbd>L1</kbd> <kbd>R1</kbd> / <kbd>Q</kbd> <kbd>E</kbd> auf die Seite
-   **Sort & check** gehen.
+2. In der Seitenleiste links auf die Seite **Styles** gehen (Steuerkreuz / Pfeiltasten links, dann runter).
 3. Ein Werkzeug wählen und <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd> drücken. Das Menü schließt sich, die Kamera
    dreht sich zum Gesicht deiner Figur und das Feld des Werkzeugs geht auf. Deine Figur trägt einen Style nach dem
    anderen.
@@ -93,11 +92,11 @@ In **U1** und **U2** ist jede Zeile eine Farbe: jede Farbe, die anders aussieht 
 
 Deine Antworten werden in `data\copy_check.txt` gespeichert. Von einer Gruppe, die du gleich genannt hast,
 zeigen die Shops **ab dem nächsten Spielstart** nur noch den ersten Style, in allen Tabs (ein Style des Spiels bleibt
-immer). Die Seite Sort & check zeigt, wie weit du bist ("12 of 485 groups checked").
+immer). Die Seite Styles zeigt, wie weit du bist ("12 of 485 groups checked").
 
 ### Deine Sortierung einschicken
 
-1. Auf der Seite Sort & check **Export my sorting** drücken. Das schreibt beide Listen in eine Datei,
+1. Auf der Seite Styles **Export my sorting** drücken. Das schreibt beide Listen in eine Datei,
    `plugins\ExtendedShops\reports\exports\ExtendedShops_sorting_<Datum>_<Uhrzeit>.txt`, und öffnet den Ordner mit der Datei
    markiert. In der Datei stehen nur die Schlüssel und Namen der Styles, deine Antworten und die Version des Mods,
    nichts über dich oder deinen PC.

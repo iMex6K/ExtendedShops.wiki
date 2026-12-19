@@ -13,7 +13,7 @@ player. Nothing is bought, and your own look comes back when you stop.
 ### Start
 
 1. Open the mod's menu (pause menu → **ExtendedShops**, or vise-menu).
-2. Go to the page **Sort & check** with <kbd>LB</kbd> <kbd>RB</kbd> / <kbd>L1</kbd> <kbd>R1</kbd> / <kbd>Q</kbd> <kbd>E</kbd>.
+2. Go to the page **Styles** in the page bar on the left (D-pad / arrow keys left, then down).
 3. Pick a tool and press <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd>. The menu closes, the camera turns to your
    character's face and the tool's panel opens. Every style is put on your character in turn.
 
@@ -85,12 +85,12 @@ In **U1** and **U2** each row is one colour: mark every colour that looks differ
 moves the style shown one place up or down, so that similar styles stand side by side.
 
 Your answers are saved in `data\copy_check.txt`. Of a group you called the same, the shops list only the
-first style **from the next game start**, in every tab (a style of the game always stays). The Sort & check page
+first style **from the next game start**, in every tab (a style of the game always stays). The Styles page
 shows how far you got ("12 of 485 groups checked").
 
 ### Send in your sorting
 
-1. On the Sort & check page press **Export my sorting**. It writes both lists into one file,
+1. On the Styles page press **Export my sorting**. It writes both lists into one file,
    `plugins\ExtendedShops\reports\exports\ExtendedShops_sorting_<date>_<time>.txt`, and opens the folder with the file marked.
    The file holds only the styles' keys and names, your answers and the mod's version, nothing about you or your PC.
 2. [Open a new issue on GitHub](https://github.com/iMex6K/ExtendedShops/issues/new) (a free GitHub account is
