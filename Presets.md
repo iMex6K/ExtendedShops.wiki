@@ -16,6 +16,7 @@ install:
 | **Prices** | an NPC style costs what the game's own style it is based on costs | like Immersive | NPC styles are free |
 | **Shop spread** | like in the original game, each shop sells its own fixed part, so it pays to visit other shops | every shop sells everything | every shop sells everything |
 | **Fitted to your body** | converted from your game files, once, in the background | converted | not converted: no extra disk space, but more hairstyles, piercings and grillz float or sit in the wrong place |
+| **Play as** | only characters you have met | every character | every character |
 
 **Custom** walks you through every setting instead. Nothing is final: switch presets or single settings any time in
 the mod's menu (pause menu → **ExtendedShops**) or in `ExtendedShops.ini`. Every switch is listed under

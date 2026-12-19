@@ -16,6 +16,7 @@ Installation ist **Complete** vorgewählt:
 | **Preise** | ein NPC-Style kostet so viel wie der spieleigene Style, auf dem er aufsetzt | wie Immersive | NPC-Styles sind kostenlos |
 | **Verteilung auf die Shops** | wie im Originalspiel verkauft jeder Shop seinen eigenen, festen Teil; es lohnt sich also, andere Shops zu besuchen | jeder Shop verkauft alles | jeder Shop verkauft alles |
 | **Passend für deinen Körper** | einmalig im Hintergrund aus deinen Spieldateien umgewandelt | umgewandelt | nicht umgewandelt: kein zusätzlicher Speicherplatz, dafür schweben mehr Frisuren, Piercings und Grillz oder sitzen falsch |
+| **Spielen als** | nur Figuren, die du getroffen hast | jede Figur | jede Figur |
 
 **Custom** führt dich stattdessen durch jede Einstellung. Nichts davon ist endgültig: Voreinstellung oder einzelne
 Einstellungen änderst du jederzeit im Menü des Mods (Pause-Menü → **ExtendedShops**) oder in der
