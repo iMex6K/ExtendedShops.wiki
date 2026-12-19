@@ -12,6 +12,5 @@ dort liest, bleiben sie an.
 
 Zeigt der Friseur mit einer Modmee-Figur auf Lucia keine Vorschau der Frisuren, trag in Modmees `modmee.ini` die Zeile
 `dress_gate=0` ein: sonst ersetzt Modmee jedes Outfit, das das Spiel der Vorschau-Figur des Shops anzieht. Hat die
-Figur ein eigenes Gesicht, passt ExtendedShops die getragenen und angesehenen Styles nach Bedarf daran an (mit "Fit
-styles: All in the background" fragt es einmal, ob es alle anpassen soll); die Gesichter stehen auf der Seite **Fit
-NPC styles** im Menü des Mods.
+Figur ein eigenes Gesicht, passt ExtendedShops die Styles von selbst daran an: die getragenen und angesehenen (On
+demand) oder alle (All in advance, Seite **Fit NPC styles** im Menü des Mods).

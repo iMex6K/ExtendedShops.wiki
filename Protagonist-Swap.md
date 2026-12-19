@@ -18,9 +18,8 @@ its F5 menu, under the character:
 Bought styles, the mod's and the game's, go onto the picked character and stay on through saving and loading: they
 belong to Jason or Lucia, whoever you play. The barber's remove tiles give the played character their own
 hairstyle, beard and make-up back. When the
-character has a face of their own, ExtendedShops fits the styles worn or looked at to that face as needed (with "Fit
-styles: All in the background" it asks once whether to fit all of them); the faces are listed on the page **Fit NPC
-styles** of the mod's menu.
+character has a face of their own, ExtendedShops fits the styles to that face by itself: the styles worn or looked at
+(On demand), or all of them (All in advance, page **Fit NPC styles** of the mod's menu).
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/shots/other-mods-raul.jpg" alt="Raul from Protagonist Swap with an NPC hair colour" width="49%">

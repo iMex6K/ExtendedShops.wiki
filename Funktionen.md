@@ -103,37 +103,38 @@ vollständigen Listen stehen in [`docs/styles`](https://github.com/iMex6K/Extend
 
 - **Jeder Körper seine eigene Kopie:** ein Style, der an den anderen Körper angepasst wurde, wird ein eigenes Modell.
   Jason, Lucia und NPCs können dieselbe Frisur, denselben Bart, dieselben Brauen oder Wimpern zugleich tragen, und
-  jeder zeigt die Fassung für seinen Körper. Mit "Fit styles: All in the background" passt ein Update mit neuen
+  jeder zeigt die Fassung für seinen Körper. Mit "Styles other than clothes: All in advance" passt ein Update mit neuen
   Kopien sie einmal im Hintergrund nach
 - **NPC-Styles anpassen (Fit NPC styles):** viele NPC-Frisuren, -Bärte, -Piercings und -Grillz sind nur für einen Kopf
   gemacht und würden an der anderen Figur schweben oder falsch sitzen. Der Mod formt sie aus deinen eigenen
   Spieldateien auf Jasons und Lucias Kopf um. Kleidung gehört nicht dazu: spielst du als andere Figur, wird deine
   Kleidung von selbst an deren Körper angepasst
-- **Nach Bedarf (As needed, Standard):** der Style, den deine Figur trägt, und der Style, den du dir im Shop ansiehst,
+- **Zwei Einstellungen:** Mod-Menü > Fit NPC styles hat einen Schalter **Fit NPC styles** (an oder aus) und eine
+  Auswahl, **Styles other than clothes**: On demand oder All in advance. Um alles andere (welche Arten, Gesichter
+  anderer Mods, das eigene Modell des Spiels für deinen Körper, den Spielordner) kümmert sich der Mod selbst. **Fit all
+  again** (bei All in advance) und **Delete fitted files** sind die einzigen Knöpfe
+- **On demand (empfohlen, Standard):** der Style, den deine Figur trägt, und der Style, den du dir im Shop ansiehst,
   werden dann angepasst, in wenigen Sekunden. Die Kachel im Shop sagt "Being fitted to Jason" (oder Lucia) und zeigt
-  den angepassten Style von selbst, sobald er fertig ist. Jedes Update stellt das einmal ein; Mod-Menü > Fit NPC
-  styles > "Fit styles" schaltet es um
-- **Alle im Hintergrund (All in the background):** jeder gewählte Style wird einmal angepasst, im Hintergrund mit
-  niedriger Priorität; nach einem Neustart geht es dort weiter, wo es aufgehört hat, und nach einem Update, das das
-  Anpassen verbessert, läuft es noch einmal. "Fit all now" auf der Seite startet es. Solange du in einem Shop bist,
-  wartet das Anpassen, damit der Shop flüssig läuft; danach geht es weiter
-- **Gesichter anderer Mods:** gibt ein anderer Mod Jason oder Lucia ein anderes Gesicht, werden die getragenen und
-  angesehenen Styles ebenfalls nach Bedarf an dieses Gesicht angepasst. Die Seite listet jedes Gesicht; ein Druck
-  darauf passt alle Styles daran an
+  den angepassten Style von selbst, sobald er fertig ist
+- **All in advance:** jeder Style wird einmal angepasst, im Hintergrund mit niedriger Priorität; nach einem Neustart
+  geht es dort weiter, wo es aufgehört hat, und nach einem Update, das das Anpassen verbessert, läuft es noch einmal.
+  Solange du in einem Shop bist, wartet das Anpassen, damit der Shop flüssig läuft; danach geht es weiter
+- **Gesichter anderer Mods:** gibt ein anderer Mod Jason oder Lucia ein anderes Gesicht, werden die Styles von selbst
+  auch an dieses Gesicht angepasst: bei On demand die getragenen und angesehenen, bei All in advance alle
 - **Anpassen vor dem Spielen:** auf einem langsameren PC dauert das Anpassen aller Styles lange und kostet das Spiel
-  Bilder. Der Setup bietet auf seiner letzten Seite "Fit all NPC styles now" an (freiwillig); später öffnet `ExtendedShops Converter.exe` in
+  Bilder. Die letzte Seite des Setups hat "Fit NPC styles" mit denselben zwei Einstellungen; bei All in advance kann sie dort
+  alle Styles anpassen (freiwillig). Später öffnet `ExtendedShops Converter.exe` in
   `plugins\ExtendedShops\converter\` (oder ein Doppelklick auf `esconvert.exe` dort) dieselbe Seite. Sie zeigt den
   Fortschritt und die Restzeit. Du kannst sie jederzeit schließen, und startest du das Spiel während des Anpassens,
   übernimmt das Spiel an derselben Stelle. Den Spielordner kennt sie vom Mod (er notiert ihn in `game_folder.txt`,
   wenn das Spiel läuft), aus `[Convert] game_folder=` oder den üblichen Installationsorten; "Game folder" auf der Seite
   wählt ihn von Hand. Gesichter, die ein anderer Mod Jason oder Lucia gegeben hat, stehen darunter, sobald das Spiel
-  sie einmal gesehen hat, jedes mit einem eigenen Satz zum Anpassen
-- **Du wählst, was angepasst wird:** Frisuren, Piercings, Grillz sowie Make-up, Brauen, Nägel und Bärte
+  sie einmal gesehen hat, und werden mit angepasst
 - **Falschen Style melden:** ein Style, der noch falsch aussieht, lässt sich im Shop melden (<kbd>R3</kbd> +
   Steuerkreuz runter oder <kbd>Strg</kbd> + <kbd>Umschalt</kbd> + <kbd>C</kbd>); er wird dann sorgfältiger neu angepasst
 - **Nach einem Absturz:** stürzt das Spiel ab, während es einen umgewandelten Style lädt, schaltet der nächste Start
   die umgewandelten Styles für diese Mod-Version ab und sagt das im kleinen Fenster. Wieder einschalten im
-  Mod-Fenster unter Fit NPC styles, "Use the game's own model for this body first"; die nächste Mod-Version schaltet sie
+  Mod-Fenster unter Fit NPC styles, "Use fitted styles again" (nur dann zu sehen); die nächste Mod-Version schaltet sie
   auch wieder ein. Ein Absturz an anderer Stelle lässt sie an, und das Fenster sagt, wo er passiert ist
 
 ### Zufalls-Look

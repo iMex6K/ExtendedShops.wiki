@@ -11,6 +11,5 @@ saved look back on, so a style bought while it dresses you can come off again. E
 
 When the barber shows no hairstyle previews with a Modmee character on Lucia, add the line `dress_gate=0` to
 Modmee's `modmee.ini`: otherwise Modmee replaces every outfit the game puts on the shop's preview copy. When the
-character has a face of its own, ExtendedShops fits the styles worn or looked at to that face as needed (with "Fit
-styles: All in the background" it asks once whether to fit all of them); the faces are listed on the page **Fit NPC
-styles** of the mod's menu.
+character has a face of its own, ExtendedShops fits the styles to that face by itself: the styles worn or looked at
+(On demand), or all of them (All in advance, page **Fit NPC styles** of the mod's menu).
