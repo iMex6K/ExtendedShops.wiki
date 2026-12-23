@@ -3,15 +3,23 @@
 
 <a name="known-issues"></a>
 
-<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-known-issues.jpg" alt="Known issues" width="100%">
+<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-known-issues.jpg?v=5" alt="Known issues" width="100%">
 
-- **Single styles still look wrong.** The converter fits the NPC styles and the other character's styles to Jason
-  and Lucia, and nearly all look right now. A few single ones still don't: hair can float or clip, or a grill sits in
-  the wrong place.
-- **Protagonist Swap: the game can crash when you pick characters quickly in its F5 menu.** This comes from
-  Protagonist Swap, not from ExtendedShops (the game stops while Protagonist Swap is still loading the last pick). Wait
-  about a second, until the character has changed, before you pick the next one.
-- **Protagonist Swap is unfinished: not every character works everywhere, for example in the tattoo studio.** With
-  some of Jason's characters (e.g. Raul) the studio's previews show the character's plain look, without bought styles
-  or grillz, and switching tiles looks odd. Protagonist Swap puts its own look over the studio's previews there; this
-  has nothing to do with ExtendedShops.
+- **Some styles do not fit correctly.** Hair can float or clip into the head, and grillz can be in the wrong place.
+  Please [report](Report-a-bug) styles that do not fit.
+- **Some NPC clothing is displayed incorrectly.** A piece can hide part of the body or be invisible. Not all of the
+  27,800 pieces have been checked in the game. To take a piece off, use a changing room or the wardrobe. Please
+  [report](Report-a-bug) such pieces and collect several of them, with their names, in one report.
+- **"Remove all styles of the mod" can leave NPC clothing on.** The mod replaces NPC clothing with clothes of the game
+  that you own. If you own no matching piece, the NPC piece stays on. Before you uninstall the mod, put on a piece of
+  the game instead and save.
+- **Some NPC grillz need two presses to take off.** This happens after a load if you took the grillz off and put them
+  on again before. The first press only marks them as worn, the second one takes them off.
+- **Some of Jason's tattoos appear late after a load.** They come back on their own after a few seconds. They are
+  not lost.
+- **Bought NPC clothing appears late.** After a load or a character switch it takes a few seconds until your character
+  wears it again.
+- **Shoes cover the toenails in the nail salon.** Your character keeps the shoes on there, so the shoes can hide the
+  toenails you are looking at.
+- **Some of the game's own make-up shows no eyebrows.** Your character has no eyebrows while wearing it.
+- **The converter window does not scroll.** This happens when you start `ExtendedShops Converter.exe` yourself.

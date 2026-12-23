@@ -3,26 +3,26 @@
 
 <a name="help-sorting"></a>
 
-<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-sorting.jpg" alt="Help sort the styles" width="100%">
+<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-sorting.jpg?v=5" alt="Help sort the styles" width="100%">
 
-The mod files thousands of NPC styles into the shop tabs by itself, from the game's data. Some land in the wrong tab
-(a medium hairstyle among the short ones, an earring among the nose piercings), and some look exactly like another
-style. You can fix both in game in a few minutes, and when you send in your sorting, it becomes the default for every
-player. Nothing is bought, and your own look comes back when you stop.
+The mod sorts more than 5,000 NPC styles into the shop tabs, based on the game's data. Some of them are in the wrong
+tab, for example a medium hairstyle in the Short tab, and some look exactly like another style. You can correct both
+in the game. If you send in your sorting, it can become the default for all players. Nothing is bought while you sort,
+and your own look is restored when you stop.
 
 ### Start
 
 1. Open the mod's menu (pause menu → **ExtendedShops**, or vise-menu).
 2. Go to the page **Styles** in the page bar on the left (D-pad / arrow keys left, then down).
 3. Pick a tool and press <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd>. The menu closes, the camera turns to your
-   character's face and the tool's panel opens. Every style is put on your character in turn.
+   character's face and the tool's panel opens. Your character then wears one style after the other.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-sort-check.jpg" alt="The Sort & check page of the mod's menu" width="100%"><br>
-  <sub>The Sort & check page of the mod's menu</sub>
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-styles.jpg?v=2" alt="The page Styles of the mod's menu, with the two tools on the right" width="100%"><br>
+  <sub>The page Styles of the mod's menu, with the two tools on the right</sub>
 </p>
 
-The panel always lists its buttons at the bottom, for the controller or keyboard you use.
+The bottom of the panel shows the buttons for the controller or keyboard you use.
 
 ### Sort styles into the right tabs
 
@@ -32,18 +32,22 @@ The panel is called **Sort styles**. It shows one tab of one list at a time: the
 
 1. Look at the style. Turn the camera with <kbd>X</kbd> / <kbd>□</kbd> / <kbd>Del</kbd> (front, left, back, right),
    for example to see a ponytail or a bun.
-2. Is it in the right tab? Press <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd>: the next style goes on.
-3. Wrong tab? Pick the right one with up / down, then <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd>. The line under
-   the list says in plain words what belongs in the tab you picked. The style is moved and the next one goes on.
+2. If the tab is correct, press <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd>. The next style is shown.
+3. If the tab is wrong, choose the correct one with up / down and press <kbd>A</kbd> / <kbd>✕</kbd> /
+   <kbd>Enter</kbd>. The line under the list describes which styles belong in the chosen tab. The style is moved and
+   the next one is shown.
 4. When a tab is done, open the next one with <kbd>LB</kbd> <kbd>RB</kbd> / <kbd>L1</kbd> <kbd>R1</kbd> /
-   <kbd>PgUp</kbd> <kbd>PgDn</kbd>. After the last tab of a list comes the next list.
-5. Stop with <kbd>B</kbd> / <kbd>○</kbd> / <kbd>Esc</kbd>. Next time it opens on the tab you left.
+   <kbd>PgUp</kbd> <kbd>PgDn</kbd>. After the last tab of a list, the next list opens.
+5. Stop with <kbd>B</kbd> / <kbd>○</kbd> / <kbd>Esc</kbd>. The next time, the tool opens the same tab again.
 
-<!-- Picture: the Sort styles panel with a hairstyle on the character (docs/screenshots/sort-styles.jpg) -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/sort-styles.jpg?v=3" alt="The Sort styles panel with a hairstyle on the character" width="100%"><br>
+  <sub>The Sort styles panel with a hairstyle on the character</sub>
+</p>
 
 Other buttons: left / right shows another style without moving anything; <kbd>Y</kbd> / <kbd>△</kbd> /
-<kbd>Space</kbd> plays through the tab by itself (again to pause). Moving a style back to the tab marked `mod's own`
-undoes your change.
+<kbd>Space</kbd> shows all styles of the tab one after the other (press again to pause). Moving a style back to the
+tab marked `mod's own` undoes your change.
 
 | List | Tabs and what belongs in them |
 |---|---|
@@ -55,48 +59,51 @@ undoes your change.
 
 How to decide:
 - Sort by what you see on your character, not by the style's name.
-- A style that fits two tabs goes where a player would look for it first: long braids under **Braids**, a long
-  ponytail under **Ponytails**.
-- Not sure? Press <kbd>A</kbd> on the tab it is in and go on. A wrong move does more harm than none.
+- If a style fits two tabs, choose the tab in which a player would look for it first: long braids under **Braids**, a
+  long ponytail under **Ponytails**.
+- If you are not sure, leave the style in its tab and press <kbd>A</kbd>.
 
-Your moves are saved at once in `data\category_fixes.txt`. The shops show them **after a game restart**.
+Your changes are saved immediately in `data\category_fixes.txt`. The shops show them **after a game restart**.
 
 ### Find styles that look the same
 
-The panel is called **Find copies**. Some NPC styles have the same game data as another style; most look the same,
-a few do not (the look can come from somewhere else). Styles whose data proves the same look (336 hair and beard
-colours and hairstyles) are already out of the mod; the groups here are the ones only your eyes can decide. The tool shows them group by group: **D** groups (styles with
-the same data), **H** groups (a hairstyle of the game and the NPC hairstyles made from the same 3D model) and **U1**
-/ **U2** (moustache and beard colours that no shop sells).
+The panel is called **Find copies**. Some NPC styles have the same game data as another style. Most of them look the
+same, a few do not. 447 hair and beard colours, hairstyles, piercings and nails that are proven copies have already
+been removed from the mod. The remaining groups can only be checked by looking at them. The tool shows one group at a
+time: **D** groups (styles with the same data), **H** groups (a hairstyle of the game and the NPC hairstyles made from
+the same 3D model) and **U1** / **U2** (moustache and beard colours that no shop sells).
 
-1. Switch through the styles of the group with left / right. <kbd>Y</kbd> / <kbd>△</kbd> / <kbd>Space</kbd> plays the
-   group round and round.
-2. All the same? Press <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd> (**Yes, the same**).
-   Any difference, even only the colour or a detail at the back? Press <kbd>X</kbd> / <kbd>□</kbd> / <kbd>Del</kbd>
+1. Switch through the styles of the group with left / right. <kbd>Y</kbd> / <kbd>△</kbd> / <kbd>Space</kbd> shows the
+   styles of the group in a loop.
+2. If all styles look the same, press <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd> (**Yes, the same**). If there is
+   any difference, including the colour or a detail at the back, press <kbd>X</kbd> / <kbd>□</kbd> / <kbd>Del</kbd>
    (**No, they differ**).
 3. Up / down goes to the next or previous group.
-4. Stop with <kbd>B</kbd> / <kbd>○</kbd> / <kbd>Esc</kbd>. Next time it goes on where you stopped.
+4. Stop with <kbd>B</kbd> / <kbd>○</kbd> / <kbd>Esc</kbd>. The next time, the tool continues with the same group.
 
-<!-- Picture: the Find copies panel with a group of hairstyles (docs/screenshots/find-copies.jpg) -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/find-copies.jpg?v=3" alt="The Find copies panel with a group of hairstyles" width="100%"><br>
+  <sub>The Find copies panel with a group of hairstyles</sub>
+</p>
 
 In **U1** and **U2** each row is one colour: mark every colour that looks different from the rest with <kbd>X</kbd> /
 <kbd>□</kbd> / <kbd>Del</kbd> (**Outlier**, again to undo), then press <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd>
 (**All others same**). <kbd>LB</kbd> <kbd>RB</kbd> / <kbd>L1</kbd> <kbd>R1</kbd> / <kbd>PgUp</kbd> <kbd>PgDn</kbd>
-moves the style shown one place up or down, so that similar styles stand side by side.
+moves the style shown one place up or down, so that similar styles are next to each other.
 
-Your answers are saved in `data\copy_check.txt`. Of a group you called the same, the shops list only the
-first style **from the next game start**, in every tab (a style of the game always stays). The Styles page
-shows how far you got ("12 of 485 groups checked").
+Your answers are saved in `data\copy_check.txt`. If you marked a group as the same, the shops only list its first
+style **from the next game start**. Styles of the game are never removed. The Styles page shows your progress ("12 of
+485 groups checked").
 
 ### Send in your sorting
 
 1. On the Styles page press **Export my sorting**. It writes both lists into one file,
    `plugins\ExtendedShops\reports\exports\ExtendedShops_sorting_<date>_<time>.txt`, and opens the folder with the file marked.
    The file holds only the styles' keys and names, your answers and the mod's version, nothing about you or your PC.
-2. [Open a new issue on GitHub](https://github.com/iMex6K/ExtendedShops/issues/new) (a free GitHub account is
-   needed), title it *Sorting export*, drag the file into the text box and submit. Add a line if a style caught your
-   eye (one that looks broken goes into a [bug report](Report-a-bug) instead).
-3. With the next update, your sorting is in the mod for everyone. A style you moved yourself keeps your choice, also
-   after updates.
+2. [Open a new issue on GitHub](https://github.com/iMex6K/ExtendedShops/issues/new) (a free GitHub account is needed),
+   title it *Sorting export*, drag the file into the text box and submit. If a style looks broken, report it in a [bug
+   report](Report-a-bug) instead.
+3. After it has been checked, your sorting is added to the mod with an update. Styles you moved yourself stay in the
+   tab you chose, also after updates.
 
-The mod sends nothing by itself. All buttons and details of both tools: [copy-check.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/copy-check.md).
+The mod does not send the file itself. For all buttons and details of both tools, see [copy-check.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/copy-check.md).

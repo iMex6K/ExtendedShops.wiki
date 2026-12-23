@@ -3,15 +3,26 @@
 
 <a name="bekannte-probleme"></a>
 
-<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-known-issues.de.jpg" alt="Bekannte Probleme" width="100%">
+<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-known-issues.de.jpg?v=5" alt="Bekannte Probleme" width="100%">
 
-- **Einzelne Styles sehen noch falsch aus.** Der Konverter passt die NPC-Styles und die Styles der anderen Figur an
-  Jason und Lucia an, und fast alle sitzen inzwischen. Ein paar einzelne noch nicht: Haare können schweben oder
-  durchragen, oder ein Grill sitzt an der falschen Stelle.
-- **Protagonist Swap: das Spiel kann abstürzen, wenn du in seinem F5-Menü schnell hintereinander Figuren wählst.**
-  Das kommt von Protagonist Swap, nicht von ExtendedShops (das Spiel hält an, während Protagonist Swap die letzte Wahl
-  noch lädt). Warte etwa eine Sekunde, bis die Figur gewechselt hat, bevor du die nächste wählst.
-- **Protagonist Swap ist leider unvollständig: nicht alle Figuren funktionieren überall, zum Beispiel im
-  Tattoostudio.** Bei manchen von Jasons Figuren (z. B. Raul) zeigen die Vorschauen im Studio den Grundlook der Figur,
-  ohne gekaufte Styles und Grillz, und ein Kachelwechsel sieht seltsam aus. Protagonist Swap legt dort seinen eigenen
-  Look über die Vorschauen des Studios; das hat nichts mit ExtendedShops zu tun.
+- **Einige Styles passen nicht richtig.** Haare können schweben oder in den Kopf ragen, und Grillz können an der
+  falschen Stelle sitzen. Bitte [melde](Fehler-melden) Styles, die nicht passen.
+- **Einige NPC-Kleidung wird falsch dargestellt.** Ein Teil kann eine Stelle des Körpers verdecken oder unsichtbar
+  sein. Nicht alle der 27.800 Teile wurden im Spiel geprüft. In einer Umkleide oder am Kleiderschrank kannst du ein
+  Teil ausziehen. Bitte [melde](Fehler-melden) solche Teile und sammle mehrere davon, mit Namen, in einem Bericht.
+- **Nach "Remove all styles of the mod" kann NPC-Kleidung anbleiben.** Der Mod ersetzt NPC-Kleidung durch Kleidung des
+  Spiels, die du besitzt. Besitzt du kein passendes Teil, bleibt das NPC-Teil an. Ziehe stattdessen ein Teil des
+  Spiels an und speichere, bevor du den Mod deinstallierst.
+- **Manche NPC-Grillz lassen sich erst mit dem zweiten Druck abnehmen.** Das passiert nach dem Laden, wenn du das
+  Grillz vorher abgenommen und wieder angelegt hast. Der erste Druck markiert es nur als getragen, der zweite nimmt es
+  ab.
+- **Manche Tattoos von Jason erscheinen nach dem Laden verspätet.** Sie kommen nach einigen Sekunden von selbst
+  zurück. Sie gehen nicht verloren.
+- **Gekaufte NPC-Kleidung erscheint verspätet.** Nach dem Laden oder einem Charakterwechsel dauert es ein paar Sekunden,
+  bis deine Figur sie wieder trägt.
+- **Schuhe verdecken die Fußnägel im Nagelstudio.** Deine Figur behält dort die Schuhe an. Sie können deshalb die
+  Fußnägel verdecken, die du dir gerade ansiehst.
+- **Manche Make-ups des Spiels zeigen keine Augenbrauen.** Deine Figur hat keine Augenbrauen, solange sie eines davon
+  trägt.
+- **Das Fenster des Konverters lässt sich nicht scrollen.** Das passiert, wenn du `ExtendedShops Converter.exe` selbst
+  startest.

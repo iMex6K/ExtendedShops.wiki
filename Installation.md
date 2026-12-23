@@ -3,7 +3,7 @@
 
 <a name="installation"></a>
 
-<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-installation.jpg" alt="Installation" width="100%">
+<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-installation.jpg?v=5" alt="Installation" width="100%">
 
 <p align="center">
   <a href="https://github.com/iMex6K/ExtendedShops/releases/latest"><img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/download.png" alt="Download" width="310"></a>
@@ -11,60 +11,61 @@
 
 > [!IMPORTANT]
 > **Download:** [**latest release**](https://github.com/iMex6K/ExtendedShops/releases/latest). Take `ExtendedShops-Setup-<version>.exe` (recommended, installs
-> everything for you). The `ExtendedShops-<version>.zip` is only for installing by hand.
+> everything for you). The `ExtendedShops-<version>.zip` is for installing by hand; the
+> setup is in it as well.
 
 > [!WARNING]
-> **Back up your saves first.** The mod should not harm them, but you never know. The setup does it for you before
-> it installs, see [Install](#install). With the zip, copy your save games somewhere safe yourself.
+> **Back up your saves first.** The setup copies your saves before it installs the mod, see [Install](#install). If
+> you install the zip by hand, copy your saves to another folder first.
 
 ### Requirements
 
 | | |
 |---|---|
-| **Game** | GTA VI, Xbox Series build **1.0.2.1**. Only this build: the mod checks every address it touches and switches the affected feature off when the code does not match, so on other builds it does nothing useful |
+| **Game** | GTA VI, Xbox Series build **1.0.2.1**. On other builds the mod does not work: it compares the game's code before every change and leaves it unchanged if it does not match. Single player only |
 | **Runner** | A larp-based runner: LarpCity (tested with CNF / LarpCity v1.2.6) or [Vodka](https://github.com/Viztay/vodka-Copia) (tested with 0.4.14). The setup also finds other larp forks and marks them as untested |
-| **[VISE](https://github.com/letilav0/VISE)** | **0.7.1** or newer. An older VISE still loads the mod, but its install check asks you at every start to update. The setup program installs or updates VISE for you |
-| **Optional** | `vise-menu.asi` (comes with VISE): its <kbd>F4</kbd> menu has an entry that opens the mod's menu too |
-| **Disk space** | For fitting NPC styles: room for the fitted copies (the menu shows the size per kind before you start) |
+| **[VISE](https://github.com/letilav0/VISE)** | **0.9.7** or newer. With an older VISE the mod still loads and asks you to update VISE at every game start. The setup program installs or updates VISE for you |
+| **Optional** | `vise-menu.asi` (comes with VISE): its <kbd>F4</kbd> menu has an entry that opens the mod's menu |
+| **Disk space** | Fitted copies of NPC styles are saved to disk. With **On demand** (default) these are only the styles you wear or look at. **All in advance** saves every style and needs much more space |
 
 ### Install
 
-> [!TIP]
-> **Easiest way:** run `ExtendedShops-Setup-<version>.exe` from the [latest release](https://github.com/iMex6K/ExtendedShops/releases/latest). It finds your runner folders by
-> itself (or lets you pick one), shows an overview first (every other mod in the folder and whether it works with
-> ExtendedShops, the game still running, missing rights or space, a newer VISE), backs up your saves, installs VISE if
-> you want, copies the files, adds an uninstaller and then checks the folder (VISE, the mod's files, other mods known
-> to get in the way). See
-> [tools/installer](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer/README.md). The steps below are the same thing by hand.
->
-> Saves go to
-> `%LOCALAPPDATA%\ExtendedShops\Save backups` (the newest three per save folder stay; **Save backups** on the last page
-> opens the folder). If the setup finds no saves, it asks for their folder when you press Install: type or paste it,
-> or pick it with **Browse** (the `data` folder, the number folder in it or `saves` itself), or install without a
-> backup. **Set save folder** on a runner's row does the same at any time, and **Change save folder** shows the folder
-> the setup found and lets you pick another; the setup remembers the folder for the next install. Runner missing? **Runner settings (runners.ini)** on the Runner folders page opens your own runner list in Notepad: add a
-> runner or a folder to search, save, then **Search again**. [How runners.ini reads](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer/README.md#finding-runners-runnersini)
+1. Download `ExtendedShops-Setup-<version>.exe` from the [latest release](https://github.com/iMex6K/ExtendedShops/releases/latest) and start it.
+2. Pick your runner. The setup searches the usual folders. To add another folder, press **Add folder**. On Vodka, pick
+   the folder with `vodka.exe`.
+3. Check the overview. It lists the other mods in the folder, whether they work with ExtendedShops, and anything that
+   prevents the installation: the game is still running, write access is missing, there is too little disk space or
+   VISE is too old.
+4. Press **Install**. The setup backs up your saves, installs or updates VISE if you want, copies the files and adds an
+   uninstaller. At the end it checks the folder.
 
-> [!NOTE]
-> **Virus scanner warnings on the setup program.** A few scanners flag `ExtendedShops-Setup-<version>.exe` and the
-> uninstaller. When we last checked, these were Microsoft Defender (a machine-learning hit, the name ends in `!ml`),
-> SecureAge and Skyhigh. All of them were heuristic hits: the scanner judges how the program behaves, it has not
-> recognised a known piece of malware. The setup does things such scanners are wary of: it carries other programs
-> inside it, writes them into your runner folder, can download VISE from GitHub, and the uninstaller deletes itself
-> when it is done. It is also not code-signed, so Windows SmartScreen may ask before it starts.
->
-> You don't have to take our word for it. The source is in this repository
-> ([tools/installer](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer)), the release files are built from it by
-> [GitHub Actions](https://github.com/iMex6K/ExtendedShops/blob/main/.github/workflows/release.yml), the release page shows each file's SHA-256 to compare your
-> download against, and the release notes link the VirusTotal results. If you would rather not run the setup, take the
-> zip and install by hand with the steps below: you get the same files.
+<details>
+<summary><b>Where the save backups go, and what to do when no saves are found</b></summary>
+
+- The backups are in `%LOCALAPPDATA%\ExtendedShops\Save backups`; the newest three per save folder stay. **Save
+  backups** on the setup's last page opens the folder.
+- If the setup finds no saves, it asks for their folder when you press Install. Type it, paste it or pick it with
+  **Browse** (the `data` folder, the number folder in it or `saves` itself). You can also install without a backup.
+- **Set save folder** or **Change save folder** in a runner's row does the same at any time. The setup remembers the
+  folder.
+
+</details>
+
+<details>
+<summary><b>Your runner isn't in the list</b></summary>
+
+Use **Add folder** for a single folder. To have the setup find it every time, open **Runner settings (runners.ini)** on
+the Runner folders page, add the runner or a folder to search, save, and press **Search again**.
+[How runners.ini works](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer/README.md#finding-runners-runnersini)
+
+</details>
 
 <details>
 <summary><b>Install by hand</b></summary>
 
 1. Download the latest [release](https://github.com/iMex6K/ExtendedShops/releases/latest) (or build it yourself,
    see [Building](For-modders#building)).
-2. Copy the contents of the `bin` folder into your emulator's `bin` folder, the folder with `vise.ini` (on Vodka the
+2. Copy the contents of the `bin` folder into your runner's `bin` folder, the folder with `vise.ini` (on Vodka the
    folder with `vodka.exe`, where VISE goes too):
 
    ```
@@ -82,55 +83,80 @@
 
 </details>
 
-**First start:** the mod's setup opens and asks how you want to play (see [Your choice](Presets)),
-`bin\plugins\ExtendedShops\ExtendedShops.log` starts with the version number, and the mod writes a commented
-`ExtendedShops.ini` into the same folder. If neither the setup nor the log appears, check `bin\vise.log`: it lists the
-plugins VISE loaded, so you can see whether `ExtendedShops.asi` was among them.
-
-Then visit a barber, hair salon, nail salon or tattoo studio. NPC styles are loaded as the shop shows them, so a new tab
-can take a few seconds to fill; if a list looks short, leave the menu and open it again.
+**First start:** the mod asks how you want to play (see [Your choice](Presets)) and writes its settings into
+`bin\plugins\ExtendedShops\ExtendedShops.ini`. Then visit a barber, hair salon, nail salon, tattoo studio or clothing
+store. NPC styles load when the shop shows them, so a new tab can take a few seconds to fill.
 
 > [!TIP]
-> Something not working? `ExtendedShops.log` says what the mod did and why. See [Found a bug?](Report-a-bug) for what
-> to send.
+> If the mod does not appear in the game, see [Troubleshooting](Troubleshooting).
+
+> [!NOTE]
+> **Virus scanner warnings.** A few scanners flag `ExtendedShops-Setup-<version>.exe` and the uninstaller. At our last
+> check these were Microsoft Defender (a machine-learning hit, the name ends in `!ml`), SecureAge and Skyhigh. All of
+> them were heuristic: the scanner judges how a program behaves and has not recognised known malware. The setup
+> carries other programs inside it, writes them into your runner folder and can download VISE from GitHub, and the
+> uninstaller deletes itself at the end. It also isn't code-signed, so Windows SmartScreen may ask before it starts.
+>
+> You can check it yourself: the [source](https://github.com/iMex6K/ExtendedShops/blob/main/tools/installer) is here, [GitHub
+> Actions](https://github.com/iMex6K/ExtendedShops/blob/main/.github/workflows/release.yml) builds the release files from it, the release page shows each file's
+> SHA-256, and the release notes link the VirusTotal results. If you do not want to run the setup, install the mod by
+> hand from the zip. It contains the same files.
 
 ### Updating
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/update-popup.jpg" alt="The mod's update window at game start" width="100%"><br>
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/update-popup.jpg?v=2" alt="The mod's update window at game start" width="100%"><br>
   <sub>The mod's update window at game start</sub>
 </p>
 
-Run the setup program; it keeps your settings and asks before it would install an older version over a newer
-one. At its start the setup asks GitHub for a newer setup and offers to update itself first (**Update** / **Cancel**;
-the download is checked against GitHub's SHA-256 and size). By hand: close the game and copy the release's `bin` folder over the old files. With `enable_plugin_watch = true`
-in `vise.ini` you can also replace `ExtendedShops.asi` while the game runs; VISE swaps the new version in. The
-new copy takes over the shop visit of the old one: make-up you just bought keeps its
-tick and **Remove Makeup**, unbought previews still come off, and the other character's styles keep their names and
-badges. A shop menu that is open during the swap does not redraw by itself; leave the shop and enter it again.
+**In the game:** when a newer release is available, the mod shows this window at game start.
 
-**Updates in game:** when a newer release is out, a window of the mod asks at game start:
-**Start update**, **Later** (asks again at the next start) or **Open changelog** (full screen as on GitHub; X / square or Tab opens the release page). **Start update** downloads the
-setup from the GitHub release, checks it against the SHA-256 GitHub lists for it, backs up your files into
-`plugins\ExtendedShops\update\backup-<version>\` and installs it: right away by hot reload, or when you close the
-game if the release needs a restart or VISE's plugin watch is off. If the install fails, your old files are put back.
-**Settings** has the same buttons under Updates; the switches are `check_updates`, `update_check_minutes` and
-`auto_update` (see [Switches](Settings#switches)). Nothing is installed without your pick.
+| Button | What it does |
+|---|---|
+| **Start update** | Downloads the setup from GitHub, checks its SHA-256, backs up your files to `plugins\ExtendedShops\update\backup-<version>\` and installs |
+| **Later** | Asks again at the next start |
+| **Open changelog** | Shows what's new, full screen. <kbd>X</kbd> / <kbd>□</kbd> or <kbd>Tab</kbd> opens the release page |
 
-**Version numbers** follow [Semantic Versioning](https://semver.org): a release is `MAJOR.MINOR.PATCH` (1.1.0); the
-middle number goes up for new features, the last one for fixes only, the first one when something old stops working.
-A test build between two releases carries the coming release's number and a build number, such as `1.1.0-dev.51`, and
-counts as older than that release. The update check and the setup only ever offer releases, never test builds.
+- Some updates are installed while the game runs. If the release needs a restart, or VISE's plugin watch is off, the
+  update is installed after you close the game. A small window at the top of the screen is shown during the
+  installation. Wait until it closes before you start the game again. If you start the game earlier, the update is
+  installed the next time you close it.
+- If the installation fails, the previous files are restored.
+- The same buttons are on the menu page **Settings** under Updates. The [switches](Settings#switches) are `check_updates`,
+  `update_check_minutes` and `auto_update`. An update is only installed after you confirm it.
+
+**With the setup:** run it again. It keeps your settings, offers to update itself first and asks before it puts an older
+version over a newer one.
+
+**By hand:** close the game and copy the release's `bin` folder over the old files.
 
 > [!IMPORTANT]
-> The game's item tables are only extended once per session, so new styles and new menu entries from an update need a
-> game restart either way.
+> New styles and new menu entries always need a game restart, because the game's item tables can only be extended once per
+> session.
+
+<details>
+<summary><b>Swapping the mod while the game runs, and version numbers</b></summary>
+
+With `enable_plugin_watch = true` in `vise.ini` you can replace `ExtendedShops.asi` while the game runs, and VISE
+loads the new version. Your shop visit continues: make-up you just bought keeps its tick and **Remove Makeup**,
+previews you did not buy are removed, and the other character's styles keep their names and badges. An open shop menu
+is not updated. Leave the shop and enter it again.
+
+Version numbers follow [Semantic Versioning](https://semver.org), `MAJOR.MINOR.PATCH`: the last number goes up for
+fixes, the middle one for new features, the first one for changes that are not compatible with earlier versions. A
+test build carries the number of the coming release and a build number, such as `1.1.0-dev.51`, and counts as older
+than that release. The update check and the setup only offer releases, never test builds.
+
+</details>
 
 ### Uninstalling
 
-1. **Recommended first:** in game, open the mod's menu, go to **Remove styles** and use **Remove all styles of the mod** for
-   Jason and for Lucia, then save, so your saves don't keep NPC styles that the game can't show without the mod.
+1. **Recommended first:** in game, open the mod's menu, go to **Styles** and use **Remove all styles of the mod** for
+   Jason and for Lucia. This also takes off NPC clothing and replaces it with clothes of the game that you own. If a
+   piece cannot be replaced, the mod shows a message. Then save the game. Without the mod, the game cannot show NPC
+   styles and clothes that are still in a save.
 2. Close the game and run **Uninstall ExtendedShops** (in Windows under *Installed apps*, or
-   `bin\plugins\ExtendedShops\Uninstall ExtendedShops.exe`). It keeps your settings unless you tell it otherwise.
-   Installed by hand: delete `bin\plugins\ExtendedShops.asi`, the folder `bin\plugins\ExtendedShops\`,
+   `bin\plugins\ExtendedShops\Uninstall ExtendedShops.exe`). It backs up your saves first. Your settings and fitted
+   styles are kept unless you choose to delete them. If you installed the mod by hand, delete
+   `bin\plugins\ExtendedShops.asi`, the folder `bin\plugins\ExtendedShops\`,
    `bin\scripts\ExtendedShops_pause_icon.luau` and the folder `bin\scripts\ExtendedShops\`.

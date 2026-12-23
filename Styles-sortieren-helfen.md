@@ -3,29 +3,28 @@
 
 <a name="sortieren-helfen"></a>
 
-<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-sorting.de.jpg" alt="Styles sortieren helfen" width="100%">
+<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-sorting.de.jpg?v=5" alt="Styles sortieren helfen" width="100%">
 
-Der Mod ordnet tausende NPC-Styles selbst in die Tabs der Shops ein, nach den Daten des Spiels. Manche landen im
-falschen Tab (eine mittellange Frisur bei den kurzen, ein Ohrring bei den Nasenpiercings), und manche sehen genauso
-aus wie ein anderer Style. Beides korrigierst du im Spiel in ein paar Minuten, und wenn du deine Sortierung
-einschickst, wird sie der Standard für alle Spieler. Es wird nichts gekauft, und dein eigener Look kommt zurück,
-wenn du aufhörst.
+Der Mod sortiert über 5.000 NPC-Styles anhand der Daten des Spiels in die Tabs der Shops. Einige davon stehen im
+falschen Tab, zum Beispiel eine mittellange Frisur im Tab Short, und einige sehen genauso aus wie ein anderer Style.
+Beides kannst du im Spiel korrigieren. Wenn du deine Sortierung einschickst, kann sie zum Standard für alle Spieler
+werden. Beim Sortieren wird nichts gekauft, und dein eigener Look wird wiederhergestellt, wenn du aufhörst.
 
 ### Starten
 
 1. Das Menü des Mods öffnen (Pause-Menü → **ExtendedShops**, oder vise-menu).
 2. In der Seitenleiste links auf die Seite **Styles** gehen (Steuerkreuz / Pfeiltasten links, dann runter).
 3. Ein Werkzeug wählen und <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd> drücken. Das Menü schließt sich, die Kamera
-   dreht sich zum Gesicht deiner Figur und das Feld des Werkzeugs geht auf. Deine Figur trägt einen Style nach dem
-   anderen.
+   dreht sich zum Gesicht deiner Figur und das Feld des Werkzeugs geht auf. Deine Figur trägt dann einen Style nach
+   dem anderen.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-sort-check.jpg" alt="Die Seite Sort & check im Menü des Mods" width="100%"><br>
-  <sub>Die Seite Sort & check im Menü des Mods</sub>
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/menu-styles.jpg?v=2" alt="Die Seite Styles im Menü des Mods, die beiden Werkzeuge rechts" width="100%"><br>
+  <sub>Die Seite Styles im Menü des Mods, die beiden Werkzeuge rechts</sub>
 </p>
 
-Das Feld zeigt unten immer seine Tasten, für den Controller oder die Tastatur, die du benutzt. Die Texte im Spiel
-sind Englisch; hier stehen sie so, wie du sie siehst.
+Unten im Feld stehen die Tasten für den Controller oder die Tastatur, die du benutzt. Die Texte im Spiel sind
+Englisch; hier stehen sie so, wie du sie siehst.
 
 ### Styles in die richtigen Tabs sortieren
 
@@ -35,19 +34,23 @@ und alle Tabs der Liste. Der Cursor steht auf dem Tab, in dem der Style jetzt is
 
 1. Den Style ansehen. Mit <kbd>X</kbd> / <kbd>□</kbd> / <kbd>Entf</kbd> dreht sich die Kamera (vorn, links, hinten,
    rechts), zum Beispiel für einen Zopf oder einen Dutt.
-2. Richtiger Tab? <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd> drücken: der nächste Style kommt.
-3. Falscher Tab? Mit hoch / runter den richtigen wählen, dann <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd>. Die
-   Zeile unter der Liste sagt in einfachen Worten, was in den gewählten Tab gehört. Der Style wird verschoben und der
-   nächste kommt.
+2. Ist der Tab richtig, <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd> drücken. Der nächste Style wird angezeigt.
+3. Ist der Tab falsch, mit hoch / runter den richtigen wählen und <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd>
+   drücken. Die Zeile unter der Liste beschreibt, welche Styles in den gewählten Tab gehören. Der Style wird
+   verschoben und der nächste angezeigt.
 4. Ist ein Tab fertig, mit <kbd>LB</kbd> <kbd>RB</kbd> / <kbd>L1</kbd> <kbd>R1</kbd> / <kbd>Bild↑</kbd>
-   <kbd>Bild↓</kbd> den nächsten öffnen. Nach dem letzten Tab einer Liste kommt die nächste Liste.
-5. Mit <kbd>B</kbd> / <kbd>○</kbd> / <kbd>Esc</kbd> aufhören. Beim nächsten Mal geht es im zuletzt offenen Tab weiter.
+   <kbd>Bild↓</kbd> den nächsten öffnen. Nach dem letzten Tab einer Liste öffnet sich die nächste Liste.
+5. Mit <kbd>B</kbd> / <kbd>○</kbd> / <kbd>Esc</kbd> aufhören. Beim nächsten Mal öffnet das Werkzeug wieder denselben
+   Tab.
 
-<!-- Bild: das Feld Sort styles mit einer Frisur an der Figur (docs/screenshots/sort-styles.jpg) -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/sort-styles.jpg?v=3" alt="Das Feld Sort styles mit einer Frisur an der Figur" width="100%"><br>
+  <sub>Das Feld Sort styles mit einer Frisur an der Figur</sub>
+</p>
 
 Weitere Tasten: links / rechts zeigt einen anderen Style, ohne etwas zu verschieben; <kbd>Y</kbd> / <kbd>△</kbd> /
-<kbd>Leertaste</kbd> spielt den Tab von selbst durch (noch einmal: Pause). Wer einen Style zurück in den Tab mit
-`mod's own` schiebt, nimmt seine Änderung zurück.
+<kbd>Leertaste</kbd> zeigt alle Styles des Tabs nacheinander (noch einmal drücken: Pause). Verschiebst du einen Style
+zurück in den Tab mit `mod's own`, wird deine Änderung rückgängig gemacht.
 
 | Liste | Tabs und was hineingehört |
 |---|---|
@@ -59,40 +62,43 @@ Weitere Tasten: links / rechts zeigt einen anderen Style, ohne etwas zu verschie
 
 So entscheidest du:
 - Nach dem sortieren, was du an deiner Figur siehst, nicht nach dem Namen des Styles.
-- Ein Style, der in zwei Tabs passt, kommt dahin, wo ein Spieler ihn zuerst sucht: lange Braids unter **Braids**,
-  ein langer Pferdeschwanz unter **Ponytails**.
-- Unsicher? <kbd>A</kbd> im Tab drücken, in dem er schon ist, und weiter. Falsch verschoben schadet mehr als gar nicht.
+- Passt ein Style in zwei Tabs, wähle den Tab, in dem ein Spieler ihn zuerst sucht: lange Braids unter **Braids**, ein
+  langer Pferdeschwanz unter **Ponytails**.
+- Wenn du unsicher bist, lass den Style in seinem Tab und drücke <kbd>A</kbd>.
 
-Was du verschiebst, wird sofort in `data\category_fixes.txt` gespeichert. Die Shops zeigen es **nach einem
-Neustart des Spiels**.
+Deine Änderungen werden sofort in `data\category_fixes.txt` gespeichert. Die Shops zeigen es **nach einem Neustart des
+Spiels**.
 
 ### Gleich aussehende Styles finden
 
-Das Feld heißt **Find copies**. Manche NPC-Styles haben dieselben Spieldaten wie ein anderer Style; die meisten sehen
-gleich aus, ein paar nicht (der Look kann auch woanders herkommen). Styles, deren Daten denselben Look beweisen (336
-Haar- und Bartfarben und Frisuren), sind schon aus dem Mod heraus; hier stehen die Gruppen, die nur deine Augen
-entscheiden können. Das Werkzeug zeigt sie Gruppe für Gruppe: **D**-Gruppen (Styles mit denselben Daten),
-**H**-Gruppen (eine Frisur des Spiels und die NPC-Frisuren aus demselben 3D-Modell) und **U1** / **U2**
-(Schnurrbart- und Bartfarben, die kein Shop verkauft).
+Das Feld heißt **Find copies**. Manche NPC-Styles haben dieselben Spieldaten wie ein anderer Style. Die meisten davon
+sehen gleich aus, einige nicht. 447 Haar- und Bartfarben, Frisuren, Piercings und Nägel, die nachweislich Kopien sind,
+wurden bereits aus dem Mod entfernt. Die übrigen Gruppen lassen sich nur durch Ansehen prüfen. Das Werkzeug zeigt
+immer eine Gruppe: **D**-Gruppen (Styles mit denselben Daten), **H**-Gruppen (eine Frisur des Spiels und die
+NPC-Frisuren aus demselben 3D-Modell) und **U1** / **U2** (Schnurrbart- und Bartfarben, die kein Shop verkauft).
 
-1. Mit links / rechts durch die Styles der Gruppe schalten. <kbd>Y</kbd> / <kbd>△</kbd> / <kbd>Leertaste</kbd> spielt
-   die Gruppe immer wieder durch.
-2. Alle gleich? <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd> drücken (**Yes, the same**).
-   Irgendein Unterschied, auch nur die Farbe oder ein Detail hinten? <kbd>X</kbd> / <kbd>□</kbd> / <kbd>Entf</kbd>
-   (**No, they differ**).
+1. Mit links / rechts durch die Styles der Gruppe schalten. <kbd>Y</kbd> / <kbd>△</kbd> / <kbd>Leertaste</kbd> zeigt
+   die Styles der Gruppe in einer Schleife.
+2. Sehen alle Styles gleich aus, <kbd>A</kbd> / <kbd>✕</kbd> / <kbd>Enter</kbd> drücken (**Yes, the same**). Gibt es
+   einen Unterschied, auch nur bei der Farbe oder einem Detail hinten, <kbd>X</kbd> / <kbd>□</kbd> / <kbd>Entf</kbd>
+   drücken (**No, they differ**).
 3. Hoch / runter geht zur nächsten oder vorigen Gruppe.
-4. Mit <kbd>B</kbd> / <kbd>○</kbd> / <kbd>Esc</kbd> aufhören. Beim nächsten Mal geht es dort weiter, wo du aufgehört hast.
+4. Mit <kbd>B</kbd> / <kbd>○</kbd> / <kbd>Esc</kbd> aufhören. Beim nächsten Mal macht das Werkzeug mit derselben
+   Gruppe weiter.
 
-<!-- Bild: das Feld Find copies mit einer Gruppe Frisuren (docs/screenshots/find-copies.jpg) -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/find-copies.jpg?v=3" alt="Das Feld Find copies mit einer Gruppe Frisuren" width="100%"><br>
+  <sub>Das Feld Find copies mit einer Gruppe Frisuren</sub>
+</p>
 
 In **U1** und **U2** ist jede Zeile eine Farbe: jede Farbe, die anders aussieht als der Rest, mit <kbd>X</kbd> /
 <kbd>□</kbd> / <kbd>Entf</kbd> markieren (**Outlier**, noch einmal: zurück), dann <kbd>A</kbd> / <kbd>✕</kbd> /
 <kbd>Enter</kbd> (**All others same**). <kbd>LB</kbd> <kbd>RB</kbd> / <kbd>L1</kbd> <kbd>R1</kbd> / <kbd>Bild↑</kbd>
 <kbd>Bild↓</kbd> schiebt den gezeigten Style einen Platz nach oben oder unten, damit ähnliche nebeneinander stehen.
 
-Deine Antworten werden in `data\copy_check.txt` gespeichert. Von einer Gruppe, die du gleich genannt hast,
-zeigen die Shops **ab dem nächsten Spielstart** nur noch den ersten Style, in allen Tabs (ein Style des Spiels bleibt
-immer). Die Seite Styles zeigt, wie weit du bist ("12 of 485 groups checked").
+Deine Antworten werden in `data\copy_check.txt` gespeichert. Hast du eine Gruppe als gleich markiert, zeigen die Shops
+**ab dem nächsten Spielstart** nur noch ihren ersten Style. Styles des Spiels werden nie entfernt. Die Seite Styles
+zeigt deinen Fortschritt ("12 of 485 groups checked").
 
 ### Deine Sortierung einschicken
 
@@ -101,10 +107,10 @@ immer). Die Seite Styles zeigt, wie weit du bist ("12 of 485 groups checked").
    markiert. In der Datei stehen nur die Schlüssel und Namen der Styles, deine Antworten und die Version des Mods,
    nichts über dich oder deinen PC.
 2. [Ein neues Issue auf GitHub öffnen](https://github.com/iMex6K/ExtendedShops/issues/new) (ein kostenloses
-   GitHub-Konto ist nötig), als Titel *Sorting export*, die Datei ins Textfeld ziehen und absenden. Schreib gern eine
-   Zeile dazu, wenn dir ein Style aufgefallen ist (einer, der kaputt aussieht, gehört in einen
-   [Fehlerbericht](Fehler-melden)).
-3. Mit dem nächsten Update ist deine Sortierung für alle im Mod. Ein Style, den du selbst verschoben hast, behält
-   deine Wahl, auch nach Updates.
+   GitHub-Konto ist nötig), als Titel *Sorting export*, die Datei ins Textfeld ziehen und absenden. Sieht ein Style
+   kaputt aus, melde ihn stattdessen in einem [Fehlerbericht](Fehler-melden).
+3. Nach einer Prüfung wird deine Sortierung mit einem Update in den Mod übernommen. Styles, die du selbst verschoben
+   hast, bleiben auch nach Updates in dem Tab, den du gewählt hast.
 
-Der Mod selbst sendet nichts. Alle Tasten und Einzelheiten beider Werkzeuge: [copy-check.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/copy-check.md) (Englisch).
+Der Mod verschickt die Datei nicht selbst. Alle Tasten und Einzelheiten beider Werkzeuge stehen in
+[copy-check.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/copy-check.md) (englisch).

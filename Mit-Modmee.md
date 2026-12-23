@@ -3,14 +3,15 @@
 
 <a name="modmee"></a>
 
-<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-modmee.de.jpg" alt="Modmee" width="100%">
+<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-modmee.de.jpg?v=5" alt="Modmee" width="100%">
 
-**Modmee Character Editor**: Unterstützung wird erwartet und hängt vom Entwickler von Modmee ab. Modmee legt
-immer wieder seinen eigenen gespeicherten Look an, deshalb kann ein Style, den du kaufst, während es dich anzieht,
-wieder abgehen. ExtendedShops bietet dafür die [Mod-Schnittstelle](Mod-Schnittstelle); sobald Modmee die gekauften Styles
-dort liest, bleiben sie an.
+Der **Modmee Character Editor** wird noch nicht vollständig unterstützt. Modmee legt immer wieder seinen eigenen
+gespeicherten Look an und kann dabei Styles entfernen, die du in den Shops gekauft hast. Um das zu verhindern, muss
+Modmee die gekauften Styles über die [Mod-API](Mod-Schnittstelle) von ExtendedShops lesen. Dafür ist ein Update von Modmee
+nötig.
 
-Zeigt der Friseur mit einer Modmee-Figur auf Lucia keine Vorschau der Frisuren, trag in Modmees `modmee.ini` die Zeile
-`dress_gate=0` ein: sonst ersetzt Modmee jedes Outfit, das das Spiel der Vorschau-Figur des Shops anzieht. Hat die
-Figur ein eigenes Gesicht, passt ExtendedShops die Styles von selbst daran an: die getragenen und angesehenen (On
-demand) oder alle (All in advance, Seite **Fit NPC styles** im Menü des Mods).
+- **Frisuren-Vorschau:** Zeigt der Friseur keine Vorschau der Frisuren, während Lucia eine Modmee-Figur nutzt, trage
+  in Modmees `modmee.ini` die Zeile `dress_gate=0` ein. Ohne diese Zeile ersetzt Modmee die Outfits der Vorschau-Figur
+  des Shops.
+- **Gesichter:** ExtendedShops [passt die Styles](Funktionen#passend-für-deinen-körper) an die Gesichter von Modmee-Figuren an.
+- **[Play as](Funktionen#play-as)** ist deaktiviert, solange Modmee geladen ist.

@@ -3,9 +3,9 @@
 
 <a name="für-modder"></a>
 
-<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-modders.de.jpg" alt="Für Modder" width="100%">
+<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-modders.de.jpg?v=5" alt="Für Modder" width="100%">
 
-Wie der Mod innen funktioniert und wie man ihn baut.
+Dieses Kapitel beschreibt, wie der Mod funktioniert und wie man ihn baut.
 
 ### Wie es funktioniert
 
@@ -30,18 +30,18 @@ Details, alle Quelldateien und die Notizen für andere Modder mit allen Hashes u
 **Für andere Modder:** [`docs/modding-notes.md`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/modding-notes.md) beschreibt (auf Englisch), wie wir das Logo
 auf die Kacheln gebracht, eigene Tabs gebaut, Namen und Badges ersetzt und NPC-Styles ohne NPCs geladen haben.
 [`docs/styles`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles) listet jeden Style-Artikel des Spiels
-([`shop_items.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/shop_items.csv)), jeden NPC-Style ([`npc_styles.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/npc_styles.csv)) und
-den Vergleich aller NPC-Styles mit denen des Spiels ([`style_check.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/style_check.csv)).
+([`shop_items.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/shop_items.csv)), 1.630 NPC-Styles ([`npc_styles.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/npc_styles.csv), eine ältere Liste
+ohne die seitdem ergänzten Styles und Namen) und den Vergleich von 4.768 NPC-Styles mit denen des Spiels ([`style_check.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/style_check.csv)).
 
-**Mod-API:** Eine andere Mod (etwa ein Look-Editor) kann ein laufendes ExtendedShops nach Name und Art jedes
+**Mod-API:** Ein anderer Mod (etwa ein Look-Editor) kann ein laufendes ExtendedShops nach Name und Art jedes
 NPC-Styles und nach den gekauften Styles einer Figur fragen, über einen kleinen C-Header:
 [Mod-API](Mod-Schnittstelle).
 
 ### Alle Styles im Überblick
 
-[`docs/styles`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles) listet alles, was der Mod anbietet, erzeugt aus den Dateien des Spiels: die Style-Artikel
+[`docs/styles`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles) listet die Styles, die der Mod anbietet, erzeugt aus den Dateien des Spiels: die Style-Artikel
 des Spiels (mit den Shops, die sie verkaufen, und denen, die der Mod ergänzt), die NPC-Styles (Art, Shop und welche
-NPC-Modelle sie tragen), die [Style-Prüfung](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/style_check.md) aller NPC-Styles (einzigartig, Variante oder
+NPC-Modelle sie tragen), die [Style-Prüfung](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/style_check.md) von 4.768 NPC-Styles (einzigartig, Variante oder
 nicht prüfbar) und die [Frisuren-Gruppen](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/hair_duplicates.md) nach 3D-Modell und die [Styles mit identischen Kit-Daten](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/identical_styles.md). GitHub zeigt die
 CSV-Dateien als durchsuchbare Tabellen.
 

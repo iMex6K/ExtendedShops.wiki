@@ -3,7 +3,7 @@
 
 <a name="credits-und-lizenz"></a>
 
-<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-credits.de.jpg" alt="Credits und Lizenz" width="100%">
+<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-credits.de.jpg?v=5" alt="Credits und Lizenz" width="100%">
 
 Gemacht von iMex6K, gebaut mit Hilfe von Claude. Danke an die Autoren von VISE, MinHook und gta6-runtime-hashes. Siehe [`THIRD_PARTY_NOTICES.md`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/THIRD_PARTY_NOTICES.md).
 

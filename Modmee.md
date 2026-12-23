@@ -3,13 +3,14 @@
 
 <a name="modmee"></a>
 
-<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-modmee.jpg" alt="Modmee" width="100%">
+<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-modmee.jpg?v=5" alt="Modmee" width="100%">
 
-**Modmee Character Editor**: support is expected and depends on Modmee's developer. Modmee keeps putting its own
-saved look back on, so a style bought while it dresses you can come off again. ExtendedShops offers the
-[mod API](Mod-API) for this; once Modmee reads the bought styles from it, they stay on.
+**Modmee Character Editor** is not fully supported yet. Modmee applies its own saved look again and again, which can
+remove styles you bought in the shops. To prevent this, Modmee has to read the bought styles through the [mod
+API](Mod-API) of ExtendedShops. This requires an update of Modmee.
 
-When the barber shows no hairstyle previews with a Modmee character on Lucia, add the line `dress_gate=0` to
-Modmee's `modmee.ini`: otherwise Modmee replaces every outfit the game puts on the shop's preview copy. When the
-character has a face of its own, ExtendedShops fits the styles to that face by itself: the styles worn or looked at
-(On demand), or all of them (All in advance, page **Fit NPC styles** of the mod's menu).
+- **Hairstyle previews:** if the barber shows no hairstyle previews while Lucia uses a Modmee character, add the line
+  `dress_gate=0` to Modmee's `modmee.ini`. Without this line, Modmee replaces the outfits of the shop's preview
+  character.
+- **Faces:** ExtendedShops [fits the styles](Features#fitted-to-your-body) to the faces of Modmee characters.
+- **[Play as](Features#play-as)** is disabled while Modmee is loaded.

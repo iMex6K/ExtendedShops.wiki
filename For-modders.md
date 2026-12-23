@@ -3,15 +3,15 @@
 
 <a name="for-modders"></a>
 
-<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-modders.jpg" alt="For modders" width="100%">
+<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-modders.jpg?v=5" alt="For modders" width="100%">
 
-How the mod works inside, what we found out about the game and how to build it.
+This chapter describes how the mod works, what is known about the game's shops and how to build the mod.
 
 ### How it works
 
-The shops ask the game a few questions through natives: which items does this list hold, is this item sold here, is
-it unlocked. ExtendedShops hooks those natives, lets the game answer first and then turns a "no" into a "yes" for
-style items, or hands back a longer list.
+The shops use natives to query which items a list contains, whether a shop sells an item and whether it is unlocked.
+ExtendedShops hooks these natives. The game's own function runs first. For style items, the hook then changes a "no"
+to a "yes" or returns a longer list.
 
 **NPC styles** are styles (kits) no shop sells. In this game an item's key is its kit hash, so an item with an NPC
 kit's hash as key shows that NPC style, if the item database accepts it. The mod makes it accept it in two ways:
@@ -22,7 +22,7 @@ kit's hash as key shows that NPC style, if the item database accepts it. The mod
    every NPC style, with the key changed. From then on the inventory books, saves and dresses an NPC style like a
    real one.
 
-**NPC outfits:** many NPC styles only exist in the game's kit store while an NPC that wears them is around. Loading the
+**NPC outfits:** many NPC styles are only in the game's kit store while an NPC that wears them is loaded. Loading the
 first outfit of an NPC model brings all its kits along, so when a shop shows an NPC style or the player wears one, the
 mod asks the game to load one outfit of a model that holds it and keeps it for the session. Which kit belongs to which
 model and category is in generated tables, so lists and tabs need no loaded kit. No NPC is created.
@@ -49,7 +49,7 @@ scripts in `tools/`).
 | `plugin_main.cpp` | Plugin entry, log, reading the ini, tick |
 | `folder_migration.cpp`, `mod_files.cpp` | Where the mod's files live (`data\`, `converter\`, `cache\`, `reports\`, `dev\`) and moving the files of versions before 1.1.0 there at the start |
 | `hot_reload.cpp` | What one copy of the mod hands to the next on a hot reload (the shop visit, labels), its own log `logs\reload.log` |
-| `plugin_menu.cpp`, `plugin_convert_page.cpp`, `plugin_pause_menu.cpp`, `plugin_random_settings.cpp`, `plugin_internal.hpp` | The pages of the mod's menu, the converter page, the pause menu row, the random look's settings; what these units share |
+| `plugin_menu.cpp`, `plugin_shops_page.cpp`, `plugin_controls_page.cpp`, `plugin_convert_page.cpp`, `plugin_pause_menu.cpp`, `plugin_random_settings.cpp`, `plugin_internal.hpp` | The pages of the mod's menu, the converter page, the pause menu row, the random look's settings; what these units share |
 | `mod_gui.cpp`, `mod_gui_draw.cpp`, `overlay_toast.cpp`, `notify.cpp`, `input_device.cpp`, `ui_font.cpp`, `ui_look.cpp`, `markdown.cpp`, `notes_view.cpp` | The mod's own menu window (window and input; its drawing in `mod_gui_draw`), the small message window and side panels, input, their fonts (Roboto, Anton, Permanent Marker, built in) and their shared look (colours, plates, panels, chips, keys: `ui_look`, pictures from `tools/gen_gui_art.py`); the changelog full screen, read and laid out like GitHub's release page |
 | `config.cpp` | The ini |
 | `style_rules.cpp`, `catalog_file.cpp` | Which lists are style lists and which items they get (no game code) |
@@ -57,19 +57,21 @@ scripts in `tools/`).
 | `native_hooks_lists.cpp`, `native_hooks_tabs.cpp`, `native_hooks_ui.cpp`, `native_hooks_logo.cpp`, `native_hooks_internal.hpp` | What a shop list holds, the mod's own tabs in the shop tree, text lookup and item marks, the logo on the tiles |
 | `native_aliases.cpp` | NPC style keys in the item natives, purchase and preview watch, other look mods |
 | `item_tables.cpp` | Copies template entries into the item tables for every NPC style |
+| `vise_clothing.cpp` | Lets VISE's hook for clothing of other mods stand behind the mod's own on the item lookup |
 | `item_texts.cpp`, `item_marks.cpp` | Names, badge and source line of the mod's items |
 | `category_fixes.cpp` | Kinds corrected by hand (`data\category_fixes.txt`, made with Sort styles, [copy-check.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/copy-check.md), and the shipped `generated/default_category_fixes.hpp` from `tools/gen_default_category_fixes.py`): which tab of a row lists an NPC style |
+| `hair_bodies.cpp` | The body each NPC hairstyle is made for (`generated/hair_bodies.hpp` from `tools/gen_hair_bodies.py`), for the switch `hair_own_body` and the random look |
 | `style_copies.cpp` | Copies left out of the shops: the proven ones (`generated/proven_copies.hpp` from `tools/gen_identical_styles.py`, [styles/proven_copies.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/proven_copies.md)) and the groups marked the same in `data\copy_check.txt`; a kept copy counts as its original |
 | `list_coverage.cpp` | Developer check: which NPC styles the shop lists held this session (`reports\shop_coverage.txt`, [list-coverage.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/list-coverage.md)) |
 | `shop_tabs.cpp`, `mod_actions.hpp` | Own tabs and the Remove Mod Styles entry |
 | `remove_prompt.cpp` | The barber's Remove Makeup per make-up tab, the plain look on the tile after it, no leftover prompt on other tiles |
 | `kept_styles.cpp` | Remembers bought NPC styles and puts them back on after loading; its tick drives the units below |
 | `kept_styles_dressing.cpp`, `kept_styles_booking.cpp`, `kept_styles_npc_dressing.cpp`, `kept_styles_load_steps.cpp`, `kept_styles_character_steps.cpp`, `kept_styles_settings.cpp` | Dressing the character with the kept styles, booking them into the game's inventory, dressing an NPC for the developer tests, the tick's steps around loads and for the other character and the shop, the settings the rest of the mod sets |
-| `kept_styles_purchase.cpp`, `kept_styles_removal.cpp`, `kept_styles_tied_hair.cpp` | What a shop previews and sells, taking styles off again, hair tied back in the tattoo studio |
+| `kept_styles_purchase.cpp`, `kept_styles_removal.cpp`, `kept_styles_garments_off.cpp`, `kept_styles_tied_hair.cpp` | What a shop previews and sells, taking styles off again, hair tied back in the tattoo studio |
 | `kept_styles_random.cpp`, `kept_styles_random_panel.cpp`, `kept_styles_look_backup.cpp`, `kept_styles_underwear.cpp`, `kept_styles_face_camera.cpp`, `kept_styles_copy_check.cpp` | The random look: rolling, its controls and panel, the look before it, underwear only, the face camera, the copy check of styles with identical data and Fix categories |
 | `kept_styles_handover.cpp` | The shop visit in progress, handed to the next copy on a hot reload |
 | `kept_styles_look_loss.cpp` | Writes to the log why bought styles left the character's look and what put them back on (only when something changed) |
-| `kept_styles_self_test.cpp`, `kept_styles_copies_loop.cpp`, `kept_styles_inventory_test.cpp`, `kept_styles_shots.cpp`, `kept_styles_shots_panel.cpp`, `kept_styles_test_dressing.cpp`, `kept_styles_skin_probe.cpp`, `kept_styles_internal.hpp` | Developer self-tests, the loop test of per-character copies ([copies-loop-test.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/copies-loop-test.md)), the inventory test ([inventory-test.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/inventory-test.md)), the skin probe ([skin-probe.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/skin-probe.md)), the screenshot scenes and their panel ([screenshot-scenes.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/screenshot-scenes.md)) and the dressing they share; what the `kept_styles*` units share |
+| `kept_styles_self_test.cpp`, `kept_styles_copies_loop.cpp`, `kept_styles_inventory_test.cpp`, `kept_styles_test_dressing.cpp`, `kept_styles_skin_probe.cpp`, `kept_styles_internal.hpp` | Developer self-tests, the loop test of per-character copies ([copies-loop-test.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/copies-loop-test.md)), the inventory test ([inventory-test.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/inventory-test.md)), the skin probe ([skin-probe.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/skin-probe.md)) and the dressing they share; what the `kept_styles*` units share |
 | `convert_files.cpp` | The converter's files as the game and the converter window both read them: game folder, progress, time left, the list of styles to fit first |
 | `convert.cpp`, `body_fit.cpp` (and its parts `body_fit_probe`, `_load`, `_kit_store`), `body_fit_guard.cpp`, `body_fit_crash.cpp`, `tools/esconvert` (Rust) | Fitting styles to the other body: starts the converter, uses its results |
 | `copies.cpp`, `copies_hooks.cpp`, `stand_ins.cpp` | Per-character copies: a converted style is its own model for the other body, and each body's look wears it; a face piece made for the other body without a copy is drawn by the body's own one |
@@ -87,7 +89,7 @@ scripts in `tools/`).
 | `process_end.cpp` | Tells a normal close of the game from a crash (hook on the process end), so converted styles stay on after a close |
 | `log.cpp`, `log_codes.hpp`, `plugin_log_pages.cpp` | The one logger (levels, areas, codes, rotation, summary), its code table, the status and log rows of the Help page |
 | `mod_picture.cpp`, `hud_card.cpp`, `start_message.cpp` | Logo on the tiles, the start message card |
-| `style_pictures.cpp`, `style_picture_capture.cpp`, `picture_pixels.cpp` | Pictures of NPC styles on their tiles (`style_pictures`): taken from the shop's preview, kept as PNG, put into the game's picture store |
+| `tile_numbers.cpp` | The logo with each tile's place in its list, one picture per number, made while no shop menu is open |
 | `game_calls.cpp`, `game_image.cpp`, `game_window.cpp`, `text.cpp`, `title_imports.cpp` | Finding the game image and its imports, calling native handlers directly, the game's window, text conversion |
 | `hook_target.hpp` | What stands where a hook goes: the game's code, another mod's jump with the game's code behind it (hooked over, both run), or an unknown build (left alone) |
 | `hook_code.hpp` | Puts a hook on a game function once its first bytes are checked |
@@ -95,7 +97,6 @@ scripts in `tools/`).
 | `virtual_items.cpp` | Which NPC style borrows from which real item |
 | `style_dump.cpp`, `character_kit_scan.cpp`, `ui_research.cpp`, `hook_times.cpp` | Developer tools (only with `developer=1`) |
 | `model_probe.cpp` | Developer research probe (only with `developer=1`): what a mod that swaps the player's look, head or model changes on the played ped, in `dev\model_probe.txt` ([model-probe.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/model-probe.md)) |
-| `anim_probe.cpp` | Developer research probe (only with `developer=1` and `[Developer] anim_probe=1`): every different facial clip, mood, animation dictionary and scenario the game plays, in `dev\anim_seen.tsv` ([screenshot-scenes.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/screenshot-scenes.md)) |
 | `start_watch.cpp`, `hook_count.cpp` | Developer start watch (only with `developer=1`): every hook and game call of the mod from the game's start to the first loaded save, in `logs\start.log` ([start-watch.md](https://github.com/iMex6K/ExtendedShops/blob/main/docs/start-watch.md)) |
 | `recorder.cpp`, `recorder_scene.cpp`, `recorder_data.cpp`, `recorder_filter.cpp`, `recorder_internal.hpp`, `tools/logq.py` | Developer recorder (only with `developer=1`): the game's native calls with their triggers, scenes (<kbd>Ctrl</kbd>+<kbd>F9</kbd>), shop tile data in `dev\`; `logq.py` searches it |
 | `*_items.hpp`, `virtual_*.hpp`, `catalog_seed.hpp`, `alias_sites.hpp`, `npc_kit_models.hpp`, `npc_kit_categories.hpp`, `added_styles.hpp`, `hair_duplicates.hpp`, `identical_styles.hpp`, `tattoo_poses.hpp` | Generated tables (see `tools/`) |
@@ -117,8 +118,9 @@ Everything we learned on the way, with the exact hashes and offsets, is in
 every NPC style and the styles a character bought, through a small C header: [Mod API](Mod-API).
 
 **Style and item list:** [`docs/styles`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles) has every style item of the game
-([`shop_items.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/shop_items.csv): 1,466 items with name, kind and which shops sell them) and every NPC
-style ([`npc_styles.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/npc_styles.csv): kind, shop and the NPC models that wear them), generated from
+([`shop_items.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/shop_items.csv): 1,466 items with name, kind and which shops sell them) and
+1,630 NPC styles ([`npc_styles.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/npc_styles.csv): kind, shop and the NPC models that wear them; an older list, without
+the styles and names added since), generated from
 the game files by `tools/gen_style_list.py`, plus [`style_check.md`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/style_check.md) /
 [`style_check.csv`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/style_check.csv) (every NPC style compared with the game's styles by model and textures,
 `tools/gen_style_check.py`).
@@ -148,9 +150,9 @@ The short version:
 
 ### All styles at a glance
 
-[`docs/styles`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles) lists everything the mod offers, generated from the game's files: the game's own style
+[`docs/styles`](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles) lists the styles the mod offers, generated from the game's files: the game's own style
 items (with the shops that sell them and the shops the mod adds them to), the NPC styles (kind, shop and which NPC
-models wear them), the [style check](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/style_check.md) of all NPC styles (unique, variant or not comparable)
+models wear them), the [style check](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/style_check.md) of 4,768 NPC styles (unique, variant or not comparable)
 and the [hairstyle groups](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/hair_duplicates.md) by 3D model and the [styles with identical kit data](https://github.com/iMex6K/ExtendedShops/blob/main/docs/styles/identical_styles.md). GitHub shows the CSV files as searchable
 tables.
 

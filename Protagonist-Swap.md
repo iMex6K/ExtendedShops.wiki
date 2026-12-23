@@ -3,23 +3,28 @@
 
 <a name="protagonist-swap"></a>
 
-<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-protagonist-swap.jpg" alt="Protagonist Swap" width="100%">
+<img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-protagonist-swap.jpg?v=6" alt="Protagonist Swap" width="100%">
 
-**Protagonist Swap** (play as another story character in place of Lucia or Jason): works with these settings in
-its F5 menu, under the character:
-- **Body: Lucia's own** (or Jason's own): their body in the character's look. With **Body: theirs** Protagonist Swap does not
-  use the game's wardrobe, barber and shops at all, so nothing can be bought or previewed there.
-- **Wardrobe: On**. With Off, Protagonist Swap keeps its menu's outfit on and the shops' previews don't show.
-- After picking a character or changing Body, save once and load that save under **Load Game** (Continue loads the
-  autosave). Only then do the wardrobe and the shops work for the new character.
-- Pick one character at a time and wait about a second until the change is done: picking several quickly can crash
-  the game inside Protagonist Swap ([Known issues](Known-issues)).
+You can use **Protagonist Swap** together with ExtendedShops. This needs the settings below. [Play as](Features#play-as), the
+character selection of ExtendedShops, is disabled while Protagonist Swap is loaded.
 
-Bought styles, the mod's and the game's, go onto the picked character and stay on through saving and loading: they
-belong to Jason or Lucia, whoever you play. The barber's remove tiles give the played character their own
-hairstyle, beard and make-up back. When the
-character has a face of their own, ExtendedShops fits the styles to that face by itself: the styles worn or looked at
-(On demand), or all of them (All in advance, page **Fit NPC styles** of the mod's menu).
+### Set it up
+
+In Protagonist Swap's F5 menu, under the character:
+
+1. Set **Body** to **Lucia's own** (or Jason's own). With **Body: theirs**, Protagonist Swap skips the game's wardrobe,
+   barber and shops, so you can't buy or preview anything there.
+2. Set **Wardrobe** to **On**. With **Off**, Protagonist Swap keeps its own outfit on and the shops do not show
+   previews.
+3. Save the game and load this save with **Load Game**. Do not use Continue, because it loads the autosave. The
+   wardrobe and the shops only work for the new character after this step. Repeat it whenever you choose another
+   character or change Body. According to Protagonist Swap, versions from 3.0 on only need it after a change of Body.
+
+### What happens to your styles
+
+Bought styles belong to Jason or Lucia. The character you choose wears them, also after saving and loading. The remove
+tiles at the barber restore the character's own hairstyle, beard and make-up. If the character has a different face,
+ExtendedShops [fits the styles](Features#fitted-to-your-body) to it.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/shots/other-mods-raul.jpg" alt="Raul from Protagonist Swap with an NPC hair colour" width="49%">
@@ -27,8 +32,9 @@ character has a face of their own, ExtendedShops fits the styles to that face by
   <sub>Raul and Vicki from Protagonist Swap with styles bought in ExtendedShops</sub>
 </p>
 
-**Limits of Protagonist Swap** (they don't come from ExtendedShops):
+### Limits
 
-- Not every character works everywhere, for example in the tattoo studio: with some of Jason's characters (e.g.
-  Raul) the studio's previews show the character's plain look, without bought styles or grillz.
-- Switching characters quickly in its F5 menu can crash the game. Wait about a second after each pick.
+These problems are caused by Protagonist Swap, not by ExtendedShops:
+
+- Picking characters quickly in the F5 menu can crash the game. Wait about a second after each pick.
+- With some characters, for example Raul, the previews in the tattoo studio do not show bought styles and grillz.
