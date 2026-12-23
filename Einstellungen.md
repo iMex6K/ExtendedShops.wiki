@@ -181,7 +181,7 @@ englischen Namen der Menüseiten.
 
 **Sprache hinzufügen:** **Settings > Translate the mod yourself** (**Mod selbst übersetzen**) legt eine Datei mit
 allen Texten an und öffnet ihren Ordner. Änderungen an der Datei erscheinen sofort im Spiel. Die Anleitung steht unter
-[Translating](https://github.com/iMex6K/ExtendedShops/blob/main/docs/translating.md) (englisch).
+[Den Mod übersetzen](Mod-uebersetzen).
 
 <details>
 <summary><b>Alle Texte und ihre Standardwerte</b></summary>

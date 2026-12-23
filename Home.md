@@ -13,6 +13,7 @@ ExtendedShops puts the styles and clothes of the NPCs into the shops of GTA VI a
 | **[Screenshots](Screenshots)** | What it looks like in the shops |
 | **[Settings](Settings)** | The mod's menu, every ini switch, texts, files |
 | **[Help sort styles](Help-sort-styles)** | Sort styles into the right tabs, find copies, send in your sorting |
+| **[Translate the mod](Translate-the-mod)** | Add your language to the menu, no programming needed |
 | **[Protagonist Swap](Protagonist-Swap)** | The mod Protagonist Swap beside ExtendedShops: settings, pictures, limits |
 | **[Modmee](Modmee)** | Modmee Character Editor: support, previews, faces |
 | **[Other mods](Other-mods)** | Character editors, trainers, vise-menu |

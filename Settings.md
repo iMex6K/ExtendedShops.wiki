@@ -177,7 +177,7 @@ messages, panels and shop tabs: Automatic (the default: the game's language), En
 shops change at the next game start; the names of NPC styles, the logs and the Setup stay English.
 
 **Adding a language:** **Settings > Translate the mod yourself** creates a file with all texts and opens its folder.
-Changes to the file appear in the game immediately. For instructions, see [Translating](https://github.com/iMex6K/ExtendedShops/blob/main/docs/translating.md).
+Changes to the file appear in the game immediately. For instructions, see [Translate the mod](Translate-the-mod).
 
 <details>
 <summary><b>All texts and their defaults</b></summary>
