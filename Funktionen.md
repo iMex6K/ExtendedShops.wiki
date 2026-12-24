@@ -164,8 +164,8 @@ Absturzes.
   </tr>
 </table>
 
-- **Auswahl:** Die Kleidungsgeschäfte verkaufen über 27.800 Teile, die im Originalspiel nur NPCs tragen: 14.005 für
-  Jason und 13.859 für Lucia. Jede Farbe und jedes Muster ist mitgezählt, identische Kopien nicht. Die Teile hängen an
+- **Auswahl:** Die Kleidungsgeschäfte verkaufen über 27.800 Teile, die im Originalspiel nur NPCs tragen: 13.991 für
+  Jason und 13.836 für Lucia. Jede Farbe und jedes Muster ist mitgezählt, identische Kopien nicht. Die Teile hängen an
   den Ständern bei der Kleidung des Ladens von derselben Art. [Wo du NPC-Kleidung findest](NPC-Kleidung-Staender)
   zeigt jeden Ständer und seine Läden
 - **Farben:** Alle Farben eines Teils teilen sich eine Kachel. Ein Farbrad in der Ecke der Kachel bedeutet, dass es
@@ -211,7 +211,8 @@ weibliche.
   Voreinstellung Immersive ist sie an, in den anderen aus
 - Deine Wahl wird pro Spielstand gespeichert, für Jason und Lucia getrennt
 - **Andere Mods:** Play as ist deaktiviert, solange Protagonist Swap oder Modmee geladen ist. Die Seite zeigt dann,
-  welcher Mod der Grund ist
+  welcher Mod der Grund ist. Neben [Kerosene](Mit-Kerosene) funktioniert es, Kerosenes Körper-Regler haben dann aber
+  kaum oder keine Wirkung
 
 ### Zufalls-Look
 

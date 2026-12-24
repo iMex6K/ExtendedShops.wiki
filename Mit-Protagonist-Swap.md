@@ -1,12 +1,14 @@
 <!-- Written by tools/sync_wiki.py from docs/guide.de.md. Edit that file in the repository, not this page. -->
-[English](Protagonist-Swap) · **Deutsch** · [Übersicht](Startseite)
+[English](Protagonist-Swap) · **Deutsch** · [Übersicht](Startseite) · [Andere Mods](Andere-Mods)
 
 <a name="protagonist-swap"></a>
 
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-protagonist-swap.de.jpg?v=6" alt="Protagonist Swap" width="100%">
 
 Du kannst **Protagonist Swap** zusammen mit ExtendedShops nutzen. Dafür sind die folgenden Einstellungen nötig. [Play
-as](Funktionen#play-as), die Figurenauswahl von ExtendedShops, ist deaktiviert, solange Protagonist Swap geladen ist.
+as](Funktionen#play-as), die Figurenauswahl von ExtendedShops, ist deaktiviert, solange Protagonist Swap geladen ist, weil beide
+Mods Jason und Lucia einen anderen Look geben. Die dort gewählte Figur bleibt gespeichert und wird ohne Protagonist Swap
+wieder verwendet.
 
 ### Einrichten
 

@@ -158,8 +158,8 @@ stay on, and the message names the place of the crash.
   </tr>
 </table>
 
-- **Selection:** clothing stores sell over 27,800 pieces that only NPCs wear in the original game: 14,005 for Jason
-  and 13,859 for Lucia. Every colour and print is counted, identical copies are not. The pieces are on the racks with
+- **Selection:** clothing stores sell over 27,800 pieces that only NPCs wear in the original game: 13,991 for Jason
+  and 13,836 for Lucia. Every colour and print is counted, identical copies are not. The pieces are on the racks with
   the store's own clothes of the same kind. [Where to find NPC clothing](NPC-clothing-racks) lists every rack and its
   stores
 - **Colours:** all colours of a piece share one tile. A color wheel in the corner of the tile means that more colours
@@ -203,7 +203,7 @@ Lucia.
   others
 - Your choice is saved per save game, separately for Jason and Lucia
 - **Other mods:** Play as is disabled while Protagonist Swap or Modmee is loaded. The page then shows which mod is the
-  reason
+  reason. It works beside [Kerosene](Kerosene), but Kerosene's body sliders then have little or no effect
 
 ### Random look
 

@@ -14,9 +14,11 @@ ExtendedShops puts the styles and clothes of the NPCs into the shops of GTA VI a
 | **[Settings](Settings)** | The mod's menu, every ini switch, texts, files |
 | **[Help sort styles](Help-sort-styles)** | Sort styles into the right tabs, find copies, send in your sorting |
 | **[Translate the mod](Translate-the-mod)** | Add your language to the menu, no programming needed |
-| **[Protagonist Swap](Protagonist-Swap)** | The mod Protagonist Swap beside ExtendedShops: settings, pictures, limits |
-| **[Modmee](Modmee)** | Modmee Character Editor: support, previews, faces |
-| **[Other mods](Other-mods)** | Character editors, trainers, vise-menu |
+| **[Other mods](Other-mods)** | How ExtendedShops works with every other mod, and the mods with their own page |
+| &nbsp;&nbsp;&nbsp;[Protagonist Swap](Protagonist-Swap) | Settings, pictures, limits |
+| &nbsp;&nbsp;&nbsp;[Modmee](Modmee) | Modmee Character Editor: support, previews, faces |
+| &nbsp;&nbsp;&nbsp;[Kerosene](Kerosene) | Body Shape and Play as, the loader ViceHook, Heavy Weight |
+| &nbsp;&nbsp;&nbsp;[Wardrobe Studio](Wardrobe-Studio) | NPC clothing beside Wardrobe Studio |
 | **[Troubleshooting](Troubleshooting)** | Mod doesn't start, empty tab, missing style, getting a save back |
 | **[Known issues](Known-issues)** | What does not work yet |
 | **[Report a bug](Report-a-bug)** | What to send |

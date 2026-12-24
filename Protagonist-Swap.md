@@ -1,12 +1,13 @@
 <!-- Written by tools/sync_wiki.py from docs/guide.md. Edit that file in the repository, not this page. -->
-**English** · [Deutsch](Mit-Protagonist-Swap) · [Overview](Home)
+**English** · [Deutsch](Mit-Protagonist-Swap) · [Overview](Home) · [Other mods](Other-mods)
 
 <a name="protagonist-swap"></a>
 
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-protagonist-swap.jpg?v=6" alt="Protagonist Swap" width="100%">
 
 You can use **Protagonist Swap** together with ExtendedShops. This needs the settings below. [Play as](Features#play-as), the
-character selection of ExtendedShops, is disabled while Protagonist Swap is loaded.
+character selection of ExtendedShops, is disabled while Protagonist Swap is loaded, because both mods give Jason and
+Lucia another look. The character you chose there stays saved and is used again without Protagonist Swap.
 
 ### Set it up
 
