@@ -5,7 +5,7 @@
 
 <img src="https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/images/readme/section-sorting.jpg?v=5" alt="Help sort the styles" width="100%">
 
-The mod sorts more than 5,000 NPC styles into the shop tabs, based on the game's data. Some of them are in the wrong
+The mod sorts more than 6,400 NPC styles into the shop tabs, based on the game's data. Some of them are in the wrong
 tab, for example a medium hairstyle in the Short tab, and some look exactly like another style. You can correct both
 in the game. If you send in your sorting, it can become the default for all players. Nothing is bought while you sort,
 and your own look is restored when you stop.
