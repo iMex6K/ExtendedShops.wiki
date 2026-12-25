@@ -38,7 +38,7 @@ The mod adds its styles and clothes to the shop menus of the game, as additional
 
 ### NPC styles
 
-- **5,152 NPC styles as shop items:** hairstyles, beards and moustaches, hair and beard colours, make-up, tattoos,
+- **6,401 NPC styles as shop items:** hairstyles, beards and moustaches, hair and beard colours, make-up, tattoos,
   piercings, nails and grillz that the game only puts on NPCs, each next to the shop items of the same kind
 - **Tabs:** NPC styles are sorted by kind:
 
@@ -70,18 +70,18 @@ The mod adds its styles and clothes to the shop menus of the game, as additional
 
 | | |
 |---|---:|
-| **NPC styles as new shop items** | **5,152** |
-| &nbsp;&nbsp;Tattoos (the gang face tattoos included) | 1,759 |
+| **NPC styles as new shop items** | **6,401** |
+| &nbsp;&nbsp;Tattoos (the gang face tattoos included) | 3,009 |
 | &nbsp;&nbsp;Hairstyles | 1,290 |
 | &nbsp;&nbsp;Beard colours | 907 |
 | &nbsp;&nbsp;Hair colours | 376 |
 | &nbsp;&nbsp;Piercings | 301 |
 | &nbsp;&nbsp;Make-up | 219 |
-| &nbsp;&nbsp;Nails | 182 |
+| &nbsp;&nbsp;Nails | 181 |
 | &nbsp;&nbsp;Beards and moustaches | 100 |
 | &nbsp;&nbsp;Grillz | 18 |
 | **Game styles added to shops that did not sell them** (other character's styles, styles no shop sells) | **1,337** |
-| **New in the shops, in all** | **about 6,500** |
+| **New in the shops, in all** | **about 7,700** |
 
 Plus every magazine, chapter, edition and pack style unlocked, and the brows and lashes of all NPCs (371 brows, 37
 lashes; `npc_brows=0` leaves them out). Hairstyles with the same 3D model share one tile, so the hairstyle tabs show
